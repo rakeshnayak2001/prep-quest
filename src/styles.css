@@ -248,3 +248,14 @@ mark { background: var(--accent); color: var(--ink); padding: 0 8px; border-radi
 .sync-dot.ok { background: var(--good); } .sync-dot.syncing { background: var(--accent); } .sync-dot.off, .sync-dot.offline { background: var(--warn); }
 .code-row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
 .code-row code { flex: 1; font-family: var(--mono); font-size: 14.5px; font-weight: 700; padding: 11px; border-radius: 6px; background: var(--card-2); border: 1px solid var(--line-2); letter-spacing: .04em; overflow-x: auto; }
+
+/* resource links */
+.link-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.link-chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px 6px 6px; border-radius: 6px; background: var(--card-2); border: 1px solid var(--line-2); color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700; }
+.link-chip:hover { border-color: rgba(255,255,255,.2); }
+.lc-ico { width: 20px; height: 20px; border-radius: 4px; display: grid; place-items: center; font-size: 10px; color: var(--ink); }
+.link-chip.watch .lc-ico { background: var(--bad); }
+.link-chip.practice .lc-ico { background: var(--accent); font-size: 11px; }
+.link-chips.compact { margin-top: 5px; }
+.link-chips.compact .link-chip { padding: 3px 8px 3px 4px; font-size: 11px; }
+.link-chips.compact .lc-ico { width: 16px; height: 16px; font-size: 8px; }

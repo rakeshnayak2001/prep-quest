@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { useMemo, useState } from 'react'
-import { Jelly, JellyCard, Sheet, Stepper, jellySpring } from '../ui'
+import { Jelly, JellyCard, Sheet, Stepper, LinkChips, jellySpring } from '../ui'
 import { PLAN, STATUSES } from '../store'
 
 const STATUS_C = { 'Not started': 'rgba(255,255,255,0.08)', 'In progress': '#d9c06a', Done: '#86bfa1', Revised: '#83b9bf' }
@@ -67,6 +67,7 @@ export default function Syllabus({ store }) {
                       <div key={t.id} className="topic-row">
                         <div className="topic-main" onClick={() => setOpen(t.id)}>
                           <div className="topic-name">{t.topic}</div>
+                          <LinkChips topic={t} compact />
                           <div className="stars small">{'★'.repeat(s.conf || 0)}<span className="dim">{'★'.repeat(5 - (s.conf || 0))}</span>{s.qs ? ` · ${s.qs} Qs` : ''}{s.acc ? ` · ${s.acc}%` : ''}</div>
                         </div>
                         <Jelly className="status-pill sm" style={{ background: STATUS_C[s.status], color: idx === 0 ? '#a8a297' : '#111' }}
@@ -87,6 +88,8 @@ export default function Syllabus({ store }) {
         {cur && (
           <div className="form">
             <div className="muted small">{cur.section} · {cur.phase} · ~{cur.hours} h planned</div>
+            <label>Learn & practise</label>
+            <LinkChips topic={cur} />
             <label>Status</label>
             <div className="quick-row wrap">
               {STATUSES.map((st) => (

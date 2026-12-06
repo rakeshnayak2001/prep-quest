@@ -188,3 +188,26 @@ export function parsePlan(text = '') {
     return { i, subject, label, body: body.replace(/\s*\(\d+\/\d+\)/, ''), prog: prog ? [Number(prog[1]), Number(prog[2])] : null, star: t.startsWith('★') }
   })
 }
+
+// Find the syllabus topics a plan line refers to
+const TOPICS_BY_LEN = [...planData.topics].sort((a, b) => b.topic.length - a.topic.length)
+const ALIASES = [
+  [/linear seating/i, 'Linear seating arrangement'],
+  [/circular seating/i, 'Circular seating arrangement'],
+  [/\bRCs?\b|reading/i, 'Reading Comprehension (daily)'],
+  [/10 new words|vocab/i, 'Vocabulary from reading'],
+  [/puzzle/i, 'Floor / box puzzles'],
+  [/awareness|newspaper/i, 'Current affairs (last 6 months)'],
+  [/descriptive/i, 'Descriptive: essay & letter (IBPS PO mains)'],
+  [/WAT/i, 'WAT / essay practice'],
+]
+export function topicsFor(text = '') {
+  const found = []
+  let rest = text
+  for (const t of TOPICS_BY_LEN) if (rest.includes(t.topic)) { found.push(t); rest = rest.replace(t.topic, '') }
+  for (const [re, name] of ALIASES) {
+    if (re.test(rest)) { const t = planData.topics.find((x) => x.topic === name); if (t && !found.includes(t)) found.push(t) }
+  }
+  return found.slice(0, 2)
+}
+export const topicFor = (text) => topicsFor(text)[0] || null

@@ -158,3 +158,19 @@ export function Stepper({ value, onChange, step = 0.25, color }) {
     </div>
   )
 }
+
+export function LinkChips({ topic, compact }) {
+  if (!topic) return null
+  const links = [topic.video && { ...topic.video, kind: 'watch' }, topic.practice && { ...topic.practice, kind: 'practice' }].filter(Boolean)
+  return (
+    <div className={'link-chips' + (compact ? ' compact' : '')} onClick={(e) => e.stopPropagation()}>
+      {links.map((l) => (
+        <motion.a key={l.kind} href={l.url} target="_blank" rel="noopener noreferrer" className={'link-chip ' + l.kind}
+          whileTap={jellyTap} whileHover={jellyHover} transition={jellySpring}>
+          <span className="lc-ico">{l.kind === 'watch' ? '▶' : '✎'}</span>
+          <span className="lc-txt">{compact ? (l.kind === 'watch' ? 'Watch' : 'Practice') : l.label}</span>
+        </motion.a>
+      ))}
+    </div>
+  )
+}

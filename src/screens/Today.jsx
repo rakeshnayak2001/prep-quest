@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
-import { Jelly, JellyCard, Ring, BounceNum, Burst, Stepper, Sheet, jellySpring } from '../ui'
+import { Jelly, JellyCard, Ring, BounceNum, Burst, Stepper, Sheet, LinkChips, jellySpring } from '../ui'
 import { Icon, Tile } from '../icons'
-import { SUBJECTS, PLAN, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
+import { SUBJECTS, PLAN, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
 
 const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', deep: '#d9c06a', label: 'Extra' }
 
@@ -89,6 +89,7 @@ export default function Today({ store, date, setDate }) {
                 <div className="plan-body">
                   <div className="plan-label">{it.star && '★ '}{it.label}</div>
                   <div className="plan-text">{it.body}</div>
+                  {topicsFor(it.body).map((tp) => <LinkChips key={tp.id} topic={tp} />)}
                   {it.prog && (
                     <div className="prog">
                       <motion.div className="prog-fill" initial={{ width: 0 }} animate={{ width: `${(it.prog[0] / it.prog[1]) * 100}%` }} transition={{ ...jellySpring, delay: 0.2 + i * 0.05 }} />
