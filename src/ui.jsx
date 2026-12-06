@@ -61,7 +61,7 @@ export function BounceNum({ value, decimals = 1, suffix = '' }) {
 }
 
 // Gooey progress ring
-export function Ring({ value, max, size = 190, stroke = 18, color = '#5ef2b8', children }) {
+export function Ring({ value, max, size = 190, stroke = 14, color = '#d9c06a', children }) {
   const r = (size - stroke) / 2
   const C = 2 * Math.PI * r
   const pct = Math.min(1, max ? value / max : 0)
@@ -72,15 +72,9 @@ export function Ring({ value, max, size = 190, stroke = 18, color = '#5ef2b8', c
     <motion.div className="ring" style={{ width: size, height: size }}
       animate={{ scale: [1, 1.04, 0.98, 1] }} transition={{ duration: 0.7 }} key={Math.round(pct * 100)}>
       <svg width={size} height={size}>
-        <defs>
-          <linearGradient id="ringgrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor={color} />
-            <stop offset="100%" stopColor="#b79bff" />
-          </linearGradient>
-        </defs>
-        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(255,255,255,0.07)" strokeWidth={stroke} fill="none" />
-        <motion.circle cx={size / 2} cy={size / 2} r={r} stroke="url(#ringgrad)" strokeWidth={stroke} fill="none"
-          strokeLinecap="round" opacity={pct > 0 ? 1 : 0} style={{ strokeDasharray: dash, rotate: -90, transformOrigin: '50% 50%' }} />
+        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(255,255,255,0.06)" strokeWidth={stroke} fill="none" />
+        <motion.circle cx={size / 2} cy={size / 2} r={r} stroke={color} strokeWidth={stroke} fill="none"
+          strokeLinecap="butt" opacity={pct > 0 ? 1 : 0} style={{ strokeDasharray: dash, rotate: -90, transformOrigin: '50% 50%' }} />
       </svg>
       <div className="ring-inner">{children}</div>
     </motion.div>
@@ -112,7 +106,7 @@ export function Blobs() {
 // Jelly confetti burst
 export function Burst({ show }) {
   const parts = Array.from({ length: 22 })
-  const colors = ['#5ef2b8', '#b79bff', '#ffb38a', '#7cc8ff', '#ffe27a']
+  const colors = ['#7f8fd0', '#a99fcb', '#d08f86', '#83b9bf', '#d9c06a']
   return (
     <AnimatePresence>
       {show && (

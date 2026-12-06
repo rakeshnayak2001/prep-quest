@@ -2,8 +2,9 @@ import { motion } from 'framer-motion'
 import { useState } from 'react'
 import { Jelly, JellyCard, Sheet, jellySpring } from '../ui'
 import { EXAMS, todayISO, fmt } from '../store'
+import { Icon } from '../icons'
 
-const EXAM_C = { CAT: '#ffb38a', 'IBPS PO Pre': '#7cc8ff', 'IBPS PO Mains': '#2f8fff', 'RRB PO Pre': '#5ef2b8', 'RRB PO Mains': '#14b884', Sectional: '#b79bff' }
+const EXAM_C = { CAT: '#d08f86', 'IBPS PO Pre': '#7f8fd0', 'IBPS PO Mains': '#a99fcb', 'RRB PO Pre': '#86bfa1', 'RRB PO Mains': '#a9c27f', Sectional: '#d9c06a' }
 const blank = () => ({ date: todayISO(), exam: 'CAT', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '' })
 
 function Spark({ pts, color }) {
@@ -40,7 +41,7 @@ export default function Mocks({ store }) {
 
       {byExam.length === 0 && (
         <JellyCard className="empty">
-          <motion.div className="empty-blob" animate={{ borderRadius: ['50% 50% 40% 60%', '40% 60% 55% 45%', '50% 50% 40% 60%'], rotate: [0, 10, 0] }} transition={{ duration: 4, repeat: Infinity }} />
+          <motion.span className="empty-tile" animate={{ rotate: [-6, 4, -6], y: [0, -4, 0] }} transition={{ duration: 3, repeat: Infinity }}><Icon name="plus" size={26} stroke={2.6} /></motion.span>
           <p>No mocks yet. Your first CAT mock is planned for the last Sunday of December, and an IBPS PO prelims mock on the second Sunday.</p>
         </JellyCard>
       )}

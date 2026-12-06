@@ -23,12 +23,12 @@ export default function Stats({ store }) {
   const cur = phaseFor(today)
 
   const tiles = [
-    { l: 'Adherence', v: target ? (actual / target) * 100 : 0, d: 0, s: '%', c: '#5ef2b8' },
-    { l: 'Hours studied', v: actual, d: 1, s: '', c: '#b79bff' },
-    { l: 'Day streak', v: streak(store), d: 0, s: '', c: '#ffb38a' },
-    { l: 'Days missed', v: missed, d: 0, s: '', c: '#ff6b8a' },
-    { l: 'Targets met', v: met, d: 0, s: '', c: '#ffe27a' },
-    { l: 'RC days', v: rc, d: 0, s: '', c: '#7cc8ff' },
+    { l: 'Adherence', v: target ? (actual / target) * 100 : 0, d: 0, s: '%', c: '#d9c06a' },
+    { l: 'Hours studied', v: actual, d: 1, s: '', c: '#7f8fd0' },
+    { l: 'Day streak', v: streak(store), d: 0, s: '', c: '#cfa074' },
+    { l: 'Days missed', v: missed, d: 0, s: '', c: '#d08f86' },
+    { l: 'Targets met', v: met, d: 0, s: '', c: '#86bfa1' },
+    { l: 'RC days', v: rc, d: 0, s: '', c: '#83b9bf' },
   ]
 
   return (
@@ -37,8 +37,8 @@ export default function Stats({ store }) {
       <div className="tile-grid">
         {tiles.map((t, i) => (
           <JellyCard key={t.l} i={i} className="tile" style={{ '--c': t.c }}>
-            <div className="tile-v" style={{ color: t.c }}><BounceNum value={t.v} decimals={t.d} suffix={t.s} /></div>
-            <div className="tile-l">{t.l}</div>
+            <div className="tile-v"><BounceNum value={t.v} decimals={t.d} suffix={t.s} /></div>
+            <div className="tile-l"><span style={{ background: t.c }} />{t.l}</div>
           </JellyCard>
         ))}
       </div>

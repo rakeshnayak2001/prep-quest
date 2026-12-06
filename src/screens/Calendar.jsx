@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Jelly, JellyCard, jellySpring } from '../ui'
 import { PLAN, FIRST_DAY, LAST_DAY, iso, parseISO, dayStatus, totalH, todayISO } from '../store'
 
-const COLORS = { met: '#5ef2b8', short: '#ffe27a', missed: '#ff6b8a', today: '#b79bff', future: 'rgba(255,255,255,0.06)' }
+const COLORS = { met: '#86bfa1', short: '#cfa074', missed: '#d08f86', today: '#d9c06a', future: 'rgba(255,255,255,0.06)' }
 
 export default function Calendar({ store, openDay }) {
   const t = parseISO(todayISO())
