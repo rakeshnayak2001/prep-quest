@@ -1,9 +1,10 @@
 import { motion, AnimatePresence } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
 import { Jelly, JellyCard, Ring, BounceNum, Burst, Stepper, Sheet, jellySpring } from '../ui'
+import { Icon, Tile } from '../icons'
 import { SUBJECTS, PLAN, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
 
-const subj = (k) => SUBJECTS.find((s) => s.key === k) || { color: '#d9d4ff', deep: '#9a93c9', label: 'Extra' }
+const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', deep: '#d9c06a', label: 'Extra' }
 
 export default function Today({ store, date, setDate }) {
   const today = todayISO()
@@ -34,11 +35,11 @@ export default function Today({ store, date, setDate }) {
         <div className="today-title">
           <motion.div key={date} initial={{ y: -10, opacity: 0, scaleY: 1.3 }} animate={{ y: 0, opacity: 1, scaleY: 1 }} transition={jellySpring}>
             <div className="eyebrow">{isToday ? 'Today' : date < today ? 'Past day' : 'Upcoming'}</div>
-            <h1>{fmt(date, { weekday: 'long', day: 'numeric', month: 'short' })}</h1>
+            <h1>{fmt(date, { weekday: 'long' })}, <mark>{fmt(date, { day: 'numeric', month: 'short' })}</mark></h1>
           </motion.div>
           <div className="chips">
             {phase && <span className="chip">{phase.name}</span>}
-            <span className="chip flame">🔥 {streak(store)} day streak</span>
+            <span className="chip flame"><Icon name="flame" size={13} /> {streak(store)} day streak</span>
             {st === 'missed' && <span className="chip bad">Missed</span>}
           </div>
         </div>
@@ -48,7 +49,7 @@ export default function Today({ store, date, setDate }) {
 
       <div className="hero">
         <div className="ring-wrap">
-          <Ring value={total} max={target}>
+          <Ring value={total} max={target} size={150} stroke={12}>
             <div className="ring-num"><BounceNum value={total} /></div>
             <Jelly className="ring-sub" onClick={() => setTgtOpen(true)} title="Change target">of {target} h ✎</Jelly>
           </Ring>
@@ -80,9 +81,11 @@ export default function Today({ store, date, setDate }) {
             return (
               <JellyCard key={date + i} i={i} className={'plan-card ' + (done ? 'done' : '')} style={{ '--c': s.color, '--d': s.deep }}
                 onClick={() => store.setDay(date, { done: { ...(day.done || {}), [it.i]: !done } })}>
-                <motion.div className="check" animate={done ? { scale: [1, 1.35, 0.9, 1], background: s.color } : { scale: 1, background: 'rgba(255,255,255,0.06)' }} transition={{ duration: 0.45 }}>
-                  {done ? '✓' : ''}
-                </motion.div>
+                <motion.span className="plan-tile" style={{ background: done ? '#e6e2da' : s.color }}
+                  animate={done ? { rotate: [0, -10, 6, 0], scale: [1, 1.18, 0.94, 1] } : { rotate: -4, scale: 1 }}
+                  whileHover={{ rotate: 4, scale: 1.08 }} transition={{ duration: 0.45 }}>
+                  <Icon name={done ? 'check' : it.subject} size={20} stroke={done ? 3 : 2.2} />
+                </motion.span>
                 <div className="plan-body">
                   <div className="plan-label">{it.star && '★ '}{it.label}</div>
                   <div className="plan-text">{it.body}</div>
@@ -104,7 +107,7 @@ export default function Today({ store, date, setDate }) {
         <div className="log-grid">
           {SUBJECTS.map((s, i) => (
             <JellyCard key={s.key} i={i} className="log-card" style={{ '--c': s.color }}>
-              <div className="log-label"><span className="dotc" style={{ background: s.color }} />{s.label}</div>
+              <div className="log-label"><Tile name={s.key} color={s.color} size={30} icon={16} />{s.label}</div>
               <Stepper value={Number(day.h?.[s.key] || 0)} color={s.color} onChange={(v) => store.setDay(date, { h: { [s.key]: v } })} />
             </JellyCard>
           ))}
@@ -126,7 +129,7 @@ export default function Today({ store, date, setDate }) {
             <JellyCard key={d} i={i} className="next-card" onClick={() => setDate(d)}>
               <div className="next-date">{fmt(d)}</div>
               <div className="next-tgt">{store.target(d)} h</div>
-              <div className="next-plan">{parsePlan(PLAN.days[d].plan).slice(0, 3).map((p) => <div key={p.i} style={{ color: subj(p.subject).color }}>• {p.body.slice(0, 42)}</div>)}</div>
+              <div className="next-plan">{parsePlan(PLAN.days[d].plan).slice(0, 3).map((p) => <div key={p.i} className="next-line"><span style={{ background: subj(p.subject).color }} />{p.body.slice(0, 42)}</div>)}</div>
             </JellyCard>
           ))}
         </div>
@@ -134,7 +137,7 @@ export default function Today({ store, date, setDate }) {
 
       <Sheet open={tgtOpen} onClose={() => setTgtOpen(false)} title="Target hours for this day">
         <p className="muted">Default is 4 h on weekdays and 6 h on weekends.</p>
-        <Stepper value={target} step={0.5} color="#5ef2b8" onChange={(v) => store.setTarget(date, v)} />
+        <Stepper value={target} step={0.5} color="#d9c06a" onChange={(v) => store.setTarget(date, v)} />
         <div className="quick-row">
           {[2, 3, 4, 6].map((v) => <Jelly key={v} className={'pill ' + (v === target ? 'active' : '')} onClick={() => store.setTarget(date, v)}>{v} h</Jelly>)}
         </div>

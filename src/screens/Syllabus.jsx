@@ -3,8 +3,8 @@ import { useMemo, useState } from 'react'
 import { Jelly, JellyCard, Sheet, Stepper, jellySpring } from '../ui'
 import { PLAN, STATUSES } from '../store'
 
-const STATUS_C = { 'Not started': 'rgba(255,255,255,0.12)', 'In progress': '#ffe27a', Done: '#5ef2b8', Revised: '#7cc8ff' }
-const EXAM_C = { Both: '#b79bff', Bank: '#7cc8ff', CAT: '#ffb38a' }
+const STATUS_C = { 'Not started': 'rgba(255,255,255,0.08)', 'In progress': '#d9c06a', Done: '#86bfa1', Revised: '#83b9bf' }
+const EXAM_C = { Both: '#d9c06a', Bank: '#83b9bf', CAT: '#d08f86' }
 
 export default function Syllabus({ store }) {
   const [filter, setFilter] = useState('All')
@@ -69,7 +69,7 @@ export default function Syllabus({ store }) {
                           <div className="topic-name">{t.topic}</div>
                           <div className="stars small">{'★'.repeat(s.conf || 0)}<span className="dim">{'★'.repeat(5 - (s.conf || 0))}</span>{s.qs ? ` · ${s.qs} Qs` : ''}{s.acc ? ` · ${s.acc}%` : ''}</div>
                         </div>
-                        <Jelly className="status-pill sm" style={{ background: STATUS_C[s.status], color: idx === 0 ? '#cfc9ef' : '#14112a' }}
+                        <Jelly className="status-pill sm" style={{ background: STATUS_C[s.status], color: idx === 0 ? '#a8a297' : '#111' }}
                           onClick={() => store.setTopic(t.id, { status: STATUSES[(idx + 1) % STATUSES.length] })}>
                           <motion.span key={s.status} initial={{ scaleY: 0.4 }} animate={{ scaleY: 1 }} transition={jellySpring} style={{ display: 'inline-block' }}>{s.status}</motion.span>
                         </Jelly>
@@ -97,12 +97,12 @@ export default function Syllabus({ store }) {
             <div className="quick-row">
               {[1, 2, 3, 4, 5].map((n) => (
                 <motion.button key={n} className="star-btn" whileTap={{ scale: 1.5, rotate: 20 }} transition={jellySpring}
-                  style={{ color: n <= (curS.conf || 0) ? '#ffe27a' : 'rgba(255,255,255,0.2)' }}
+                  style={{ color: n <= (curS.conf || 0) ? '#d9c06a' : 'rgba(255,255,255,0.15)' }}
                   onClick={() => store.setTopic(cur.id, { conf: n })}>★</motion.button>
               ))}
             </div>
             <label>Questions practiced</label>
-            <Stepper value={Number(curS.qs || 0)} step={5} color="#5ef2b8" onChange={(v) => store.setTopic(cur.id, { qs: v })} />
+            <Stepper value={Number(curS.qs || 0)} step={5} color="#d9c06a" onChange={(v) => store.setTopic(cur.id, { qs: v })} />
             <label>Accuracy %</label>
             <input type="number" inputMode="numeric" className="input" value={curS.acc ?? ''} placeholder="e.g. 78" onChange={(e) => store.setTopic(cur.id, { acc: e.target.value })} />
             <label>Notes / formulas</label>

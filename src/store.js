@@ -2,11 +2,11 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import planData from './data/plan.json'
 
 export const SUBJECTS = [
-  { key: 'quant', label: 'Quant', short: 'QA', color: '#5ef2b8', deep: '#14b884' },
-  { key: 'reasoning', label: 'Reasoning / LR', short: 'LR', color: '#b79bff', deep: '#7a5cff' },
-  { key: 'english', label: 'English / RC', short: 'RC', color: '#ffb38a', deep: '#ff7a45' },
-  { key: 'awareness', label: 'Awareness', short: 'GA', color: '#7cc8ff', deep: '#2f8fff' },
-  { key: 'mock', label: 'Mock / analysis', short: 'MK', color: '#ffe27a', deep: '#f5b800' },
+  { key: 'quant', label: 'Quant', short: 'QA', color: '#7f8fd0', deep: '#7f8fd0' },
+  { key: 'reasoning', label: 'Reasoning / LR', short: 'LR', color: '#a99fcb', deep: '#a99fcb' },
+  { key: 'english', label: 'English / RC', short: 'RC', color: '#d08f86', deep: '#d08f86' },
+  { key: 'awareness', label: 'Awareness', short: 'GA', color: '#83b9bf', deep: '#83b9bf' },
+  { key: 'mock', label: 'Mock / analysis', short: 'MK', color: '#a9c27f', deep: '#a9c27f' },
 ]
 export const EXAMS = ['CAT', 'IBPS PO Pre', 'IBPS PO Mains', 'RRB PO Pre', 'RRB PO Mains', 'Sectional']
 export const STATUSES = ['Not started', 'In progress', 'Done', 'Revised']

@@ -1,20 +1,14 @@
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion'
 import { useState } from 'react'
 import { useStore, todayISO, FIRST_DAY, LAST_DAY } from './store'
-import { Blobs, jellySpring } from './ui'
+import { jellySpring } from './ui'
+import { Icon } from './icons'
 import Today from './screens/Today'
 import Calendar from './screens/Calendar'
 import Syllabus from './screens/Syllabus'
 import Mocks from './screens/Mocks'
 import Stats from './screens/Stats'
 
-const I = {
-  today: <path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 8a4 4 0 100 8 4 4 0 000-8z" />,
-  calendar: <path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" />,
-  syllabus: <path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3V4zM5 17a3 3 0 013-3h11M9 8h6" />,
-  mocks: <path d="M4 19l5-6 4 3 7-9M15 7h5v5" />,
-  stats: <path d="M5 20V10M12 20V4M19 20v-7" />,
-}
 const TABS = [
   { id: 'today', label: 'Today' },
   { id: 'calendar', label: 'Calendar' },
@@ -40,15 +34,14 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <Blobs />
       <div className="shell">
         <nav className="tabbar">
-          <div className="brand"><motion.span className="brand-blob" animate={{ borderRadius: ['40% 60% 55% 45%', '60% 40% 45% 55%', '40% 60% 55% 45%'], rotate: [0, 20, 0] }} transition={{ duration: 5, repeat: Infinity }} />Prep Quest</div>
+          <div className="brand"><motion.span className="brand-mark" whileHover={{ rotate: -8, scaleX: 1.1, scaleY: 0.9 }} transition={jellySpring}><Icon name="check" size={16} stroke={3} /></motion.span>PREP QUEST</div>
           {TABS.map((tb) => (
             <motion.button key={tb.id} className={'tab ' + (tab === tb.id ? 'active' : '')} onClick={() => setTab(tb.id)}
               whileTap={{ scaleX: 1.2, scaleY: 0.82 }} transition={jellySpring}>
               {tab === tb.id && <motion.span layoutId="tabBlob" className="tab-blob" transition={{ type: 'spring', stiffness: 420, damping: 22 }} />}
-              <svg viewBox="0 0 24 24" className="tab-ico" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">{I[tb.id]}</svg>
+              <span className="tab-ico"><Icon name={tb.id} size={20} /></span>
               <span className="tab-txt">{tb.label}</span>
             </motion.button>
           ))}
