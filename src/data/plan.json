@@ -50,7 +50,15 @@
 "topic": "Percentages",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Rodha · Percentages",
+"url": "https://www.youtube.com/results?search_query=Rodha+percentages+CAT"
+},
+"practice": {
+"label": "IndiaBix · Percentage",
+"url": "https://www.indiabix.com/aptitude/percentage/"
+}
 },
 {
 "id": 2,
@@ -58,7 +66,15 @@
 "topic": "Ratio & Proportion",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Ratio & Proportion",
+"url": "https://www.youtube.com/results?search_query=Rodha+ratio+proportion+CAT"
+},
+"practice": {
+"label": "IndiaBix · Ratio & Proportion",
+"url": "https://www.indiabix.com/aptitude/ratio-and-proportion/"
+}
 },
 {
 "id": 3,
@@ -66,7 +82,15 @@
 "topic": "Profit, Loss & Discount",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Rodha · Profit & Loss",
+"url": "https://www.youtube.com/results?search_query=Rodha+profit+loss+discount+CAT"
+},
+"practice": {
+"label": "IndiaBix · Profit & Loss",
+"url": "https://www.indiabix.com/aptitude/profit-and-loss/"
+}
 },
 {
 "id": 4,
@@ -74,7 +98,15 @@
 "topic": "Simple & Compound Interest",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · SI & CI",
+"url": "https://www.youtube.com/results?search_query=Rodha+simple+compound+interest+CAT"
+},
+"practice": {
+"label": "IndiaBix · Compound Interest",
+"url": "https://www.indiabix.com/aptitude/compound-interest/"
+}
 },
 {
 "id": 5,
@@ -82,7 +114,15 @@
 "topic": "Averages",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Rodha · Averages",
+"url": "https://www.youtube.com/results?search_query=Rodha+averages+CAT"
+},
+"practice": {
+"label": "IndiaBix · Average",
+"url": "https://www.indiabix.com/aptitude/average/"
+}
 },
 {
 "id": 6,
@@ -90,7 +130,15 @@
 "topic": "Mixtures & Alligations",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Mixtures & Alligations",
+"url": "https://www.youtube.com/results?search_query=Rodha+mixtures+alligation+CAT"
+},
+"practice": {
+"label": "IndiaBix · Alligation",
+"url": "https://www.indiabix.com/aptitude/alligation-or-mixture/"
+}
 },
 {
 "id": 7,
@@ -98,7 +146,15 @@
 "topic": "Time, Speed & Distance (boats, trains)",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 10
+"hours": 10,
+"video": {
+"label": "Rodha · Time Speed Distance",
+"url": "https://www.youtube.com/results?search_query=Rodha+time+speed+distance+CAT"
+},
+"practice": {
+"label": "IndiaBix · Time & Distance",
+"url": "https://www.indiabix.com/aptitude/time-and-distance/"
+}
 },
 {
 "id": 8,
@@ -106,7 +162,15 @@
 "topic": "Time & Work (pipes)",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Rodha · Time & Work",
+"url": "https://www.youtube.com/results?search_query=Rodha+time+and+work+CAT"
+},
+"practice": {
+"label": "IndiaBix · Time & Work",
+"url": "https://www.indiabix.com/aptitude/time-and-work/"
+}
 },
 {
 "id": 9,
@@ -114,7 +178,15 @@
 "topic": "Partnership",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "Partnership · bank exam",
+"url": "https://www.youtube.com/results?search_query=partnership+aptitude+bank+exam+Adda247"
+},
+"practice": {
+"label": "IndiaBix · Partnership",
+"url": "https://www.indiabix.com/aptitude/partnership/"
+}
 },
 {
 "id": 10,
@@ -122,7 +194,15 @@
 "topic": "Number System basics",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 10
+"hours": 10,
+"video": {
+"label": "Rodha · Number System",
+"url": "https://www.youtube.com/results?search_query=Rodha+number+system+CAT+basics"
+},
+"practice": {
+"label": "IndiaBix · Numbers",
+"url": "https://www.indiabix.com/aptitude/numbers/"
+}
 },
 {
 "id": 11,
@@ -130,7 +210,15 @@
 "topic": "Table DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Elites Grid · Table DI",
+"url": "https://www.youtube.com/results?search_query=Elites+Grid+table+data+interpretation+CAT"
+},
+"practice": {
+"label": "IndiaBix · Table charts",
+"url": "https://www.indiabix.com/data-interpretation/table-charts/"
+}
 },
 {
 "id": 12,
@@ -138,7 +226,15 @@
 "topic": "Bar / Line graph DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Bar & line graph DI",
+"url": "https://www.youtube.com/results?search_query=bar+line+graph+data+interpretation+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Bar charts",
+"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+}
 },
 {
 "id": 13,
@@ -146,7 +242,15 @@
 "topic": "Pie chart DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Pie chart DI",
+"url": "https://www.youtube.com/results?search_query=pie+chart+data+interpretation+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Pie charts",
+"url": "https://www.indiabix.com/data-interpretation/pie-charts/"
+}
 },
 {
 "id": 14,
@@ -154,7 +258,15 @@
 "topic": "Caselet DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Caselet DI",
+"url": "https://www.youtube.com/results?search_query=caselet+DI+IBPS+PO+mains"
+},
+"practice": {
+"label": "IndiaBix · Line charts",
+"url": "https://www.indiabix.com/data-interpretation/line-charts/"
+}
 },
 {
 "id": 15,
@@ -162,7 +274,15 @@
 "topic": "Missing-data DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Missing DI",
+"url": "https://www.youtube.com/results?search_query=missing+data+interpretation+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Table charts",
+"url": "https://www.indiabix.com/data-interpretation/table-charts/"
+}
 },
 {
 "id": 16,
@@ -170,7 +290,15 @@
 "topic": "Arithmetic-based DI",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Arithmetic DI",
+"url": "https://www.youtube.com/results?search_query=arithmetic+DI+IBPS+PO+mains"
+},
+"practice": {
+"label": "IndiaBix · Bar charts",
+"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+}
 },
 {
 "id": 17,
@@ -178,7 +306,15 @@
 "topic": "Simplification & Approximation",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Bankers Ground · Banking Maths",
+"url": "https://www.youtube.com/playlist?list=PLTpmVRmIiH4GuNvvEmbGjLTZZ2MZTgBlq"
+},
+"practice": {
+"label": "IndiaBix · Simplification",
+"url": "https://www.indiabix.com/aptitude/simplification/"
+}
 },
 {
 "id": 18,
@@ -186,7 +322,15 @@
 "topic": "Number Series (missing / wrong)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Adda247 · Number series",
+"url": "https://www.youtube.com/results?search_query=Adda247+number+series+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Number series",
+"url": "https://www.indiabix.com/logical-reasoning/number-series/"
+}
 },
 {
 "id": 19,
@@ -194,7 +338,12 @@
 "topic": "Quadratic Equations comparison",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Adda247 · Quadratic equations",
+"url": "https://www.youtube.com/results?search_query=Adda247+quadratic+equation+bank+exam"
+},
+"practice": null
 },
 {
 "id": 20,
@@ -202,7 +351,12 @@
 "topic": "Quantity Comparison",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Adda247 · Quantity comparison",
+"url": "https://www.youtube.com/results?search_query=Adda247+quantity+comparison+bank+exam"
+},
+"practice": null
 },
 {
 "id": 21,
@@ -210,7 +364,15 @@
 "topic": "Data Sufficiency (quant)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Data sufficiency quant",
+"url": "https://www.youtube.com/results?search_query=data+sufficiency+quant+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Data sufficiency",
+"url": "https://www.indiabix.com/verbal-reasoning/data-sufficiency/"
+}
 },
 {
 "id": 22,
@@ -218,7 +380,12 @@
 "topic": "Linear & Quadratic Equations",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Rodha · Equations",
+"url": "https://www.youtube.com/results?search_query=Rodha+linear+quadratic+equations+CAT"
+},
+"practice": null
 },
 {
 "id": 23,
@@ -226,7 +393,12 @@
 "topic": "Inequalities & Modulus",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Inequalities & Modulus",
+"url": "https://www.youtube.com/results?search_query=Rodha+inequalities+modulus+CAT"
+},
+"practice": null
 },
 {
 "id": 24,
@@ -234,7 +406,12 @@
 "topic": "Functions & Graphs",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Functions",
+"url": "https://www.youtube.com/results?search_query=Rodha+functions+graphs+CAT"
+},
+"practice": null
 },
 {
 "id": 25,
@@ -242,7 +419,15 @@
 "topic": "Logarithms",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Rodha · Logarithms",
+"url": "https://www.youtube.com/results?search_query=Rodha+logarithms+CAT"
+},
+"practice": {
+"label": "IndiaBix · Logarithm",
+"url": "https://www.indiabix.com/aptitude/logarithm/"
+}
 },
 {
 "id": 26,
@@ -250,7 +435,12 @@
 "topic": "Progressions (AP/GP)",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Progressions",
+"url": "https://www.youtube.com/results?search_query=Rodha+progressions+AP+GP+CAT"
+},
+"practice": null
 },
 {
 "id": 27,
@@ -258,7 +448,12 @@
 "topic": "Geometry – triangles, circles, polygons",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 14
+"hours": 14,
+"video": {
+"label": "Rodha · Geometry",
+"url": "https://www.youtube.com/results?search_query=Rodha+geometry+triangles+circles+CAT"
+},
+"practice": null
 },
 {
 "id": 28,
@@ -266,7 +461,15 @@
 "topic": "Mensuration",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Mensuration",
+"url": "https://www.youtube.com/results?search_query=Rodha+mensuration+CAT"
+},
+"practice": {
+"label": "IndiaBix · Volume & Surface Area",
+"url": "https://www.indiabix.com/aptitude/volume-and-surface-area/"
+}
 },
 {
 "id": 29,
@@ -274,7 +477,12 @@
 "topic": "Coordinate Geometry",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Rodha · Coordinate Geometry",
+"url": "https://www.youtube.com/results?search_query=Rodha+coordinate+geometry+CAT"
+},
+"practice": null
 },
 {
 "id": 30,
@@ -282,7 +490,15 @@
 "topic": "Permutations & Combinations",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Rodha · P&C",
+"url": "https://www.youtube.com/results?search_query=Rodha+permutation+combination+CAT"
+},
+"practice": {
+"label": "IndiaBix · P&C",
+"url": "https://www.indiabix.com/aptitude/permutation-and-combination/"
+}
 },
 {
 "id": 31,
@@ -290,7 +506,15 @@
 "topic": "Probability",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Rodha · Probability",
+"url": "https://www.youtube.com/results?search_query=Rodha+probability+CAT"
+},
+"practice": {
+"label": "IndiaBix · Probability",
+"url": "https://www.indiabix.com/aptitude/probability/"
+}
 },
 {
 "id": 32,
@@ -298,7 +522,15 @@
 "topic": "Set Theory / Venn (quant)",
 "exam": "CAT",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Set theory CAT",
+"url": "https://www.youtube.com/results?search_query=set+theory+venn+diagram+CAT+quant"
+},
+"practice": {
+"label": "IndiaBix · Venn diagrams",
+"url": "https://www.indiabix.com/verbal-reasoning/venn-diagrams/"
+}
 },
 {
 "id": 33,
@@ -306,7 +538,15 @@
 "topic": "Linear seating arrangement",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Bankers Ground · Banking Reasoning",
+"url": "https://www.youtube.com/playlist?list=PLTpmVRmIiH4E_EgYaTOUvn36CCfvlkZdv"
+},
+"practice": {
+"label": "IndiaBix · Seating arrangement",
+"url": "https://www.indiabix.com/verbal-reasoning/seating-arrangement/"
+}
 },
 {
 "id": 34,
@@ -314,7 +554,15 @@
 "topic": "Circular seating arrangement",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Circular seating",
+"url": "https://www.youtube.com/results?search_query=circular+seating+arrangement+bank+PO+puzzle"
+},
+"practice": {
+"label": "IndiaBix · Seating arrangement",
+"url": "https://www.indiabix.com/verbal-reasoning/seating-arrangement/"
+}
 },
 {
 "id": 35,
@@ -322,7 +570,15 @@
 "topic": "Floor / box puzzles",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Floor & box puzzles",
+"url": "https://www.youtube.com/results?search_query=floor+box+puzzle+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Logical problems",
+"url": "https://www.indiabix.com/logical-reasoning/logical-problems/"
+}
 },
 {
 "id": 36,
@@ -330,7 +586,15 @@
 "topic": "Scheduling puzzles (days, months)",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Scheduling puzzles",
+"url": "https://www.youtube.com/results?search_query=scheduling+puzzle+days+months+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Logical problems",
+"url": "https://www.indiabix.com/logical-reasoning/logical-problems/"
+}
 },
 {
 "id": 37,
@@ -338,7 +602,15 @@
 "topic": "Distribution / comparison puzzles",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Distribution puzzles",
+"url": "https://www.youtube.com/results?search_query=distribution+comparison+puzzle+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Logical games",
+"url": "https://www.indiabix.com/logical-reasoning/logical-games/"
+}
 },
 {
 "id": 38,
@@ -346,7 +618,15 @@
 "topic": "Order & ranking",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 2
+"hours": 2,
+"video": {
+"label": "Order & ranking",
+"url": "https://www.youtube.com/results?search_query=order+ranking+reasoning+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Logical sequence",
+"url": "https://www.indiabix.com/verbal-reasoning/logical-sequence-of-words/"
+}
 },
 {
 "id": 39,
@@ -354,7 +634,15 @@
 "topic": "Syllogism",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Syllogism · bank exam",
+"url": "https://www.youtube.com/results?search_query=syllogism+new+pattern+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Syllogism",
+"url": "https://www.indiabix.com/verbal-reasoning/syllogism/"
+}
 },
 {
 "id": 40,
@@ -362,7 +650,12 @@
 "topic": "Coded inequalities",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Coded inequality",
+"url": "https://www.youtube.com/results?search_query=coded+inequality+reasoning+IBPS+PO"
+},
+"practice": null
 },
 {
 "id": 41,
@@ -370,7 +663,15 @@
 "topic": "Blood relations",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "Blood relations",
+"url": "https://www.youtube.com/results?search_query=blood+relation+reasoning+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Blood relations",
+"url": "https://www.indiabix.com/verbal-reasoning/blood-relation-test/"
+}
 },
 {
 "id": 42,
@@ -378,7 +679,15 @@
 "topic": "Direction sense",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "Direction sense",
+"url": "https://www.youtube.com/results?search_query=direction+sense+reasoning+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Direction sense",
+"url": "https://www.indiabix.com/verbal-reasoning/direction-sense-test/"
+}
 },
 {
 "id": 43,
@@ -386,7 +695,15 @@
 "topic": "Coding–decoding (new pattern)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Coding-decoding new pattern",
+"url": "https://www.youtube.com/results?search_query=coding+decoding+new+pattern+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Artificial language",
+"url": "https://www.indiabix.com/logical-reasoning/artificial-language/"
+}
 },
 {
 "id": 44,
@@ -394,7 +711,12 @@
 "topic": "Input–output",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Input-output",
+"url": "https://www.youtube.com/results?search_query=input+output+reasoning+IBPS+PO+mains"
+},
+"practice": null
 },
 {
 "id": 45,
@@ -402,7 +724,15 @@
 "topic": "Data sufficiency (reasoning)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "Data sufficiency reasoning",
+"url": "https://www.youtube.com/results?search_query=data+sufficiency+reasoning+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Data sufficiency",
+"url": "https://www.indiabix.com/verbal-reasoning/data-sufficiency/"
+}
 },
 {
 "id": 46,
@@ -410,7 +740,15 @@
 "topic": "Alphanumeric series",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "Alphanumeric series",
+"url": "https://www.youtube.com/results?search_query=alphanumeric+series+reasoning+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Letter & symbol series",
+"url": "https://www.indiabix.com/logical-reasoning/letter-and-symbol-series/"
+}
 },
 {
 "id": 47,
@@ -418,7 +756,12 @@
 "topic": "Games & tournaments",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Elites Grid · Games & tournaments",
+"url": "https://www.youtube.com/results?search_query=Elites+Grid+games+tournaments+LRDI+CAT"
+},
+"practice": null
 },
 {
 "id": 48,
@@ -426,7 +769,15 @@
 "topic": "Venn-based LR",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Venn LR · CAT",
+"url": "https://www.youtube.com/results?search_query=Elites+Grid+venn+diagram+LRDI+CAT"
+},
+"practice": {
+"label": "IndiaBix · Venn diagrams",
+"url": "https://www.indiabix.com/verbal-reasoning/venn-diagrams/"
+}
 },
 {
 "id": 49,
@@ -434,7 +785,12 @@
 "topic": "Quant-based LR",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Quant-based LR · CAT",
+"url": "https://www.youtube.com/results?search_query=iQuanta+LRDI+150+daily+practice"
+},
+"practice": null
 },
 {
 "id": 50,
@@ -442,7 +798,12 @@
 "topic": "Routes & networks",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Routes & networks · CAT",
+"url": "https://www.youtube.com/results?search_query=routes+and+networks+LRDI+CAT"
+},
+"practice": null
 },
 {
 "id": 51,
@@ -450,7 +811,12 @@
 "topic": "Selection with conditions",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Selection · CAT LR",
+"url": "https://www.youtube.com/results?search_query=selection+with+conditions+LRDI+CAT"
+},
+"practice": null
 },
 {
 "id": 52,
@@ -458,7 +824,15 @@
 "topic": "Reading Comprehension (daily)",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 40
+"hours": 40,
+"video": {
+"label": "iQuanta · Aeon RC practice",
+"url": "https://www.youtube.com/results?search_query=iQuanta+Aeon+essays+RC+practice+CAT"
+},
+"practice": {
+"label": "Aeon essays (daily reading)",
+"url": "https://aeon.co/essays"
+}
 },
 {
 "id": 53,
@@ -466,7 +840,15 @@
 "topic": "Vocabulary from reading",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 10
+"hours": 10,
+"video": {
+"label": "Vocabulary for CAT",
+"url": "https://www.youtube.com/results?search_query=vocabulary+for+CAT+word+roots"
+},
+"practice": {
+"label": "IndiaBix · Synonyms",
+"url": "https://www.indiabix.com/verbal-ability/synonyms/"
+}
 },
 {
 "id": 54,
@@ -474,7 +856,15 @@
 "topic": "Para jumbles",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Para jumbles · CAT",
+"url": "https://www.youtube.com/results?search_query=para+jumbles+CAT+strategy"
+},
+"practice": {
+"label": "IndiaBix · Paragraph formation",
+"url": "https://www.indiabix.com/verbal-ability/paragraph-formation/"
+}
 },
 {
 "id": 55,
@@ -482,7 +872,15 @@
 "topic": "Odd sentence out",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Odd sentence out · CAT",
+"url": "https://www.youtube.com/results?search_query=odd+sentence+out+CAT+VARC"
+},
+"practice": {
+"label": "IndiaBix · Ordering of sentences",
+"url": "https://www.indiabix.com/verbal-ability/ordering-of-sentences/"
+}
 },
 {
 "id": 56,
@@ -490,7 +888,15 @@
 "topic": "Grammar basics",
 "exam": "Both",
 "phase": "P1 Core",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "Grammar for bank exams",
+"url": "https://www.youtube.com/results?search_query=English+grammar+basics+bank+exam"
+},
+"practice": {
+"label": "IndiaBix · Sentence correction",
+"url": "https://www.indiabix.com/verbal-ability/sentence-correction/"
+}
 },
 {
 "id": 57,
@@ -498,7 +904,15 @@
 "topic": "Error spotting",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Error spotting",
+"url": "https://www.youtube.com/results?search_query=error+spotting+IBPS+PO+English"
+},
+"practice": {
+"label": "IndiaBix · Spotting errors",
+"url": "https://www.indiabix.com/verbal-ability/spotting-errors/"
+}
 },
 {
 "id": 58,
@@ -506,7 +920,15 @@
 "topic": "Fillers / cloze test",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Cloze test & fillers",
+"url": "https://www.youtube.com/results?search_query=cloze+test+fillers+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Cloze test",
+"url": "https://www.indiabix.com/verbal-ability/closet-test/"
+}
 },
 {
 "id": 59,
@@ -514,7 +936,15 @@
 "topic": "Word usage / word swap",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Word usage / swap",
+"url": "https://www.youtube.com/results?search_query=word+swap+word+usage+IBPS+PO+English"
+},
+"practice": {
+"label": "IndiaBix · Selecting words",
+"url": "https://www.indiabix.com/verbal-ability/selecting-words/"
+}
 },
 {
 "id": 60,
@@ -522,7 +952,12 @@
 "topic": "Descriptive: essay & letter (IBPS PO mains)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 8
+"hours": 8,
+"video": {
+"label": "IBPS PO descriptive writing",
+"url": "https://www.youtube.com/results?search_query=IBPS+PO+mains+descriptive+essay+letter+writing"
+},
+"practice": null
 },
 {
 "id": 61,
@@ -530,7 +965,12 @@
 "topic": "Para summary",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Para summary · CAT",
+"url": "https://www.youtube.com/results?search_query=para+summary+CAT+VARC+strategy"
+},
+"practice": null
 },
 {
 "id": 62,
@@ -538,7 +978,12 @@
 "topic": "Para completion",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Para completion · CAT",
+"url": "https://www.youtube.com/results?search_query=para+completion+CAT+VARC"
+},
+"practice": null
 },
 {
 "id": 63,
@@ -546,7 +991,15 @@
 "topic": "Advanced RC (inference, tone, author view)",
 "exam": "CAT",
 "phase": "P3 Final",
-"hours": 15
+"hours": 15,
+"video": {
+"label": "iQuanta · Aeon RC practice",
+"url": "https://www.youtube.com/results?search_query=iQuanta+Aeon+essays+RC+practice+CAT"
+},
+"practice": {
+"label": "Aeon essays (daily reading)",
+"url": "https://aeon.co/essays"
+}
 },
 {
 "id": 64,
@@ -554,7 +1007,15 @@
 "topic": "Banking awareness (RBI, monetary policy)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 15
+"hours": 15,
+"video": {
+"label": "Banking awareness",
+"url": "https://www.youtube.com/results?search_query=banking+awareness+IBPS+PO+mains+complete"
+},
+"practice": {
+"label": "RBI (official site)",
+"url": "https://www.rbi.org.in/"
+}
 },
 {
 "id": 65,
@@ -562,7 +1023,12 @@
 "topic": "Financial awareness (budget, economy)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 10
+"hours": 10,
+"video": {
+"label": "Financial awareness",
+"url": "https://www.youtube.com/results?search_query=financial+awareness+budget+economy+IBPS+PO"
+},
+"practice": null
 },
 {
 "id": 66,
@@ -570,7 +1036,15 @@
 "topic": "Current affairs (last 6 months)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 20
+"hours": 20,
+"video": {
+"label": "AffairsCloud · monthly current affairs",
+"url": "https://www.youtube.com/results?search_query=AffairsCloud+monthly+current+affairs"
+},
+"practice": {
+"label": "AffairsCloud (daily current affairs)",
+"url": "https://affairscloud.com/"
+}
 },
 {
 "id": 67,
@@ -578,7 +1052,12 @@
 "topic": "Static GK",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Static GK for bank exams",
+"url": "https://www.youtube.com/results?search_query=static+GK+bank+exams+complete"
+},
+"practice": null
 },
 {
 "id": 68,
@@ -586,7 +1065,12 @@
 "topic": "Computer awareness (IBPS & RRB mains)",
 "exam": "Bank",
 "phase": "P2 Speed + Bank",
-"hours": 4
+"hours": 4,
+"video": {
+"label": "Computer awareness",
+"url": "https://www.youtube.com/results?search_query=computer+awareness+IBPS+RRB+PO+mains"
+},
+"practice": null
 },
 {
 "id": 69,
@@ -594,7 +1078,12 @@
 "topic": "Career-switch story (why management / banking)",
 "exam": "Both",
 "phase": "P3 Final",
-"hours": 3
+"hours": 3,
+"video": {
+"label": "iQuanta · GDPI prep",
+"url": "https://www.youtube.com/results?search_query=iQuanta+CAT+GDPI+preparation+why+MBA"
+},
+"practice": null
 },
 {
 "id": 70,
@@ -602,7 +1091,12 @@
 "topic": "Current business & banking topics",
 "exam": "Both",
 "phase": "P3 Final",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "Business news for GDPI",
+"url": "https://www.youtube.com/results?search_query=current+business+topics+MBA+interview"
+},
+"practice": null
 },
 {
 "id": 71,
@@ -610,7 +1104,12 @@
 "topic": "WAT / essay practice",
 "exam": "Both",
 "phase": "P3 Final",
-"hours": 6
+"hours": 6,
+"video": {
+"label": "WAT practice · IIM",
+"url": "https://www.youtube.com/results?search_query=IIM+WAT+essay+practice+topics"
+},
+"practice": null
 }
 ],
 "schedule": [
