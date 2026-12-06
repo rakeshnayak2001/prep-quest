@@ -1,0 +1,14 @@
+{
+  "name": "Prep Quest",
+  "short_name": "Prep Quest",
+  "description": "Daily study tracker for CAT, IBPS PO and RRB PO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e0b1d",
+  "theme_color": "#0e0b1d",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
