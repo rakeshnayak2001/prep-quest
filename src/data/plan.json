@@ -9,22 +9,22 @@
 "name": "P1 Foundation",
 "start": "2026-12-07",
 "end": "2027-03-31",
-"focus": "QA arithmetic + number system + basic algebra; DILR basics (arrangements, puzzles, DI charts); daily RC + VA",
-"milestone": "1 full CAT mock on the last Sunday of each month (baseline)"
+"focus": "Arithmetic, number system, algebra basics; DILR set types; 2 RCs a day",
+"milestone": "Baseline mock Sun 13 Dec, then 1 full mock on the last Sunday of each month"
 },
 {
 "name": "P2 Build",
 "start": "2027-04-01",
 "end": "2027-07-31",
-"focus": "Advanced algebra, geometry, modern maths; advanced DILR set types; advanced RC; weekly sectional tests",
-"milestone": "Full mock every other Sunday + weekly sectionals"
+"focus": "Finish algebra, geometry, modern maths, advanced DILR; switch practice to CAT PYQs",
+"milestone": "Full mock every other Sunday + a sectional every Saturday. Buy one mock series by July"
 },
 {
 "name": "P3 Mock phase",
 "start": "2027-08-01",
 "end": "2027-11-27",
-"focus": "PYQs, sectionals, full mocks + deep analysis, weak-topic repair",
-"milestone": "Register for CAT (Aug–Sep, check iimcat.ac.in); 1 mock/week in Aug–Sep, 2/week from Oct"
+"focus": "PYQs, mocks, deep analysis, weak-topic repair",
+"milestone": "Register for CAT (Aug–Sep, iimcat.ac.in). Aug–Sep: 1 mock + 1 sectional a week · Oct–Nov: 2 mocks a week · taper the last 3 days"
 },
 {
 "name": "CAT day",
@@ -38,7 +38,7 @@
 "start": "2027-11-29",
 "end": "2027-12-31",
 "focus": "WAT essays, interview story, current business topics",
-"milestone": "IIM calls usually come Jan–Feb"
+"milestone": "IIM / IIT calls usually come Jan–Feb"
 }
 ],
 "topics": [
@@ -55,6 +55,10 @@
 "practice": {
 "label": "IndiaBix · Percentage",
 "url": "https://www.indiabix.com/aptitude/percentage/"
+},
+"pyq": {
+"label": "CAT PYQs · Percentages",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Percentages+cracku"
 }
 },
 {
@@ -70,6 +74,10 @@
 "practice": {
 "label": "IndiaBix · Ratio & Proportion",
 "url": "https://www.indiabix.com/aptitude/ratio-and-proportion/"
+},
+"pyq": {
+"label": "CAT PYQs · Ratio & Proportion",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Ratio+%26+Proportion+cracku"
 }
 },
 {
@@ -85,6 +93,10 @@
 "practice": {
 "label": "IndiaBix · Profit & Loss",
 "url": "https://www.indiabix.com/aptitude/profit-and-loss/"
+},
+"pyq": {
+"label": "CAT PYQs · Profit, Loss & Discount",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Profit%2C+Loss+%26+Discount+cracku"
 }
 },
 {
@@ -100,6 +112,10 @@
 "practice": {
 "label": "IndiaBix · Compound Interest",
 "url": "https://www.indiabix.com/aptitude/compound-interest/"
+},
+"pyq": {
+"label": "CAT PYQs · Simple & Compound Interest",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Simple+%26+Compound+Interest+cracku"
 }
 },
 {
@@ -115,6 +131,10 @@
 "practice": {
 "label": "IndiaBix · Average",
 "url": "https://www.indiabix.com/aptitude/average/"
+},
+"pyq": {
+"label": "CAT PYQs · Averages",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Averages+cracku"
 }
 },
 {
@@ -130,6 +150,10 @@
 "practice": {
 "label": "IndiaBix · Alligation",
 "url": "https://www.indiabix.com/aptitude/alligation-or-mixture/"
+},
+"pyq": {
+"label": "CAT PYQs · Mixtures & Alligations",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Mixtures+%26+Alligations+cracku"
 }
 },
 {
@@ -145,6 +169,10 @@
 "practice": {
 "label": "IndiaBix · Time & Distance",
 "url": "https://www.indiabix.com/aptitude/time-and-distance/"
+},
+"pyq": {
+"label": "CAT PYQs · Time, Speed & Distance",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Time%2C+Speed+%26+Distance+%28boats%2C+trains%29+cracku"
 }
 },
 {
@@ -160,6 +188,10 @@
 "practice": {
 "label": "IndiaBix · Time & Work",
 "url": "https://www.indiabix.com/aptitude/time-and-work/"
+},
+"pyq": {
+"label": "CAT PYQs · Time & Work",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Time+%26+Work+%28pipes%29+cracku"
 }
 },
 {
@@ -175,6 +207,10 @@
 "practice": {
 "label": "IndiaBix · Numbers",
 "url": "https://www.indiabix.com/aptitude/numbers/"
+},
+"pyq": {
+"label": "CAT PYQs · Number System basics",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Number+System+basics+cracku"
 }
 },
 {
@@ -187,7 +223,11 @@
 "label": "Rodha · Equations",
 "url": "https://www.youtube.com/results?search_query=Rodha+linear+quadratic+equations+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Linear & Quadratic Equations",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Linear+%26+Quadratic+Equations+cracku"
+}
 },
 {
 "id": "inequalities-modulus",
@@ -199,7 +239,11 @@
 "label": "Rodha · Inequalities & Modulus",
 "url": "https://www.youtube.com/results?search_query=Rodha+inequalities+modulus+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Inequalities & Modulus",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Inequalities+%26+Modulus+cracku"
+}
 },
 {
 "id": "functions-graphs",
@@ -211,7 +255,11 @@
 "label": "Rodha · Functions",
 "url": "https://www.youtube.com/results?search_query=Rodha+functions+graphs+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Functions & Graphs",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Functions+%26+Graphs+cracku"
+}
 },
 {
 "id": "logarithms",
@@ -226,6 +274,10 @@
 "practice": {
 "label": "IndiaBix · Logarithm",
 "url": "https://www.indiabix.com/aptitude/logarithm/"
+},
+"pyq": {
+"label": "CAT PYQs · Logarithms",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Logarithms+cracku"
 }
 },
 {
@@ -238,7 +290,11 @@
 "label": "Rodha · Progressions",
 "url": "https://www.youtube.com/results?search_query=Rodha+progressions+AP+GP+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Progressions",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Progressions+%28AP%2FGP%29+cracku"
+}
 },
 {
 "id": "geometry-triangles-circles-polygons",
@@ -250,7 +306,11 @@
 "label": "Rodha · Geometry",
 "url": "https://www.youtube.com/results?search_query=Rodha+geometry+triangles+circles+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Geometry – triangles, circles, polygons",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Geometry+%E2%80%93+triangles%2C+circles%2C+polygons+cracku"
+}
 },
 {
 "id": "mensuration",
@@ -265,6 +325,10 @@
 "practice": {
 "label": "IndiaBix · Volume & Surface Area",
 "url": "https://www.indiabix.com/aptitude/volume-and-surface-area/"
+},
+"pyq": {
+"label": "CAT PYQs · Mensuration",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Mensuration+cracku"
 }
 },
 {
@@ -277,7 +341,11 @@
 "label": "Rodha · Coordinate Geometry",
 "url": "https://www.youtube.com/results?search_query=Rodha+coordinate+geometry+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Coordinate Geometry",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Coordinate+Geometry+cracku"
+}
 },
 {
 "id": "permutations-combinations",
@@ -292,6 +360,10 @@
 "practice": {
 "label": "IndiaBix · P&C",
 "url": "https://www.indiabix.com/aptitude/permutation-and-combination/"
+},
+"pyq": {
+"label": "CAT PYQs · Permutations & Combinations",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Permutations+%26+Combinations+cracku"
 }
 },
 {
@@ -307,6 +379,10 @@
 "practice": {
 "label": "IndiaBix · Probability",
 "url": "https://www.indiabix.com/aptitude/probability/"
+},
+"pyq": {
+"label": "CAT PYQs · Probability",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Probability+cracku"
 }
 },
 {
@@ -322,6 +398,10 @@
 "practice": {
 "label": "IndiaBix · Venn diagrams",
 "url": "https://www.indiabix.com/verbal-reasoning/venn-diagrams/"
+},
+"pyq": {
+"label": "CAT PYQs · Set Theory / Venn",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Set+Theory+%2F+Venn+%28quant%29+cracku"
 }
 },
 {
@@ -337,6 +417,10 @@
 "practice": {
 "label": "IndiaBix · Table charts",
 "url": "https://www.indiabix.com/data-interpretation/table-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Table DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Table+DI+cracku"
 }
 },
 {
@@ -352,6 +436,10 @@
 "practice": {
 "label": "IndiaBix · Bar charts",
 "url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Bar / Line graph DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Bar+%2F+Line+graph+DI+cracku"
 }
 },
 {
@@ -367,6 +455,10 @@
 "practice": {
 "label": "IndiaBix · Pie charts",
 "url": "https://www.indiabix.com/data-interpretation/pie-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Pie chart DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Pie+chart+DI+cracku"
 }
 },
 {
@@ -382,6 +474,10 @@
 "practice": {
 "label": "IndiaBix · Line charts",
 "url": "https://www.indiabix.com/data-interpretation/line-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Caselet DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Caselet+DI+cracku"
 }
 },
 {
@@ -397,6 +493,10 @@
 "practice": {
 "label": "IndiaBix · Seating arrangement",
 "url": "https://www.indiabix.com/verbal-reasoning/seating-arrangement/"
+},
+"pyq": {
+"label": "CAT PYQs · Linear seating arrangement",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Linear+seating+arrangement+cracku"
 }
 },
 {
@@ -412,6 +512,10 @@
 "practice": {
 "label": "IndiaBix · Seating arrangement",
 "url": "https://www.indiabix.com/verbal-reasoning/seating-arrangement/"
+},
+"pyq": {
+"label": "CAT PYQs · Circular seating arrangement",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Circular+seating+arrangement+cracku"
 }
 },
 {
@@ -427,6 +531,10 @@
 "practice": {
 "label": "IndiaBix · Logical games",
 "url": "https://www.indiabix.com/logical-reasoning/logical-games/"
+},
+"pyq": {
+"label": "CAT PYQs · Distribution / comparison puzzles",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Distribution+%2F+comparison+puzzles+cracku"
 }
 },
 {
@@ -442,6 +550,10 @@
 "practice": {
 "label": "IndiaBix · Logical problems",
 "url": "https://www.indiabix.com/logical-reasoning/logical-problems/"
+},
+"pyq": {
+"label": "CAT PYQs · Scheduling puzzles",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Scheduling+puzzles+%28days%2C+months%29+cracku"
 }
 },
 {
@@ -457,6 +569,10 @@
 "practice": {
 "label": "IndiaBix · Logical sequence",
 "url": "https://www.indiabix.com/verbal-reasoning/logical-sequence-of-words/"
+},
+"pyq": {
+"label": "CAT PYQs · Order & ranking",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Order+%26+ranking+cracku"
 }
 },
 {
@@ -469,7 +585,11 @@
 "label": "Elites Grid · Games & tournaments",
 "url": "https://www.youtube.com/results?search_query=Elites+Grid+games+tournaments+LRDI+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Games & tournaments",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Games+%26+tournaments+cracku"
+}
 },
 {
 "id": "venn-based-lr",
@@ -484,6 +604,10 @@
 "practice": {
 "label": "IndiaBix · Venn diagrams",
 "url": "https://www.indiabix.com/verbal-reasoning/venn-diagrams/"
+},
+"pyq": {
+"label": "CAT PYQs · Venn-based LR",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Venn-based+LR+cracku"
 }
 },
 {
@@ -496,7 +620,11 @@
 "label": "Quant-based LR · CAT",
 "url": "https://www.youtube.com/results?search_query=iQuanta+LRDI+150+daily+practice"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Quant-based LR",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Quant-based+LR+cracku"
+}
 },
 {
 "id": "routes-networks",
@@ -508,7 +636,11 @@
 "label": "Routes & networks · CAT",
 "url": "https://www.youtube.com/results?search_query=routes+and+networks+LRDI+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Routes & networks",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Routes+%26+networks+cracku"
+}
 },
 {
 "id": "selection-with-conditions",
@@ -520,7 +652,11 @@
 "label": "Selection · CAT LR",
 "url": "https://www.youtube.com/results?search_query=selection+with+conditions+LRDI+CAT"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Selection with conditions",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Selection+with+conditions+cracku"
+}
 },
 {
 "id": "missing-data-di",
@@ -535,6 +671,10 @@
 "practice": {
 "label": "IndiaBix · Table charts",
 "url": "https://www.indiabix.com/data-interpretation/table-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Missing-data DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Missing-data+DI+cracku"
 }
 },
 {
@@ -550,6 +690,10 @@
 "practice": {
 "label": "IndiaBix · Bar charts",
 "url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+},
+"pyq": {
+"label": "CAT PYQs · Arithmetic-based DI",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Arithmetic-based+DI+cracku"
 }
 },
 {
@@ -565,6 +709,10 @@
 "practice": {
 "label": "Aeon essays (daily reading)",
 "url": "https://aeon.co/essays"
+},
+"pyq": {
+"label": "CAT PYQs · Reading Comprehension",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Reading+Comprehension+%28daily%29+cracku"
 }
 },
 {
@@ -580,6 +728,10 @@
 "practice": {
 "label": "IndiaBix · Synonyms",
 "url": "https://www.indiabix.com/verbal-ability/synonyms/"
+},
+"pyq": {
+"label": "CAT PYQs · Vocabulary from reading",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Vocabulary+from+reading+cracku"
 }
 },
 {
@@ -595,6 +747,10 @@
 "practice": {
 "label": "IndiaBix · Paragraph formation",
 "url": "https://www.indiabix.com/verbal-ability/paragraph-formation/"
+},
+"pyq": {
+"label": "CAT PYQs · Para jumbles",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Para+jumbles+cracku"
 }
 },
 {
@@ -610,6 +766,10 @@
 "practice": {
 "label": "IndiaBix · Ordering of sentences",
 "url": "https://www.indiabix.com/verbal-ability/ordering-of-sentences/"
+},
+"pyq": {
+"label": "CAT PYQs · Odd sentence out",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Odd+sentence+out+cracku"
 }
 },
 {
@@ -622,7 +782,11 @@
 "label": "Para summary · CAT",
 "url": "https://www.youtube.com/results?search_query=para+summary+CAT+VARC+strategy"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Para summary",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Para+summary+cracku"
+}
 },
 {
 "id": "para-completion",
@@ -634,7 +798,11 @@
 "label": "Para completion · CAT",
 "url": "https://www.youtube.com/results?search_query=para+completion+CAT+VARC"
 },
-"practice": null
+"practice": null,
+"pyq": {
+"label": "CAT PYQs · Para completion",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Para+completion+cracku"
+}
 },
 {
 "id": "advanced-rc-inference-tone-author-view",
@@ -649,6 +817,10 @@
 "practice": {
 "label": "Aeon essays (daily reading)",
 "url": "https://aeon.co/essays"
+},
+"pyq": {
+"label": "CAT PYQs · Advanced RC",
+"url": "https://www.google.com/search?q=CAT+previous+year+questions+Advanced+RC+%28inference%2C+tone%2C+author+view%29+cracku"
 }
 },
 {
@@ -738,1656 +910,1586 @@
 ],
 "schedule": [
 {
-"phase": "P1 Foundation",
-"day": "Weekday",
-"block": "QA",
-"hours": 1,
-"what": "Topic of the day: concept video (≤20 min) + 20–30 questions"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekday",
-"block": "DILR",
-"hours": 1,
-"what": "2 sets of the day's set type, timed"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekday",
-"block": "VARC",
-"hours": 1,
-"what": "2 RCs + 10 new words + 1 VA topic"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekend",
-"block": "QA",
-"hours": 2,
-"what": "Topic + mixed practice"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekend",
-"block": "DILR",
-"hours": 2,
-"what": "4 sets"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekend",
-"block": "VARC",
-"hours": 1.5,
-"what": "3 RCs + VA"
-},
-{
-"phase": "P1 Foundation",
-"day": "Weekend",
-"block": "Review",
-"hours": 0.5,
-"what": "Error log. Last Sunday of month: full mock (2 h) + analysis (1 h) instead"
-},
-{
-"phase": "P2 Build",
-"day": "Weekday",
-"block": "QA / DILR / VARC",
+"phase": "All",
+"day": "Mon/Tue/Thu/Fri",
+"block": "QA · DILR · VARC",
 "hours": 3,
-"what": "1 h each, advanced topics"
+"what": "1 h each"
 },
 {
-"phase": "P2 Build",
-"day": "Weekend",
-"block": "Sat",
-"hours": 6,
-"what": "Sectional test (rotating VARC/DILR/QA) + analysis + topics"
-},
-{
-"phase": "P2 Build",
-"day": "Weekend",
-"block": "Sun",
-"hours": 6,
-"what": "Alternate Sundays: full mock + analysis + topics"
-},
-{
-"phase": "P3 Mock phase",
-"day": "Weekday",
-"block": "PYQs + weak area + RC",
-"hours": 3,
-"what": "Mon/Thu QA PYQs, Tue/Fri DILR PYQs, Wed VARC PYQs"
-},
-{
-"phase": "P3 Mock phase",
-"day": "Weekend",
-"block": "Mocks",
-"hours": 6,
-"what": "Aug–Sep: Sun mock, Sat sectionals · Oct–Nov: mocks on both days"
-},
-{
-"phase": "P4 GDPI prep",
-"day": "Any",
-"block": "GDPI",
+"phase": "All",
+"day": "Wed",
+"block": "Light day",
 "hours": 1.5,
-"what": "Story, WAT essays, business news (weekends 3 h)"
+"what": "Spaced revision + error-log redo + 1 RC"
+},
+{
+"phase": "All",
+"day": "Sat / Sun",
+"block": "Long sessions",
+"hours": 11,
+"what": "6 h Sat, 5 h Sun; mocks and sectionals land here"
 }
 ],
 "days": {
 "2026-12-07": {
-"plan": "QA: Percentages (1/11) (1 h) | DILR: Table DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Percentages (1/7) (1 h) | DILR: Table DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2026-12-08": {
-"plan": "QA: Percentages (2/11) (1 h) | DILR: Table DI (2/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Percentages (2/7) (1 h) | DILR: Table DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2026-12-09": {
-"plan": "QA: Percentages (3/11) (1 h) | DILR: Table DI (3/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2026-12-10": {
-"plan": "QA: Percentages (4/11) (1 h) | DILR: Table DI (4/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Percentages (3/7) (1 h) | DILR: Table DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-11": {
-"plan": "QA: Percentages (5/11) (1 h) | DILR: Table DI (5/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Percentages (4/7) (1 h) | DILR: Table DI (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2026-12-12": {
-"plan": "QA: Percentages (6/11) (2 h) | DILR: Table DI (6/9) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Percentages (6/7) (2 h) | DILR: Table DI (6/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2026-12-13": {
-"plan": "QA: Percentages (7/11) (2 h) | DILR: Table DI (7/9) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "★ BASELINE CAT MOCK (2 h) — free official mock on iimcat.ac.in or a free CL/2IIM/Cracku mock | Mock analysis routine (1.5 h): log score + marks lost by reason in Mocks tab | VARC: 2 RCs (1 h)",
+"target": 5
 },
 "2026-12-14": {
-"plan": "QA: Percentages (8/11) (1 h) | DILR: Table DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Percentages (7/7) (1 h) | DILR: Table DI (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-15": {
-"plan": "QA: Percentages (9/11) (1 h) | DILR: Table DI (9/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Ratio & Proportion (1/7) (1 h) | DILR: Bar / Line graph DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2026-12-16": {
-"plan": "QA: Percentages (10/11) (1 h) | DILR: Bar / Line graph DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2026-12-17": {
-"plan": "QA: Percentages (11/11) (1 h) | DILR: Bar / Line graph DI (2/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Ratio & Proportion (2/7) (1 h) | DILR: Bar / Line graph DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2026-12-18": {
-"plan": "QA: Ratio & Proportion (1/7) (1 h) | DILR: Bar / Line graph DI (3/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Ratio & Proportion (3/7) (1 h) | DILR: Bar / Line graph DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-19": {
-"plan": "QA: Ratio & Proportion (2/7) (2 h) | DILR: Bar / Line graph DI (4/9) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Ratio & Proportion (5/7) (2 h) | DILR: Bar / Line graph DI (5/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2026-12-20": {
-"plan": "QA: Ratio & Proportion (3/7) (2 h) | DILR: Bar / Line graph DI (5/9) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Ratio & Proportion (7/7) (2 h) | DILR: Bar / Line graph DI (7/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2026-12-21": {
-"plan": "QA: Ratio & Proportion (4/7) (1 h) | DILR: Bar / Line graph DI (6/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Profit, Loss & Discount (1/7) (1 h) | DILR: Pie chart DI (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-22": {
-"plan": "QA: Ratio & Proportion (5/7) (1 h) | DILR: Bar / Line graph DI (7/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Profit, Loss & Discount (2/7) (1 h) | DILR: Pie chart DI (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2026-12-23": {
-"plan": "QA: Ratio & Proportion (6/7) (1 h) | DILR: Bar / Line graph DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2026-12-24": {
-"plan": "QA: Ratio & Proportion (7/7) (1 h) | DILR: Bar / Line graph DI (9/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Profit, Loss & Discount (3/7) (1 h) | DILR: Pie chart DI (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2026-12-25": {
-"plan": "QA: Profit, Loss & Discount (1/10) (1 h) | DILR: Pie chart DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Profit, Loss & Discount (4/7) (1 h) | DILR: Pie chart DI (4/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-26": {
-"plan": "QA: Profit, Loss & Discount (2/10) (2 h) | DILR: Pie chart DI (2/9) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Profit, Loss & Discount (6/7) (2 h) | DILR: Pie chart DI (6/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2026-12-27": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Profit, Loss & Discount (3/10) (1 h) | DILR: Pie chart DI (3/9) (1 h) | VARC: 2 RCs (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2026-12-28": {
-"plan": "QA: Profit, Loss & Discount (4/10) (1 h) | DILR: Pie chart DI (4/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Profit, Loss & Discount (7/7) (1 h) | DILR: Pie chart DI (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2026-12-29": {
-"plan": "QA: Profit, Loss & Discount (5/10) (1 h) | DILR: Pie chart DI (5/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Simple & Compound Interest (1/7) (1 h) | DILR: Caselet DI (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2026-12-30": {
-"plan": "QA: Profit, Loss & Discount (6/10) (1 h) | DILR: Pie chart DI (6/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2026-12-31": {
-"plan": "QA: Profit, Loss & Discount (7/10) (1 h) | DILR: Pie chart DI (7/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Simple & Compound Interest (2/7) (1 h) | DILR: Caselet DI (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-01-01": {
-"plan": "QA: Profit, Loss & Discount (8/10) (1 h) | DILR: Pie chart DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Simple & Compound Interest (3/7) (1 h) | DILR: Caselet DI (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-02": {
-"plan": "QA: Profit, Loss & Discount (9/10) (2 h) | DILR: Pie chart DI (9/9) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Simple & Compound Interest (5/7) (2 h) | DILR: Caselet DI (5/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-01-03": {
-"plan": "QA: Profit, Loss & Discount (10/10) (2 h) | DILR: Caselet DI (1/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Simple & Compound Interest (7/7) (2 h) | DILR: Caselet DI (7/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-01-04": {
-"plan": "QA: Simple & Compound Interest (1/8) (1 h) | DILR: Caselet DI (2/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Averages (1/5) (1 h) | DILR: Linear seating arrangement (1/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-05": {
-"plan": "QA: Simple & Compound Interest (2/8) (1 h) | DILR: Caselet DI (3/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Averages (2/5) (1 h) | DILR: Linear seating arrangement (2/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-01-06": {
-"plan": "QA: Simple & Compound Interest (3/8) (1 h) | DILR: Caselet DI (4/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-01-07": {
-"plan": "QA: Simple & Compound Interest (4/8) (1 h) | DILR: Caselet DI (5/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Averages (3/5) (1 h) | DILR: Linear seating arrangement (3/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-01-08": {
-"plan": "QA: Simple & Compound Interest (5/8) (1 h) | DILR: Caselet DI (6/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Averages (4/5) (1 h) | DILR: Linear seating arrangement (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-09": {
-"plan": "QA: Simple & Compound Interest (6/8) (2 h) | DILR: Caselet DI (7/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Averages + Mixtures & Alligations (1/7) (2 h) | DILR: Linear seating arrangement (6/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-01-10": {
-"plan": "QA: Simple & Compound Interest (7/8) (2 h) | DILR: Caselet DI (8/13) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Mixtures & Alligations (3/7) (2 h) | DILR: Linear seating arrangement + Circular seating arrangement (1/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-01-11": {
-"plan": "QA: Simple & Compound Interest (8/8) (1 h) | DILR: Caselet DI (9/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Mixtures & Alligations (4/7) (1 h) | DILR: Circular seating arrangement (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-12": {
-"plan": "QA: Averages (1/5) (1 h) | DILR: Caselet DI (10/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Mixtures & Alligations (5/7) (1 h) | DILR: Circular seating arrangement (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-01-13": {
-"plan": "QA: Averages (2/5) (1 h) | DILR: Caselet DI (11/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-01-14": {
-"plan": "QA: Averages (3/5) (1 h) | DILR: Caselet DI (12/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Mixtures & Alligations (6/7) (1 h) | DILR: Circular seating arrangement (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-01-15": {
-"plan": "QA: Averages (4/5) (1 h) | DILR: Caselet DI (13/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Mixtures & Alligations (7/7) (1 h) | DILR: Circular seating arrangement (5/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-16": {
-"plan": "QA: Averages (5/5) (2 h) | DILR: Linear seating arrangement (1/12) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (2/7) (2 h) | DILR: Circular seating arrangement (7/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-01-17": {
-"plan": "QA: Mixtures & Alligations (1/7) (2 h) | DILR: Linear seating arrangement (2/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Time, Speed & Distance (boats, trains) (4/7) (2 h) | DILR: Distribution / comparison puzzles (2/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-01-18": {
-"plan": "QA: Mixtures & Alligations (2/7) (1 h) | DILR: Linear seating arrangement (3/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (5/7) (1 h) | DILR: Distribution / comparison puzzles (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-19": {
-"plan": "QA: Mixtures & Alligations (3/7) (1 h) | DILR: Linear seating arrangement (4/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (6/7) (1 h) | DILR: Distribution / comparison puzzles (4/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-01-20": {
-"plan": "QA: Mixtures & Alligations (4/7) (1 h) | DILR: Linear seating arrangement (5/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-01-21": {
-"plan": "QA: Mixtures & Alligations (5/7) (1 h) | DILR: Linear seating arrangement (6/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (7/7) (1 h) | DILR: Distribution / comparison puzzles (5/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-01-22": {
-"plan": "QA: Mixtures & Alligations (6/7) (1 h) | DILR: Linear seating arrangement (7/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Time & Work (pipes) (1/7) (1 h) | DILR: Distribution / comparison puzzles (6/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-23": {
-"plan": "QA: Mixtures & Alligations (7/7) (2 h) | DILR: Linear seating arrangement (8/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Time & Work (pipes) (3/7) (2 h) | DILR: Distribution / comparison puzzles + Scheduling puzzles (days, months) (1/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-01-24": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (1/14) (2 h) | DILR: Linear seating arrangement (9/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Time & Work (pipes) (5/7) (2 h) | DILR: Scheduling puzzles (days, months) (3/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-01-25": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (2/14) (1 h) | DILR: Linear seating arrangement (10/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Time & Work (pipes) (6/7) (1 h) | DILR: Scheduling puzzles (days, months) (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-26": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (3/14) (1 h) | DILR: Linear seating arrangement (11/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Time & Work (pipes) (7/7) (1 h) | DILR: Scheduling puzzles (days, months) (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-01-27": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (4/14) (1 h) | DILR: Linear seating arrangement (12/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-01-28": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (5/14) (1 h) | DILR: Circular seating arrangement (1/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Number System basics (1/7) (1 h) | DILR: Scheduling puzzles (days, months) (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-01-29": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (6/14) (1 h) | DILR: Circular seating arrangement (2/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Number System basics (2/7) (1 h) | DILR: Scheduling puzzles (days, months) (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-01-30": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (7/14) (2 h) | DILR: Circular seating arrangement (3/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Number System basics (4/7) (2 h) | DILR: Order & ranking (2/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-01-31": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Time, Speed & Distance (boats, trains) (8/14) (1 h) | DILR: Circular seating arrangement (4/13) (1 h) | VARC: 2 RCs (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-02-01": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (9/14) (1 h) | DILR: Circular seating arrangement (5/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Number System basics (5/7) (1 h) | DILR: Order & ranking (3/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-02": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (10/14) (1 h) | DILR: Circular seating arrangement (6/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Number System basics (6/7) (1 h) | DILR: Order & ranking (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-03": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (11/14) (1 h) | DILR: Circular seating arrangement (7/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-02-04": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (12/14) (1 h) | DILR: Circular seating arrangement (8/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Number System basics (7/7) (1 h) | DILR: Order & ranking (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-05": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (13/14) (1 h) | DILR: Circular seating arrangement (9/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Linear & Quadratic Equations (1/7) (1 h) | DILR: Order & ranking (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-06": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (14/14) (2 h) | DILR: Circular seating arrangement (10/13) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Linear & Quadratic Equations (3/7) (2 h) | DILR: Order & ranking + Games & tournaments (1/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-07": {
-"plan": "QA: Time & Work (pipes) (1/10) (2 h) | DILR: Circular seating arrangement (11/13) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Linear & Quadratic Equations (5/7) (2 h) | DILR: Games & tournaments (3/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"target": 5
 },
 "2027-02-08": {
-"plan": "QA: Time & Work (pipes) (2/10) (1 h) | DILR: Circular seating arrangement (12/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Linear & Quadratic Equations (6/7) (1 h) | DILR: Games & tournaments (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-09": {
-"plan": "QA: Time & Work (pipes) (3/10) (1 h) | DILR: Circular seating arrangement (13/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Linear & Quadratic Equations (7/7) (1 h) | DILR: Games & tournaments (5/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-10": {
-"plan": "QA: Time & Work (pipes) (4/10) (1 h) | DILR: Distribution / comparison puzzles (1/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-02-11": {
-"plan": "QA: Time & Work (pipes) (5/10) (1 h) | DILR: Distribution / comparison puzzles (2/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Inequalities & Modulus (1/7) (1 h) | DILR: Games & tournaments (6/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-12": {
-"plan": "QA: Time & Work (pipes) (6/10) (1 h) | DILR: Distribution / comparison puzzles (3/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Inequalities & Modulus (2/7) (1 h) | DILR: Games & tournaments (7/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-13": {
-"plan": "QA: Time & Work (pipes) (7/10) (2 h) | DILR: Distribution / comparison puzzles (4/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Inequalities & Modulus (4/7) (2 h) | DILR: Venn-based LR (2/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-14": {
-"plan": "QA: Time & Work (pipes) (8/10) (2 h) | DILR: Distribution / comparison puzzles (5/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Inequalities & Modulus (6/7) (2 h) | DILR: Venn-based LR (4/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"target": 5
 },
 "2027-02-15": {
-"plan": "QA: Time & Work (pipes) (9/10) (1 h) | DILR: Distribution / comparison puzzles (6/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Inequalities & Modulus (7/7) (1 h) | DILR: Venn-based LR (5/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-16": {
-"plan": "QA: Time & Work (pipes) (10/10) (1 h) | DILR: Distribution / comparison puzzles (7/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Functions & Graphs (1/7) (1 h) | DILR: Venn-based LR (6/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-17": {
-"plan": "QA: Number System basics (1/16) (1 h) | DILR: Distribution / comparison puzzles (8/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-02-18": {
-"plan": "QA: Number System basics (2/16) (1 h) | DILR: Distribution / comparison puzzles (9/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Functions & Graphs (2/7) (1 h) | DILR: Venn-based LR (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-19": {
-"plan": "QA: Number System basics (3/16) (1 h) | DILR: Distribution / comparison puzzles (10/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Functions & Graphs (3/7) (1 h) | DILR: Quant-based LR (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-20": {
-"plan": "QA: Number System basics (4/16) (2 h) | DILR: Distribution / comparison puzzles (11/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Functions & Graphs (5/7) (2 h) | DILR: Quant-based LR (3/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-21": {
-"plan": "QA: Number System basics (5/16) (2 h) | DILR: Distribution / comparison puzzles (12/12) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Functions & Graphs (7/7) (2 h) | DILR: Quant-based LR (5/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"target": 5
 },
 "2027-02-22": {
-"plan": "QA: Number System basics (6/16) (1 h) | DILR: Scheduling puzzles (days, months) (1/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Logarithms (1/5) (1 h) | DILR: Quant-based LR (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-23": {
-"plan": "QA: Number System basics (7/16) (1 h) | DILR: Scheduling puzzles (days, months) (2/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Logarithms (2/5) (1 h) | DILR: Quant-based LR (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-24": {
-"plan": "QA: Number System basics (8/16) (1 h) | DILR: Scheduling puzzles (days, months) (3/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-02-25": {
-"plan": "QA: Number System basics (9/16) (1 h) | DILR: Scheduling puzzles (days, months) (4/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Logarithms (3/5) (1 h) | DILR: Routes & networks (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-26": {
-"plan": "QA: Number System basics (10/16) (1 h) | DILR: Scheduling puzzles (days, months) (5/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Logarithms (4/5) (1 h) | DILR: Routes & networks (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-27": {
-"plan": "QA: Number System basics (11/16) (2 h) | DILR: Scheduling puzzles (days, months) (6/14) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Logarithms + Progressions (AP/GP) (1/7) (2 h) | DILR: Routes & networks (4/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-28": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Number System basics (12/16) (1 h) | DILR: Scheduling puzzles (days, months) (7/14) (1 h) | VARC: 2 RCs (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-03-01": {
-"plan": "QA: Number System basics (13/16) (1 h) | DILR: Scheduling puzzles (days, months) (8/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Progressions (AP/GP) (2/7) (1 h) | DILR: Routes & networks (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-02": {
-"plan": "QA: Number System basics (14/16) (1 h) | DILR: Scheduling puzzles (days, months) (9/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Progressions (AP/GP) (3/7) (1 h) | DILR: Routes & networks (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-03": {
-"plan": "QA: Number System basics (15/16) (1 h) | DILR: Scheduling puzzles (days, months) (10/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-03-04": {
-"plan": "QA: Number System basics (16/16) (1 h) | DILR: Scheduling puzzles (days, months) (11/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Progressions (AP/GP) (4/7) (1 h) | DILR: Routes & networks (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-05": {
-"plan": "QA: Linear & Quadratic Equations (1/9) (1 h) | DILR: Scheduling puzzles (days, months) (12/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Progressions (AP/GP) (5/7) (1 h) | DILR: Selection with conditions (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-06": {
-"plan": "QA: Linear & Quadratic Equations (2/9) (2 h) | DILR: Scheduling puzzles (days, months) (13/14) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Progressions (AP/GP) (7/7) (2 h) | DILR: Selection with conditions (3/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-07": {
-"plan": "QA: Linear & Quadratic Equations (3/9) (2 h) | DILR: Scheduling puzzles (days, months) (14/14) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Geometry – triangles, circles, polygons (2/7) (2 h) | DILR: Selection with conditions (5/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2027-03-08": {
-"plan": "QA: Linear & Quadratic Equations (4/9) (1 h) | DILR: Order & ranking (1/6) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (3/7) (1 h) | DILR: Selection with conditions (6/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-09": {
-"plan": "QA: Linear & Quadratic Equations (5/9) (1 h) | DILR: Order & ranking (2/6) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (4/7) (1 h) | DILR: Selection with conditions (7/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-10": {
-"plan": "QA: Linear & Quadratic Equations (6/9) (1 h) | DILR: Order & ranking (3/6) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-03-11": {
-"plan": "QA: Linear & Quadratic Equations (7/9) (1 h) | DILR: Order & ranking (4/6) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (5/7) (1 h) | DILR: Missing-data DI (1/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-12": {
-"plan": "QA: Linear & Quadratic Equations (8/9) (1 h) | DILR: Order & ranking (5/6) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (6/7) (1 h) | DILR: Missing-data DI (2/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-13": {
-"plan": "QA: Linear & Quadratic Equations (9/9) (2 h) | DILR: Order & ranking (6/6) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Geometry – triangles, circles, polygons + Mensuration (1/7) (2 h) | DILR: Missing-data DI (4/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-14": {
-"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Mensuration (3/7) (2 h) | DILR: Missing-data DI (6/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2027-03-15": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Mensuration (4/7) (1 h) | DILR: Missing-data DI (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-16": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Mensuration (5/7) (1 h) | DILR: Arithmetic-based DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-17": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-03-18": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Mensuration (6/7) (1 h) | DILR: Arithmetic-based DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-19": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Mensuration (7/7) (1 h) | DILR: Arithmetic-based DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-20": {
-"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Coordinate Geometry (2/5) (2 h) | DILR: Arithmetic-based DI (5/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-21": {
-"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
-"target": 6
+"plan": "QA: Coordinate Geometry (4/5) (2 h) | DILR: Arithmetic-based DI (7/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2027-03-22": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Coordinate Geometry (5/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-23": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Permutations & Combinations (1/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-24": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-03-25": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"plan": "QA: Permutations & Combinations (2/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-26": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Permutations & Combinations (3/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-27": {
-"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
+"plan": "QA: Permutations & Combinations (5/7) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-28": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-03-29": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"plan": "QA: Permutations & Combinations (6/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-30": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"plan": "QA: Permutations & Combinations (7/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-31": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-04-01": {
-"plan": "QA: Inequalities & Modulus (1/10) (1 h) | DILR: Games & tournaments (1/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Probability (1/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-02": {
-"plan": "QA: Inequalities & Modulus (2/10) (1 h) | DILR: Games & tournaments (2/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Probability (2/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-03": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (3/10) (2 h) | DILR: Games & tournaments (3/24) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Probability (3/7) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-04": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (4/10) (2 h) | DILR: Games & tournaments (4/24) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
-"target": 6
+"plan": "QA: Probability (5/7) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"target": 5
 },
 "2027-04-05": {
-"plan": "QA: Inequalities & Modulus (5/10) (1 h) | DILR: Games & tournaments (5/24) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Probability (6/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-06": {
-"plan": "QA: Inequalities & Modulus (6/10) (1 h) | DILR: Games & tournaments (6/24) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Probability (7/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-07": {
-"plan": "QA: Inequalities & Modulus (7/10) (1 h) | DILR: Games & tournaments (7/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-04-08": {
-"plan": "QA: Inequalities & Modulus (8/10) (1 h) | DILR: Games & tournaments (8/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (1/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-09": {
-"plan": "QA: Inequalities & Modulus (9/10) (1 h) | DILR: Games & tournaments (9/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (2/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-10": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (10/10) (2 h) | DILR: Games & tournaments (10/24) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Set Theory / Venn (quant) (3/5) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-11": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Functions & Graphs (1/9) (1.5 h) | DILR: Games & tournaments (11/24) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-04-12": {
-"plan": "QA: Functions & Graphs (2/9) (1 h) | DILR: Games & tournaments (12/24) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (4/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-13": {
-"plan": "QA: Functions & Graphs (3/9) (1 h) | DILR: Games & tournaments (13/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (5/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-14": {
-"plan": "QA: Functions & Graphs (4/9) (1 h) | DILR: Games & tournaments (14/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-04-15": {
-"plan": "QA: Functions & Graphs (5/9) (1 h) | DILR: Games & tournaments (15/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-16": {
-"plan": "QA: Functions & Graphs (6/9) (1 h) | DILR: Games & tournaments (16/24) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-17": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Functions & Graphs (7/9) (2 h) | DILR: Games & tournaments (17/24) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-18": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Functions & Graphs (8/9) (2 h) | DILR: Games & tournaments (18/24) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-04-19": {
-"plan": "QA: Functions & Graphs (9/9) (1 h) | DILR: Games & tournaments (19/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-20": {
-"plan": "QA: Logarithms (1/7) (1 h) | DILR: Games & tournaments (20/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-21": {
-"plan": "QA: Logarithms (2/7) (1 h) | DILR: Games & tournaments (21/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-04-22": {
-"plan": "QA: Logarithms (3/7) (1 h) | DILR: Games & tournaments (22/24) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-23": {
-"plan": "QA: Logarithms (4/7) (1 h) | DILR: Games & tournaments (23/24) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-24": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Logarithms (5/7) (2 h) | DILR: Games & tournaments (24/24) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-25": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Logarithms (6/7) (1.5 h) | DILR: Venn-based LR (1/12) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-04-26": {
-"plan": "QA: Logarithms (7/7) (1 h) | DILR: Venn-based LR (2/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-27": {
-"plan": "QA: Progressions (AP/GP) (1/10) (1 h) | DILR: Venn-based LR (3/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-28": {
-"plan": "QA: Progressions (AP/GP) (2/10) (1 h) | DILR: Venn-based LR (4/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-04-29": {
-"plan": "QA: Progressions (AP/GP) (3/10) (1 h) | DILR: Venn-based LR (5/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-30": {
-"plan": "QA: Progressions (AP/GP) (4/10) (1 h) | DILR: Venn-based LR (6/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-01": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Progressions (AP/GP) (5/10) (2 h) | DILR: Venn-based LR (7/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-05-02": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Progressions (AP/GP) (6/10) (2 h) | DILR: Venn-based LR (8/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2027-05-03": {
-"plan": "QA: Progressions (AP/GP) (7/10) (1 h) | DILR: Venn-based LR (9/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-04": {
-"plan": "QA: Progressions (AP/GP) (8/10) (1 h) | DILR: Venn-based LR (10/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-05": {
-"plan": "QA: Progressions (AP/GP) (9/10) (1 h) | DILR: Venn-based LR (11/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-05-06": {
-"plan": "QA: Progressions (AP/GP) (10/10) (1 h) | DILR: Venn-based LR (12/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-07": {
-"plan": "QA: Geometry – triangles, circles, polygons (1/23) (1 h) | DILR: Quant-based LR (1/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-08": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (2/23) (2 h) | DILR: Quant-based LR (2/17) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-05-09": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Geometry – triangles, circles, polygons (3/23) (1.5 h) | DILR: Quant-based LR (3/17) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-05-10": {
-"plan": "QA: Geometry – triangles, circles, polygons (4/23) (1 h) | DILR: Quant-based LR (4/17) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-11": {
-"plan": "QA: Geometry – triangles, circles, polygons (5/23) (1 h) | DILR: Quant-based LR (5/17) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-12": {
-"plan": "QA: Geometry – triangles, circles, polygons (6/23) (1 h) | DILR: Quant-based LR (6/17) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-05-13": {
-"plan": "QA: Geometry – triangles, circles, polygons (7/23) (1 h) | DILR: Quant-based LR (7/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-14": {
-"plan": "QA: Geometry – triangles, circles, polygons (8/23) (1 h) | DILR: Quant-based LR (8/17) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-15": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (9/23) (2 h) | DILR: Quant-based LR (9/17) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-05-16": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (10/23) (2 h) | DILR: Quant-based LR (10/17) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"target": 5
 },
 "2027-05-17": {
-"plan": "QA: Geometry – triangles, circles, polygons (11/23) (1 h) | DILR: Quant-based LR (11/17) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-18": {
-"plan": "QA: Geometry – triangles, circles, polygons (12/23) (1 h) | DILR: Quant-based LR (12/17) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-19": {
-"plan": "QA: Geometry – triangles, circles, polygons (13/23) (1 h) | DILR: Quant-based LR (13/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-05-20": {
-"plan": "QA: Geometry – triangles, circles, polygons (14/23) (1 h) | DILR: Quant-based LR (14/17) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-21": {
-"plan": "QA: Geometry – triangles, circles, polygons (15/23) (1 h) | DILR: Quant-based LR (15/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-22": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (16/23) (2 h) | DILR: Quant-based LR (16/17) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-05-23": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Geometry – triangles, circles, polygons (17/23) (1.5 h) | DILR: Quant-based LR (17/17) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-05-24": {
-"plan": "QA: Geometry – triangles, circles, polygons (18/23) (1 h) | DILR: Routes & networks (1/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-25": {
-"plan": "QA: Geometry – triangles, circles, polygons (19/23) (1 h) | DILR: Routes & networks (2/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-26": {
-"plan": "QA: Geometry – triangles, circles, polygons (20/23) (1 h) | DILR: Routes & networks (3/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-05-27": {
-"plan": "QA: Geometry – triangles, circles, polygons (21/23) (1 h) | DILR: Routes & networks (4/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-28": {
-"plan": "QA: Geometry – triangles, circles, polygons (22/23) (1 h) | DILR: Routes & networks (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-29": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (23/23) (2 h) | DILR: Routes & networks (6/12) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-05-30": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Mensuration (1/9) (2 h) | DILR: Routes & networks (7/12) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"target": 5
 },
 "2027-05-31": {
-"plan": "QA: Mensuration (2/9) (1 h) | DILR: Routes & networks (8/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-01": {
-"plan": "QA: Mensuration (3/9) (1 h) | DILR: Routes & networks (9/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-02": {
-"plan": "QA: Mensuration (4/9) (1 h) | DILR: Routes & networks (10/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-06-03": {
-"plan": "QA: Mensuration (5/9) (1 h) | DILR: Routes & networks (11/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-04": {
-"plan": "QA: Mensuration (6/9) (1 h) | DILR: Routes & networks (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-05": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Mensuration (7/9) (2 h) | DILR: Selection with conditions (1/12) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-06-06": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Mensuration (8/9) (1.5 h) | DILR: Selection with conditions (2/12) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-06-07": {
-"plan": "QA: Mensuration (9/9) (1 h) | DILR: Selection with conditions (3/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-08": {
-"plan": "QA: Coordinate Geometry (1/6) (1 h) | DILR: Selection with conditions (4/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-09": {
-"plan": "QA: Coordinate Geometry (2/6) (1 h) | DILR: Selection with conditions (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-06-10": {
-"plan": "QA: Coordinate Geometry (3/6) (1 h) | DILR: Selection with conditions (6/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-11": {
-"plan": "QA: Coordinate Geometry (4/6) (1 h) | DILR: Selection with conditions (7/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-12": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Coordinate Geometry (5/6) (2 h) | DILR: Selection with conditions (8/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-06-13": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Coordinate Geometry (6/6) (2 h) | DILR: Selection with conditions (9/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"target": 5
 },
 "2027-06-14": {
-"plan": "QA: Permutations & Combinations (1/13) (1 h) | DILR: Selection with conditions (10/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-15": {
-"plan": "QA: Permutations & Combinations (2/13) (1 h) | DILR: Selection with conditions (11/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-16": {
-"plan": "QA: Permutations & Combinations (3/13) (1 h) | DILR: Selection with conditions (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-06-17": {
-"plan": "QA: Permutations & Combinations (4/13) (1 h) | DILR: Missing-data DI (1/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-18": {
-"plan": "QA: Permutations & Combinations (5/13) (1 h) | DILR: Missing-data DI (2/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-19": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Permutations & Combinations (6/13) (2 h) | DILR: Missing-data DI (3/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-06-20": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Permutations & Combinations (7/13) (1.5 h) | DILR: Missing-data DI (4/12) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-06-21": {
-"plan": "QA: Permutations & Combinations (8/13) (1 h) | DILR: Missing-data DI (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-22": {
-"plan": "QA: Permutations & Combinations (9/13) (1 h) | DILR: Missing-data DI (6/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-23": {
-"plan": "QA: Permutations & Combinations (10/13) (1 h) | DILR: Missing-data DI (7/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-06-24": {
-"plan": "QA: Permutations & Combinations (11/13) (1 h) | DILR: Missing-data DI (8/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-25": {
-"plan": "QA: Permutations & Combinations (12/13) (1 h) | DILR: Missing-data DI (9/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-26": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Permutations & Combinations (13/13) (2 h) | DILR: Missing-data DI (10/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-06-27": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Probability (1/10) (2 h) | DILR: Missing-data DI (11/12) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"target": 5
 },
 "2027-06-28": {
-"plan": "QA: Probability (2/10) (1 h) | DILR: Missing-data DI (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-29": {
-"plan": "QA: Probability (3/10) (1 h) | DILR: Arithmetic-based DI (1/15) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-30": {
-"plan": "QA: Probability (4/10) (1 h) | DILR: Arithmetic-based DI (2/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-07-01": {
-"plan": "QA: Probability (5/10) (1 h) | DILR: Arithmetic-based DI (3/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-02": {
-"plan": "QA: Probability (6/10) (1 h) | DILR: Arithmetic-based DI (4/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-03": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Probability (7/10) (2 h) | DILR: Arithmetic-based DI (5/15) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-07-04": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Probability (8/10) (1.5 h) | DILR: Arithmetic-based DI (6/15) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-07-05": {
-"plan": "QA: Probability (9/10) (1 h) | DILR: Arithmetic-based DI (7/15) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-06": {
-"plan": "QA: Probability (10/10) (1 h) | DILR: Arithmetic-based DI (8/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-07": {
-"plan": "QA: Set Theory / Venn (quant) (1/7) (1 h) | DILR: Arithmetic-based DI (9/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-07-08": {
-"plan": "QA: Set Theory / Venn (quant) (2/7) (1 h) | DILR: Arithmetic-based DI (10/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-09": {
-"plan": "QA: Set Theory / Venn (quant) (3/7) (1 h) | DILR: Arithmetic-based DI (11/15) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-10": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Set Theory / Venn (quant) (4/7) (2 h) | DILR: Arithmetic-based DI (12/15) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-07-11": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Set Theory / Venn (quant) (5/7) (2 h) | DILR: Arithmetic-based DI (13/15) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"target": 5
 },
 "2027-07-12": {
-"plan": "QA: Set Theory / Venn (quant) (6/7) (1 h) | DILR: Arithmetic-based DI (14/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-13": {
-"plan": "QA: Set Theory / Venn (quant) (7/7) (1 h) | DILR: Arithmetic-based DI (15/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-14": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-07-15": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-16": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-17": {
-"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-07-18": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Revise weak topics (confidence 1–3) (1.5 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-07-19": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-20": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-21": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-07-22": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-23": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-24": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-07-25": {
-"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
-"target": 6
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"target": 5
 },
 "2027-07-26": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-27": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-28": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
-"target": 3
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"target": 1.5
 },
 "2027-07-29": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-30": {
-"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-31": {
-"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-08-01": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-08-02": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (1/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-03": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (1/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-04": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (1/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-05": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (2/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-06": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (2/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-07": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-08-08": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-08-09": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (3/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-10": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (3/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-11": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (2/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-12": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (4/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-13": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (4/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-14": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-08-15": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-08-16": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (5/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-17": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (5/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-18": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (3/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-19": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (6/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-20": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (6/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-21": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-08-22": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-08-23": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (7/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-24": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (7/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-25": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (4/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-26": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (8/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-27": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (8/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-28": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-08-29": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-08-30": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (9/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-08-31": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (9/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-01": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (5/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-02": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (10/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-03": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (10/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-04": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-09-05": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-09-06": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (11/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-07": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (11/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-08": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (6/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-09": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (12/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-10": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (12/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-11": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-09-12": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-09-13": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (13/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-14": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (13/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-15": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (7/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-16": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (14/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-17": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (14/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-18": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-09-19": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-09-20": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (15/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-21": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (15/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-22": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (8/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-23": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (16/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-24": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (16/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-25": {
-"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: QA PYQs (CAT past papers) (1.5 h) | DILR: DILR PYQs (CAT past papers) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-09-26": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-09-27": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (17/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-28": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (17/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-29": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (9/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-09-30": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (18/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-01": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (18/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-02": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-03": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-04": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (19/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-05": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (19/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-06": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (10/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-07": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (20/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-08": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (20/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-09": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-10": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-11": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (21/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-12": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (21/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-13": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (11/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-14": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (22/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-15": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (22/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-16": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-17": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-18": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (23/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-19": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (23/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-20": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (12/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-21": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (24/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-22": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (24/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-23": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-24": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-25": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (25/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-26": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (25/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-27": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (13/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-28": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (26/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-29": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (26/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-10-30": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-10-31": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-01": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (27/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-02": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (27/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-03": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (14/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-04": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (28/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-05": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (28/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-06": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-07": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-08": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (29/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-09": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (29/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-10": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (15/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-11": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (30/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-12": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (30/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-13": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-14": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-15": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (31/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-16": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (31/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-17": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (16/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-18": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (32/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) + weak-topic repair (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-19": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (32/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-20": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-21": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"target": 5
 },
 "2027-11-22": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (33/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "QA: QA PYQs (CAT past papers) — 1 slot, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-23": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (33/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h) | Error log: redo wrong questions from last mock (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-24": {
-"plan": "PYQ set: VARC PYQs (CAT past papers) (17/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"plan": "VARC: VARC PYQs (CAT past papers) — 4 RCs + VA (1.5 h) | Revise: topics due (1 h) | VARC: 1 RC (0.5 h)",
 "target": 3
 },
 "2027-11-25": {
-"plan": "PYQ set: QA PYQs (CAT past papers) (34/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
-"target": 3
+"plan": "Short day (taper): Formula sheet + error log skim (1 h) | VARC: 1 RC, untimed (0.5 h)",
+"target": 1.5
 },
 "2027-11-26": {
-"plan": "PYQ set: DILR PYQs (CAT past papers) (34/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
-"target": 3
+"plan": "Short day (taper): Formula sheet + error log skim (1 h) | VARC: 1 RC, untimed (0.5 h)",
+"target": 1.5
 },
 "2027-11-27": {
-"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
-"target": 6
+"plan": "Short day (rest): Rest. Check admit card, centre route, ID",
+"target": 0
 },
 "2027-11-28": {
-"plan": "★ CAT 2027 — exam day (expected; confirm on iimcat.ac.in). Sleep well, carry admit card + ID. All the best!",
+"plan": "★ CAT 2027 — exam day. Sleep well, eat light, reach early",
 "target": 0
 },
 "2027-11-29": {
-"plan": "GDPI: Career-switch story (why management / banking) (1/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-11-30": {
-"plan": "GDPI: Career-switch story (why management / banking) (2/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-01": {
-"plan": "GDPI: Career-switch story (why management / banking) (3/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-02": {
-"plan": "GDPI: Career-switch story (why management / banking) (4/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-03": {
-"plan": "GDPI: Career-switch story (why management / banking) (5/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-04": {
-"plan": "GDPI: Career-switch story (why management / banking) (6/6) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-05": {
-"plan": "GDPI: Current business & banking topics (1/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-06": {
-"plan": "GDPI: Current business & banking topics (2/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-07": {
-"plan": "GDPI: Current business & banking topics (3/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-08": {
-"plan": "GDPI: Current business & banking topics (4/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-09": {
-"plan": "GDPI: Current business & banking topics (5/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-10": {
-"plan": "GDPI: Current business & banking topics (6/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-11": {
-"plan": "GDPI: Current business & banking topics (7/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-12": {
-"plan": "GDPI: Current business & banking topics (8/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-13": {
-"plan": "GDPI: Current business & banking topics (9/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-14": {
-"plan": "GDPI: Current business & banking topics (10/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-15": {
-"plan": "GDPI: Current business & banking topics (11/11) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-16": {
-"plan": "GDPI: WAT / essay practice (1/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-17": {
-"plan": "GDPI: WAT / essay practice (2/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-18": {
-"plan": "GDPI: WAT / essay practice (3/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-19": {
-"plan": "GDPI: WAT / essay practice (4/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-20": {
-"plan": "GDPI: WAT / essay practice (5/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-21": {
-"plan": "GDPI: WAT / essay practice (6/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-22": {
-"plan": "GDPI: WAT / essay practice (7/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-23": {
-"plan": "GDPI: WAT / essay practice (8/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-24": {
-"plan": "GDPI: WAT / essay practice (9/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-25": {
-"plan": "GDPI: WAT / essay practice (10/10) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-26": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: WAT / essay practice (1 h) | GDPI: Career-switch story (why management / banking) (1 h) | GDPI: Current business & banking topics (1 h)",
 "target": 3
 },
 "2027-12-27": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-28": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-29": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-30": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 },
 "2027-12-31": {
-"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 }
 }

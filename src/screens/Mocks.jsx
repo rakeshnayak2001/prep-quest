@@ -1,11 +1,11 @@
 import { motion } from '../motion'
 import { useState } from 'react'
 import { Jelly, JellyCard, Sheet, jellySpring, ThemeToggle } from '../ui'
-import { EXAMS, todayISO, fmt } from '../store'
+import { EXAMS, MISTAKES, todayISO, fmt } from '../store'
 import { Icon } from '../icons'
 
 const EXAM_C = { 'CAT full mock': '#d9c06a', 'VARC sectional': '#d08f86', 'DILR sectional': '#a99fcb', 'QA sectional': '#7f8fd0' }
-const blank = () => ({ date: todayISO(), exam: 'CAT full mock', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '' })
+const blank = () => ({ date: todayISO(), exam: 'CAT full mock', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '', lost: {} })
 
 function Spark({ pts, color }) {
   if (pts.length < 2) return null
@@ -42,7 +42,7 @@ export default function Mocks({ store, theme, toggleTheme }) {
       {byExam.length === 0 && (
         <JellyCard className="empty">
           <motion.span className="empty-tile" animate={{ rotate: [-6, 4, -6], y: [0, -4, 0] }} transition={{ duration: 3, repeat: Infinity }}><Icon name="plus" size={26} stroke={2.6} /></motion.span>
-          <p>No mocks yet. Your first full CAT mock is planned for Sunday 27 Dec. Log every mock and sectional here to track your percentile trend.</p>
+          <p>No mocks yet. Your baseline CAT mock is planned for Sunday 13 Dec — use the free official mock on iimcat.ac.in or one of the free mocks in the Kit tab. Log every mock and sectional here to track your percentile trend.</p>
         </JellyCard>
       )}
 
@@ -55,6 +55,8 @@ export default function Mocks({ store, theme, toggleTheme }) {
           </JellyCard>
         ))}
       </div>
+
+      <LossCard list={list} />
 
       <h2 className="sec-title">All mocks</h2>
       {list.map((m, i) => (
@@ -91,6 +93,13 @@ export default function Mocks({ store, theme, toggleTheme }) {
               <div><label>DILR</label><input className="input" value={form.s2} onChange={set('s2')} /></div>
               <div><label>QA</label><input className="input" value={form.s3} onChange={set('s3')} /></div>
             </div>
+            <label>Marks lost, by reason (CAT: +3 right, −1 wrong MCQ; count 3 per missed question)</label>
+            <div className="three">
+              {MISTAKES.map((mk) => (
+                <div key={mk.k}><label className="small">{mk.label}</label>
+                  <input className="input" inputMode="decimal" value={form.lost?.[mk.k] ?? ''} onChange={(e) => setForm({ ...form, lost: { ...(form.lost || {}), [mk.k]: e.target.value } })} /></div>
+              ))}
+            </div>
             <label>Weak areas</label><input className="input" value={form.weak} onChange={set('weak')} />
             <label>Action for next week</label><textarea className="notes" rows={2} value={form.action} onChange={set('action')} />
             <div className="quick-row">
@@ -101,5 +110,29 @@ export default function Mocks({ store, theme, toggleTheme }) {
         )}
       </Sheet>
     </div>
+  )
+}
+
+function LossCard({ list }) {
+  const recent = list.filter((m) => m.lost && Object.values(m.lost).some((v) => Number(v) > 0)).slice(0, 5)
+  if (!recent.length) return (
+    <JellyCard className="block">
+      <h3>Where your marks go</h3>
+      <p className="muted small">After each mock, enter the marks you lost for each reason. This card then shows your biggest leak across the last 5 mocks and what to do about it. This is the part of mock analysis paid courses charge for.</p>
+    </JellyCard>
+  )
+  const tot = Object.fromEntries(MISTAKES.map((m) => [m.k, recent.reduce((a, x) => a + (Number(x.lost?.[m.k]) || 0), 0)]))
+  const max = Math.max(1, ...Object.values(tot))
+  const top = MISTAKES.slice().sort((a, b) => tot[b.k] - tot[a.k])[0]
+  return (
+    <JellyCard className="block">
+      <h3>Where your marks go <span className="muted small">last {recent.length} mock{recent.length > 1 ? 's' : ''}</span></h3>
+      {MISTAKES.map((m) => (
+        <div key={m.k}>
+          <div className="loss-row"><span>{m.label}</span><div className="hbar-track"><div className="hbar-fill" style={{ width: `${(tot[m.k] / max) * 100}%`, background: m.k === top.k ? '#d08f86' : '#a99fcb' }} /></div><b>{tot[m.k]}</b></div>
+        </div>
+      ))}
+      <p className="small"><b>Biggest leak: {top.label}.</b> {top.fix}.</p>
+    </JellyCard>
   )
 }
