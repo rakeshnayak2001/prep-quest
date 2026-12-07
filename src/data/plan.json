@@ -7,7 +7,7 @@
 "phases": [
 {
 "name": "P1 Foundation",
-"start": "2026-12-05",
+"start": "2026-12-07",
 "end": "2027-03-31",
 "focus": "QA arithmetic + number system + basic algebra; DILR basics (arrangements, puzzles, DI charts); daily RC + VA",
 "milestone": "1 full CAT mock on the last Sunday of each month (baseline)"
@@ -830,14 +830,6 @@
 }
 ],
 "days": {
-"2026-12-05": {
-"plan": "MISSED — no study on 5 Dec (plan restarted on 6 Dec)",
-"target": 2
-},
-"2026-12-06": {
-"plan": "Short day (3 h): Quant: Percentages (1/8) — concept + 25 questions (1.5 h) | Reasoning: 1 linear seating set (30 min) | English: 2 RCs + 10 new words (1 h)",
-"target": 3
-},
 "2026-12-07": {
 "plan": "QA: Percentages (1/11) (1 h) | DILR: Table DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
 "target": 3
