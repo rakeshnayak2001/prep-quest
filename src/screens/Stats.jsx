@@ -4,11 +4,10 @@ import { Jelly, JellyCard, BounceNum, jellySpring, ThemeToggle } from '../ui'
 import { PLAN, SUBJECTS, EXAM, daysTo, todayISO, totalH, streak, dayStatus, phaseFor, prettyKey, fmt } from '../store'
 
 const TARGETS = [
-  ['88–92', 'IIM Bodh Gaya / Jammu / Sirmaur · XIMB'],
-  ['93–95', 'IIM Raipur / Ranchi / Trichy / Nagpur / Sambalpur'],
-  ['96–97', 'IIM Shillong / Udaipur'],
-  ['97.5–98.5', 'IIM Mumbai / Kozhikode / Lucknow · FMS'],
-  ['99+', 'IIM Ahmedabad / Calcutta / Indore'],
+  ['85–90', 'IIM Sambalpur and other newer IIMs (OBC-NCL minimum 75, calls usually higher) · IIT Madras (OBC ~75–85)'],
+  ['90–92', 'IIT Delhi (OBC ~81–89+) · XIM Bhubaneswar (~89–92, no OBC relaxation)'],
+  ['93–95', 'IIT Bombay (OBC ~90–94) · IIT Kharagpur'],
+  ['97+', 'Older IIMs and IIM A/B/C (calls go well above the minimums)'],
 ]
 
 export default function Stats({ store, theme, toggleTheme }) {
@@ -112,7 +111,7 @@ export default function Stats({ store, theme, toggleTheme }) {
             )
           })}
         </div>
-        <p className="muted small">OBC-NCL call estimates from our earlier table, using your profile. Use your average mock percentile from Oct–Nov as the real signal.</p>
+        <p className="muted small">Realistic OBC-NCL call ranges from Dec 2026 cutoff data (coaching and aggregator sites; they vary). Your goal is 95+. Judge yourself by your average mock percentile in Oct–Nov, not one good mock.</p>
       </JellyCard>
 
       <SyncCard store={store} />

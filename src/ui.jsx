@@ -73,13 +73,13 @@ export function Stepper({ value, onChange, step = 0.25, color }) {
 
 export function LinkChips({ topic, compact }) {
   if (!topic) return null
-  const links = [topic.video && { ...topic.video, kind: 'watch' }, topic.practice && { ...topic.practice, kind: 'practice' }].filter(Boolean)
+  const links = [topic.video && { ...topic.video, kind: 'watch' }, topic.practice && { ...topic.practice, kind: 'practice' }, topic.pyq && { ...topic.pyq, kind: 'pyq' }].filter(Boolean)
   return (
     <div className={'link-chips' + (compact ? ' compact' : '')} onClick={(e) => e.stopPropagation()}>
       {links.map((l) => (
         <a key={l.kind} href={l.url} target="_blank" rel="noopener noreferrer" className={'link-chip press ' + l.kind}>
-          <span className="lc-ico">{l.kind === 'watch' ? '▶' : '✎'}</span>
-          <span className="lc-txt">{compact ? (l.kind === 'watch' ? 'Watch' : 'Practice') : l.label}</span>
+          <span className="lc-ico">{{ watch: '▶', practice: '✎', pyq: '◎' }[l.kind]}</span>
+          <span className="lc-txt">{compact ? { watch: 'Watch', practice: 'Warm-up', pyq: 'CAT PYQs' }[l.kind] : l.label}</span>
         </a>
       ))}
     </div>

@@ -36,7 +36,7 @@ export function phaseFor(date) {
 }
 
 // ---------- state ----------
-const seed = () => ({ v: 1, days: {}, topics: {}, mocks: {}, targets: {} })
+const seed = () => ({ v: 1, days: {}, topics: {}, mocks: {}, targets: {}, errors: {} })
 
 const slug = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const VALID_IDS = new Set(planData.topics.map((t) => t.id))
@@ -59,7 +59,7 @@ export function mergeState(a, b) {
   if (!a) return b
   if (!b) return a
   const out = { v: 1 }
-  for (const k of ['days', 'topics', 'mocks', 'targets']) {
+  for (const k of ['days', 'topics', 'mocks', 'targets', 'errors']) {
     const A = a[k] || {}, B = b[k] || {}
     const m = { ...A }
     for (const id of Object.keys(B)) {
@@ -152,7 +152,17 @@ export function useStore() {
     }),
     setTarget: (date, t) => mutate((s) => { s.targets[date] = { t, u: Date.now() }; return s }),
     topic: (id) => state.topics[id] || { status: 'Not started', conf: 0, qs: 0, acc: '' },
-    setTopic: (id, patch) => mutate((s) => { s.topics[id] = { ...(s.topics[id] || { status: 'Not started', conf: 0, qs: 0, acc: '' }), ...patch, u: Date.now() }; return s }),
+    setTopic: (id, patch) => mutate((s) => {
+      const cur = s.topics[id] || { status: 'Not started', conf: 0, qs: 0, acc: '' }
+      const next = { ...cur, ...patch, u: Date.now() }
+      // Finishing a topic starts its spaced-revision clock (+3, +10, +30 days)
+      if (['Done', 'Revised'].includes(next.status) && !next.doneAt) { next.doneAt = todayISO(); next.rev = next.rev || 0 }
+      if (next.status === 'Not started' || next.status === 'In progress') { delete next.doneAt; next.rev = 0 }
+      s.topics[id] = next; return s
+    }),
+    markRevised: (id) => mutate((s) => { const t = s.topics[id]; if (t) s.topics[id] = { ...t, rev: (t.rev || 0) + 1, status: 'Revised', lastRev: todayISO(), u: Date.now() }; return s }),
+    saveError: (e) => mutate((s) => { const id = e.id || 'e' + Date.now().toString(36); s.errors[id] = { ...e, id, u: Date.now() }; return s }),
+    deleteError: (id) => mutate((s) => { s.errors[id] = { ...s.errors[id], del: true, u: Date.now() }; return s }),
     saveMock: (m) => mutate((s) => { const id = m.id || 'm' + Date.now().toString(36); s.mocks[id] = { ...m, id, u: Date.now() }; return s }),
     deleteMock: (id) => mutate((s) => { s.mocks[id] = { ...s.mocks[id], del: true, u: Date.now() }; return s }),
     importState: (obj) => mutate((s) => mergeState(s, migrate(obj))),
@@ -223,4 +233,25 @@ export function topicsFor(text = '') {
 export const topicFor = (text) => topicsFor(text)[0] || null
 
 export const EXAM = planData.exam
+
+// ---------- spaced revision ----------
+export const REV_GAPS = [3, 10, 30]
+export function revisionDue(store, today = todayISO()) {
+  return planData.topics.map((t) => {
+    const s = store.topic(t.id)
+    if (!s.doneAt || (s.rev || 0) >= REV_GAPS.length) return null
+    const due = addDays(s.lastRev || s.doneAt, REV_GAPS[s.rev || 0])
+    return due <= today ? { topic: t, n: (s.rev || 0) + 1, due, late: daysTo(today, due) } : null
+  }).filter(Boolean).sort((a, b) => (a.due < b.due ? -1 : 1))
+}
+
+// ---------- mistakes ----------
+export const MISTAKES = [
+  { k: 'concept', label: 'Concept gap', fix: 'Re-watch the concept, then 15 easy + 10 medium questions' },
+  { k: 'silly', label: 'Silly / calculation', fix: 'Write steps, re-check units and signs, practise mental maths 10 min a day' },
+  { k: 'time', label: 'Ran out of time', fix: 'Two-pass method: solve sure-shots first, skip anything over 3 min' },
+  { k: 'read', label: 'Misread question / RC', fix: 'Underline what is asked; for RC, re-read the line the option paraphrases' },
+  { k: 'guess', label: 'Wrong guess (−1)', fix: 'Only guess MCQs when you can eliminate 2 options' },
+  { k: 'skip', label: 'Skipped a doable one', fix: 'In analysis, retry every skip untimed; if solved under 3 min, it was a miss' },
+]
 export const daysTo = (iso, from = todayISO()) => Math.round((parseISO(iso) - parseISO(from)) / 86400000)

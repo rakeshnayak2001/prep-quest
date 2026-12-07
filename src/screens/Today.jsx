@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Jelly, JellyCard, Ring, Stepper, Sheet, LinkChips, ThemeToggle } from '../ui'
 import { Icon, Tile } from '../icons'
-import { SUBJECTS, PLAN, EXAM, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
+import { SUBJECTS, PLAN, EXAM, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY, revisionDue } from '../store'
 
 const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', label: 'Extra' }
 
@@ -19,6 +19,7 @@ export default function Today({ store, date, setDate, theme, toggleTheme }) {
   const go = (n) => { const d = addDays(date, n); if (d >= FIRST_DAY && d <= LAST_DAY) setDate(d) }
   const isToday = date === today
   const left = Math.max(0, target - total)
+  const dueRev = isToday ? revisionDue(store, today) : []
 
   return (
     <div className="screen">
@@ -36,6 +37,7 @@ export default function Today({ store, date, setDate, theme, toggleTheme }) {
       <div className="chips">
         {phase && <span className="chip">{phase.name}</span>}
         {daysTo(EXAM.date) > 0 && <span className="chip warm">{daysTo(EXAM.date)} days to CAT</span>}
+        <span className="chip">Goal: 95+ %ile</span>
         <span className="chip flame"><Icon name="flame" size={13} /> {streak(store)} day streak</span>
         {st === 'missed' && <span className="chip bad">Missed</span>}
         {!isToday && <button className="chip link press" onClick={() => setDate(today)}>Back to today →</button>}
@@ -64,6 +66,22 @@ export default function Today({ store, date, setDate, theme, toggleTheme }) {
 
         <section className="area-plan">
           <h2 className="sec-title">Plan for the day {note && <span className="chip warm">{note}</span>}</h2>
+          {dueRev.length > 0 && (
+            <div className="card rev-card">
+              <div className="rev-head"><b>Revision due</b><span className="muted small">Spaced revision: day 3, day 10, day 30 after you finish a topic</span></div>
+              {dueRev.slice(0, 6).map((r) => (
+                <div key={r.topic.id} className="rev-row">
+                  <div>
+                    <div className="topic-name">{r.topic.topic}</div>
+                    <div className="muted small">Revision {r.n} of 3{r.late > 0 ? ` · ${r.late} day${r.late > 1 ? 's' : ''} late` : ''} · 10 mixed questions, timed</div>
+                    <LinkChips topic={r.topic} compact />
+                  </div>
+                  <Jelly className="pill" onClick={() => store.markRevised(r.topic.id)}>Revised ✓</Jelly>
+                </div>
+              ))}
+              {dueRev.length > 6 && <div className="muted small">+{dueRev.length - 6} more — clear these on Wednesday</div>}
+            </div>
+          )}
           <div className="plan-list">
             {items.map((it, i) => {
               const s = subj(it.subject)
