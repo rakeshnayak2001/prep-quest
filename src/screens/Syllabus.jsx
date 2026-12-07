@@ -35,7 +35,7 @@ export default function Syllabus({ store, theme, toggleTheme }) {
         <div className="prog big"><motion.div className="prog-fill" animate={{ width: `${(doneAll / all.length) * 100}%` }} transition={jellySpring} /></div>
       </JellyCard>
       <div className="filters">
-        {['All', 'QA', 'DILR', 'VARC', 'Mocks', 'GDPI'].map((f) => (
+        {['All', 'QA', 'DILR', 'VARC', 'CMAT', 'Mocks', 'GDPI'].map((f) => (
           <Jelly key={f} className={'pill ' + (filter === f ? 'active' : '')} onClick={() => setFilter(f)}>
             {filter === f && <motion.span layoutId="filterBlob" className="pill-blob" transition={jellySpring} />}
             <span className="pill-txt">{f}</span>

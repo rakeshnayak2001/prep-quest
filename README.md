@@ -1,6 +1,6 @@
 # Prep Quest
 
-A daily study tracker and free prep kit for **CAT 2027** (about 24 h a week: 3 h Mon/Tue/Thu/Fri, a light 1.5 h Wednesday, 6 h Saturday, 5 h Sunday).
+A daily study tracker and free prep kit for **CAT 2027**, with a CMAT 2027 sprint up to ~11 Feb 2027 (about 24 h a week: 3 h Mon/Tue/Thu/Fri, a light 1.5 h Wednesday, 6 h Saturday, 5 h Sunday).
 
 - **Today** – spaced-revision reminders (day 3, 10, 30 after finishing a topic), the day's planned topics, a target-hours ring, quick hour logging per subject, a reading-comprehension check-off, and the next 7 days
 - **Calendar** – heatmap of met / short / missed days; tap any day to log it

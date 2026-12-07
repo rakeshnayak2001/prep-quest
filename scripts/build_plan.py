@@ -12,6 +12,10 @@ Rules (Dec 2026 revision):
 - Mocks: baseline Sun 13 Dec 2026, then last Sunday of each month (Dec-Mar),
   every other Sunday + Saturday sectionals (Apr-Jul), Sun mock + Sat sectional
   (Aug-Sep), two mocks a week (Oct-Nov), taper in the final week.
+- CMAT 2027 sprint (until CMAT, ~11 Feb 2027): arithmetic stays first; DILR does
+  seating/ranking early; Tue/Fri DILR slot becomes bank-style reasoning; 30 min of
+  General Awareness or Innovation & Entrepreneurship daily (taken from VARC);
+  CMAT mocks on Sundays from mid-January; 2-day taper. Hours per day unchanged.
 """
 import json, math, datetime as dt
 from pathlib import Path
@@ -24,8 +28,29 @@ START = dt.date(2026, 12, 7)
 END = dt.date(2027, 12, 31)
 CAT = dt.date(2027, 11, 28)
 BASELINE = dt.date(2026, 12, 13)
+CMAT = dt.date(2027, 2, 11)       # NTA date as reported Nov 2026 — confirm on the admit card
+CMAT_MOCKS_FROM = dt.date(2027, 1, 17)
+
+CMAT_TOPICS = [
+    {'id': 'cmat-bank-reasoning', 'topic': 'Bank-style reasoning', 'hours': 10,
+     'video': {'label': 'YouTube · Bank exam reasoning', 'url': 'https://www.youtube.com/results?search_query=bank+exam+reasoning+series+coding+decoding+blood+relation+syllogism'},
+     'practice': {'label': 'IndiaBix · Logical reasoning', 'url': 'https://www.indiabix.com/logical-reasoning/questions-and-answers/'}},
+    {'id': 'cmat-ga', 'topic': 'General Awareness', 'hours': 15,
+     'video': {'label': 'YouTube · Monthly current affairs', 'url': 'https://www.youtube.com/results?search_query=monthly+current+affairs+CMAT+MBA+exams'},
+     'practice': {'label': 'GKToday · Current affairs', 'url': 'https://www.gktoday.in/current-affairs/'}},
+    {'id': 'cmat-ie', 'topic': 'Innovation & Entrepreneurship', 'hours': 10,
+     'video': {'label': 'YouTube · CMAT I&E', 'url': 'https://www.youtube.com/results?search_query=CMAT+innovation+and+entrepreneurship+section'},
+     'practice': {'label': 'CMAT I&E questions', 'url': 'https://www.google.com/search?q=CMAT+innovation+and+entrepreneurship+questions+with+answers'}},
+]
 
 topics = plan['topics']
+have = {t['id'] for t in topics}
+for c in CMAT_TOPICS:
+    if c['id'] not in have:
+        topics.append({'id': c['id'], 'section': 'CMAT – Extra', 'topic': c['topic'], 'phase': 'P0 CMAT sprint',
+                       'hours': c['hours'], 'video': c['video'], 'practice': c['practice'],
+                       'pyq': {'label': 'CMAT past papers', 'url': 'https://www.google.com/search?q=CMAT+previous+year+question+paper+pdf'}})
+plan['exam2'] = {'name': 'CMAT 2027', 'date': CMAT.isoformat(), 'note': 'Reported NTA date — confirm on cmat.nta.nic.in / admit card'}
 # CAT-level practice link for every topic (PYQs), alongside the existing video + warm-up links
 for t in topics:
     if t['section'].startswith(('QA', 'DILR', 'VARC')):
@@ -34,12 +59,15 @@ for t in topics:
 
 qa = [t for t in topics if t['section'].startswith('QA')]
 dilr = [t for t in topics if t['section'].startswith('DILR')]
+# seating + ranking straight after Table DI: they are also on CMAT
+_early = ['Table DI', 'Linear seating arrangement', 'Circular seating arrangement', 'Order & ranking']
+dilr = sorted(dilr, key=lambda t: _early.index(t['topic']) if t['topic'] in _early else 10 + dilr.index(t))
 VA_TYPES_P1 = ['Para jumbles', 'Odd sentence out', 'Para summary']
 VA_TYPES_P2 = ['Para jumbles', 'Odd sentence out', 'Para summary', 'Para completion']
 
 
-QA_DONE = dt.date(2027, 4, 15)    # concepts finished; then mixed CAT PYQs + sectionals
-LR_DONE = dt.date(2027, 3, 31)
+QA_DONE = dt.date(2027, 4, 25)    # concepts finished; then mixed CAT PYQs + sectionals
+LR_DONE = dt.date(2027, 4, 10)    # ~10 days later than before: CMAT takes 2 DILR slots a week till Feb
 
 
 def ndays(t, f):
@@ -109,8 +137,19 @@ def build(fq, fl):
             out, tgt = ['Short day (taper): Formula sheet + error log skim (1 h)', 'VARC: 1 RC, untimed (0.5 h)'], 1.5
             if to_cat == 1:
                 out, tgt = ['Short day (rest): Rest. Check admit card, centre route, ID'], 0
+        elif d == CMAT:
+            out, tgt = ['★ CMAT 2027 — exam day (3 h). Confirm date and shift on the admit card; take leave'], 0
+        elif 0 < (CMAT - d).days <= 3:
+            left = (CMAT - d).days
+            if left == 1:
+                out, tgt = ['Short day (rest): Download CMAT admit card, check centre route, ID. Light GA skim only'], 0.5
+            else:
+                out, tgt = ['Short day (CMAT taper): CMAT GA: General Awareness + Innovation & Entrepreneurship notes (1 h)',
+                            'QA: Arithmetic formula sheet (0.5 h)'], 1.5
         elif d == BASELINE:
             out, tgt = ['★ BASELINE CAT MOCK (2 h) — free official mock on iimcat.ac.in or a free CL/2IIM/Cracku mock', 'Mock analysis routine (1.5 h): log score + marks lost by reason in Mocks tab', 'VARC: 2 RCs (1 h)'], 5
+        elif wd == 2 and d < CMAT:
+            out, tgt = ['Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h)', 'Error log: redo 5 wrong questions (0.25 h)', 'CMAT GA: General Awareness — this week\'s current affairs (0.5 h)'], 1.5
         elif wd == 2 and ph in ('P1', 'P2'):
             out, tgt = ['Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h)', 'Error log: redo 10 wrong questions (0.5 h)', 'VARC: 1 RC (0.25 h)'], 1.5
         elif wd < 5:
@@ -120,12 +159,21 @@ def build(fq, fl):
                        4: 'DILR: DILR PYQs (CAT past papers) — 4 sets, timed (1.5 h)'}
                 out = [rot[wd], 'Error log: redo wrong questions from last mock (1 h)' if wd != 2 else 'Revise: topics due (1 h)', 'VARC: 1 RC (0.5 h)']
                 tgt = 3
+            elif d < CMAT:
+                lr = 'DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h)' if wd in (1, 4) else f'DILR: {lrQ.next()} (1 h)'
+                ga = 'CMAT GA: General Awareness — current affairs + static GK (0.5 h)' if wd in (0, 3) else 'CMAT I&E: Innovation & Entrepreneurship (0.5 h)'
+                out = [f'QA: {qaQ.next()} (1 h)', lr, 'VARC: 1 RC + grammar & vocab (0.5 h)', ga]
             else:
                 va = va_list[va_i % len(va_list)]; va_i += 1
                 out = [f'QA: {qaQ.next()} (1 h)', f'DILR: {lrQ.next()} (1 h)', f'VARC: 2 RCs + {va} (1 h)']
         else:  # weekend
             sat = wd == 5
             mock_day = False
+            if not sat and CMAT_MOCKS_FROM <= d < CMAT:
+                out, tgt = ['★ CMAT FULL MOCK (3 h) — free NTA / Testbook / Cracku CMAT mock', 'Mock analysis routine (1.5 h): log it in Mocks as "CMAT mock"', 'CMAT GA: General Awareness — revise wrong GA/I&E questions (0.5 h)'], 5
+                days[d.isoformat()] = {'plan': ' | '.join(out), 'target': tgt}
+                d += dt.timedelta(days=1)
+                continue
             if not sat:
                 if ph == 'P1' and d == last_sunday(d) and d != BASELINE: mock_day = True
                 elif ph == 'P2': sun_i += 1; mock_day = sun_i % 2 == 0
@@ -146,7 +194,13 @@ def build(fq, fl):
                 # a weekend covers two study days; show the later day count
                 qtxt = q2 if q1.split(' (')[0] == q2.split(' (')[0] else f'{q1.split(" (")[0]} + {q2}'
                 ltxt = l2 if l1.split(' (')[0] == l2.split(' (')[0] else f'{l1.split(" (")[0]} + {l2}'
-                if sat:
+                if sat and d < CMAT:
+                    out = [f'QA: {qtxt} (2 h)', f'DILR: {ltxt} (1.5 h)', 'DILR: Bank-style reasoning — mixed set (0.5 h)', f'VARC: 2 RCs + {va} (1 h)', 'CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)']
+                    tgt = 6
+                elif not sat and d < CMAT:
+                    out = [f'QA: {qtxt} (2 h)', f'DILR: {ltxt} (1.5 h)', f'VARC: 2 RCs + {va} (1 h)', 'CMAT I&E: Innovation & Entrepreneurship (0.5 h)']
+                    tgt = 5
+                elif sat:
                     out = [f'QA: {qtxt} (2 h)', f'DILR: {ltxt} (2 h)', f'VARC: 3 RCs + {va} (1.5 h)', 'Error log: weekly review (0.5 h)']
                     tgt = 6
                 else:
@@ -178,9 +232,12 @@ days = build(fq, fl)
 
 plan['days'] = days
 plan['phases'] = [
-    {'name': 'P1 Foundation', 'start': '2026-12-07', 'end': '2027-03-31',
-     'focus': 'Arithmetic, number system, algebra basics; DILR set types; 2 RCs a day',
-     'milestone': 'Baseline mock Sun 13 Dec, then 1 full mock on the last Sunday of each month'},
+    {'name': 'P0 CMAT sprint', 'start': '2026-12-07', 'end': CMAT.isoformat(),
+     'focus': 'Arithmetic first, seating/ranking, bank-style reasoning, 30 min GA or I&E daily',
+     'milestone': 'Register for CMAT by 20 Dec (cmat.nta.nic.in). Baseline CAT mock Sun 13 Dec · CMAT mocks every Sunday from 17 Jan · CMAT ~11 Feb'},
+    {'name': 'P1 Foundation', 'start': (CMAT + dt.timedelta(days=1)).isoformat(), 'end': '2027-03-31',
+     'focus': 'Number system, algebra basics; rest of the DILR set types; 2 RCs a day',
+     'milestone': 'Back to the CAT plan. 1 full CAT mock on the last Sunday of each month'},
     {'name': 'P2 Build', 'start': '2027-04-01', 'end': '2027-07-31',
      'focus': 'Finish algebra, geometry, modern maths, advanced DILR; switch practice to CAT PYQs',
      'milestone': 'Full mock every other Sunday + a sectional every Saturday. Buy one mock series by July'},
