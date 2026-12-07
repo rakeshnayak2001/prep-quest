@@ -27,26 +27,31 @@ mark { background: var(--accent); color: var(--ink); padding: 0 8px; border-radi
 
 /* shell */
 .shell { position: relative; display: flex; min-height: 100vh; }
-.main { flex: 1; width: 100%; max-width: 880px; margin: 0 auto; padding: calc(18px + env(safe-area-inset-top)) 16px calc(104px + env(safe-area-inset-bottom)); }
+.main { flex: 1; width: 100%; max-width: 880px; margin: 0 auto; padding: calc(14px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom)); }
 .screen { display: flex; flex-direction: column; gap: 22px; }
 
-/* nav — mobile bottom bar */
+/* nav — mobile: docked iOS-style tab bar */
 .tabbar {
-  position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 20;
-  display: flex; justify-content: space-around; padding: 6px; border-radius: 12px;
-  background: rgba(26, 25, 23, 0.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--line-2); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  display: flex; justify-content: space-around; align-items: stretch;
+  padding: 6px 6px calc(4px + env(safe-area-inset-bottom));
+  background: rgba(22, 21, 19, 0.94); backdrop-filter: saturate(160%) blur(18px); -webkit-backdrop-filter: saturate(160%) blur(18px);
+  border-top: 1px solid var(--line-2);
 }
 .brand, .tab-foot { display: none; }
-.tab { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 2px; border-radius: 8px; color: var(--muted); font-size: 11px; font-weight: 700; }
-.tab.active { color: var(--ink); }
-.tab-blob { position: absolute; inset: 0; border-radius: 8px; background: var(--text); }
-.tab > * { position: relative; }
-.tab-blob { position: absolute; }
-.tab-ico { display: grid; place-items: center; }
+.tab { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 2px 0 2px; color: var(--muted); font-size: 10.5px; font-weight: 600; letter-spacing: 0.01em; min-width: 0; }
+.tab.active { color: var(--text); font-weight: 700; }
+.tab-ico { position: relative; z-index: 1; width: 56px; height: 30px; display: grid; place-items: center; }
+.tab.active .tab-ico { color: var(--ink); }
+.tab-txt { position: relative; z-index: 1; }
+.tab-blob { position: absolute; z-index: 0; top: 2px; left: 50%; width: 56px; height: 30px; margin-left: -28px; border-radius: 15px; background: var(--text); }
 
 @media (min-width: 900px) {
-  .tabbar { position: sticky; top: 0; left: auto; right: auto; bottom: auto; height: 100vh; width: 244px; flex: none; flex-direction: column; justify-content: flex-start; gap: 4px; border-radius: 0; padding: 18px 12px; border: 0; border-right: 1px solid var(--line); background: var(--side); box-shadow: none; }
+  .tabbar { position: sticky; top: 0; left: auto; right: auto; bottom: auto; height: 100vh; width: 244px; flex: none; flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 4px; border-radius: 0; padding: 18px 12px; border: 0; border-right: 1px solid var(--line); background: var(--side); box-shadow: none; }
+  .tab-ico { width: auto; height: auto; }
+  .tab.active .tab-ico { color: var(--ink); }
+  .tab.active .tab-txt { color: var(--ink); }
+  .tab-blob { top: 0; left: 0; width: 100%; height: 100%; margin-left: 0; border-radius: 8px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 18px; letter-spacing: -0.03em; margin: 2px 8px 22px; }
   .brand-mark { width: 26px; height: 26px; border-radius: 6px; background: var(--accent); color: var(--ink); display: grid; place-items: center; transform: rotate(-6deg); }
   .tab { flex: 0; flex-direction: row; gap: 12px; padding: 10px 12px; font-size: 15px; justify-content: flex-start; color: var(--text); font-weight: 600; }
