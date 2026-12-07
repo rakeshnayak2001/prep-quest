@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
 import planData from './data/plan.json'
+import legacyTopics from './data/legacyTopics.json'
 
 export const SUBJECTS = [
-  { key: 'quant', label: 'Quant', short: 'QA', color: '#7f8fd0', deep: '#7f8fd0' },
-  { key: 'reasoning', label: 'Reasoning / LR', short: 'LR', color: '#a99fcb', deep: '#a99fcb' },
-  { key: 'english', label: 'English / RC', short: 'RC', color: '#d08f86', deep: '#d08f86' },
-  { key: 'awareness', label: 'Awareness', short: 'GA', color: '#83b9bf', deep: '#83b9bf' },
+  { key: 'quant', label: 'QA', short: 'QA', color: '#7f8fd0', deep: '#7f8fd0' },
+  { key: 'reasoning', label: 'DILR', short: 'LR', color: '#a99fcb', deep: '#a99fcb' },
+  { key: 'english', label: 'VARC', short: 'VA', color: '#d08f86', deep: '#d08f86' },
   { key: 'mock', label: 'Mock / analysis', short: 'MK', color: '#a9c27f', deep: '#a9c27f' },
 ]
-export const EXAMS = ['CAT', 'IBPS PO Pre', 'IBPS PO Mains', 'RRB PO Pre', 'RRB PO Mains', 'Sectional']
+export const EXAMS = ['CAT full mock', 'VARC sectional', 'DILR sectional', 'QA sectional']
 export const STATUSES = ['Not started', 'In progress', 'Done', 'Revised']
 
 const LS_STATE = 'pq_state_v1'
@@ -38,11 +38,28 @@ export function phaseFor(date) {
 // ---------- state ----------
 const seed = () => ({
   v: 1,
-  days: { '2026-12-05': { h: { quant: 0, reasoning: 0, english: 0, awareness: 0, mock: 0 }, rc: false, notes: 'No study (logged on 6 Dec)', covered: '', done: {}, u: 1 } },
+  days: { '2026-12-05': { h: { quant: 0, reasoning: 0, english: 0, mock: 0 }, rc: false, notes: 'No study (logged on 6 Dec)', covered: '', done: {}, u: 1 } },
   topics: {},
   mocks: {},
   targets: {},
 })
+
+const slug = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const VALID_IDS = new Set(planData.topics.map((t) => t.id))
+// Old app versions keyed topics by number; move them to stable name-based ids
+export function migrate(st) {
+  if (!st || !st.topics) return st
+  const topics = {}
+  for (const [k, v] of Object.entries(st.topics)) {
+    let id = k
+    if (/^\d+$/.test(k) && legacyTopics[k]) id = slug(legacyTopics[k])
+    if (!VALID_IDS.has(id)) continue
+    if (!topics[id] || (v.u || 0) > (topics[id].u || 0)) topics[id] = v
+  }
+  const mocks = {}
+  for (const [k, m] of Object.entries(st.mocks || {})) mocks[k] = m.exam === 'CAT' ? { ...m, exam: 'CAT full mock' } : m
+  return { ...st, topics, mocks }
+}
 
 export function mergeState(a, b) {
   if (!a) return b
@@ -69,7 +86,7 @@ export function prettyKey(k) { return (k || '').replace(/(.{5})/g, '$1-').replac
 
 export function useStore() {
   const [state, setState] = useState(() => {
-    try { const s = JSON.parse(localStorage.getItem(LS_STATE)); if (s && s.v) return mergeState(seed(), s) } catch {}
+    try { const s = JSON.parse(localStorage.getItem(LS_STATE)); if (s && s.v) return mergeState(seed(), migrate(s)) } catch {}
     return seed()
   })
   const [syncKey, setSyncKeyRaw] = useState(() => {
@@ -91,7 +108,7 @@ export function useStore() {
       if (r.status === 501) return setSync({ status: 'off', at: null })
       if (!r.ok) throw new Error('pull ' + r.status)
       const j = await r.json()
-      if (j.state) setState((cur) => mergeState(cur, j.state))
+      if (j.state) setState((cur) => mergeState(cur, migrate(j.state)))
       setSync({ status: 'ok', at: Date.now() })
     } catch { setSync((s) => ({ ...s, status: 'offline' })) }
   }, [syncKey])
@@ -106,7 +123,7 @@ export function useStore() {
       if (r.status === 501) return setSync({ status: 'off', at: null })
       if (!r.ok) throw new Error('push ' + r.status)
       const j = await r.json()
-      if (j.state) setState((cur) => mergeState(cur, j.state))
+      if (j.state) setState((cur) => mergeState(cur, migrate(j.state)))
       setSync({ status: 'ok', at: Date.now() })
     } catch { setSync((s) => ({ ...s, status: 'offline' })) }
   }, [syncKey])
@@ -132,10 +149,10 @@ export function useStore() {
     state, sync, syncKey,
     setSyncKey: (k) => { const c = k.replace(/[^a-z0-9]/gi, '').toLowerCase(); localStorage.setItem(LS_KEY, c); setSyncKeyRaw(c); setTimeout(() => pull(c), 50) },
     syncNow: async () => { await pull(); await push() },
-    day: (date) => state.days[date] || { h: { quant: 0, reasoning: 0, english: 0, awareness: 0, mock: 0 }, rc: false, notes: '', covered: '', done: {} },
+    day: (date) => state.days[date] || { h: { quant: 0, reasoning: 0, english: 0, mock: 0 }, rc: false, notes: '', covered: '', done: {} },
     target: (date) => state.targets[date]?.t ?? planData.days[date]?.target ?? (isWeekend(date) ? 6 : 4),
     setDay: (date, patch) => mutate((s) => {
-      const d = s.days[date] || { h: { quant: 0, reasoning: 0, english: 0, awareness: 0, mock: 0 }, rc: false, notes: '', covered: '', done: {} }
+      const d = s.days[date] || { h: { quant: 0, reasoning: 0, english: 0, mock: 0 }, rc: false, notes: '', covered: '', done: {} }
       s.days[date] = { ...d, ...patch, h: { ...d.h, ...(patch.h || {}) }, u: Date.now() }
       return s
     }),
@@ -144,7 +161,7 @@ export function useStore() {
     setTopic: (id, patch) => mutate((s) => { s.topics[id] = { ...(s.topics[id] || { status: 'Not started', conf: 0, qs: 0, acc: '' }), ...patch, u: Date.now() }; return s }),
     saveMock: (m) => mutate((s) => { const id = m.id || 'm' + Date.now().toString(36); s.mocks[id] = { ...m, id, u: Date.now() }; return s }),
     deleteMock: (id) => mutate((s) => { s.mocks[id] = { ...s.mocks[id], del: true, u: Date.now() }; return s }),
-    importState: (obj) => mutate((s) => mergeState(s, obj)),
+    importState: (obj) => mutate((s) => mergeState(s, migrate(obj))),
   }
   return api
 }
@@ -154,6 +171,7 @@ export const totalH = (day) => SUBJECTS.reduce((a, s) => a + (Number(day?.h?.[s.
 
 export function dayStatus(store, date, today = todayISO()) {
   const t = totalH(store.day(date)), tgt = store.target(date)
+  if (tgt === 0 && t === 0) return 'future'
   if (t === 0) return date < today ? 'missed' : date === today ? 'today' : 'future'
   return t >= tgt ? 'met' : 'short'
 }
@@ -177,11 +195,10 @@ export function parsePlan(text = '') {
     const l = t.toLowerCase()
     let subject = 'extra'
     if (t.startsWith('★') || l.includes('mock') || l.includes('sectional') || l.startsWith('cat:')) subject = 'mock'
-    else if (l.startsWith('quant') || l.startsWith('cat quant') || l.includes(' qa ') || l.startsWith('weak qa')) subject = 'quant'
-    else if (l.startsWith('reasoning') || l.startsWith('cat lr') || l.startsWith('bank mains') || l.startsWith('rrb po')) subject = 'reasoning'
-    else if (l.startsWith('english') || l.startsWith('varc') || l.includes('rc')) subject = 'english'
-    else if (l.includes('awareness') || l.includes('newspaper')) subject = 'awareness'
-    const m = t.match(/^([^:]{2,30}):\s*(.*)$/)
+    else if (l.startsWith('qa') || l.startsWith('quant') || l.includes('qa pyqs')) subject = 'quant'
+    else if (l.startsWith('dilr') || l.includes('dilr pyqs') || l.startsWith('reasoning')) subject = 'reasoning'
+    else if (l.startsWith('varc') || l.includes('varc pyqs') || l.startsWith('english') || /\brcs?\b/.test(l)) subject = 'english'
+        const m = t.match(/^([^:]{2,30}):\s*(.*)$/)
     const label = m ? m[1].replace('★', '').trim() : (subject === 'mock' ? 'Mock' : 'Task')
     let body = m ? m[2] : t.replace('★', '').trim()
     const prog = body.match(/\((\d+)\/(\d+)\)/)
@@ -196,9 +213,8 @@ const ALIASES = [
   [/circular seating/i, 'Circular seating arrangement'],
   [/\bRCs?\b|reading/i, 'Reading Comprehension (daily)'],
   [/10 new words|vocab/i, 'Vocabulary from reading'],
-  [/puzzle/i, 'Floor / box puzzles'],
-  [/awareness|newspaper/i, 'Current affairs (last 6 months)'],
-  [/descriptive/i, 'Descriptive: essay & letter (IBPS PO mains)'],
+  [/puzzle/i, 'Distribution / comparison puzzles'],
+  [/mock/i, 'Mock analysis routine'],
   [/WAT/i, 'WAT / essay practice'],
 ]
 export function topicsFor(text = '') {
@@ -211,3 +227,6 @@ export function topicsFor(text = '') {
   return found.slice(0, 2)
 }
 export const topicFor = (text) => topicsFor(text)[0] || null
+
+export const EXAM = planData.exam
+export const daysTo = (iso, from = todayISO()) => Math.round((parseISO(iso) - parseISO(from)) / 86400000)

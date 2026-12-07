@@ -45,7 +45,7 @@ export default function App() {
               <span className="tab-txt">{tb.label}</span>
             </motion.button>
           ))}
-          <div className="tab-foot">CAT · IBPS PO · RRB PO</div>
+          <div className="tab-foot">CAT 2027 · 28 Nov (expected)</div>
         </nav>
         <main className="main">
           <AnimatePresence mode="wait">

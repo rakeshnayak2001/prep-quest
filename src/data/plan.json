@@ -1,55 +1,52 @@
 {
+"exam": {
+"name": "CAT 2027",
+"date": "2027-11-28",
+"note": "Expected date — confirm on iimcat.ac.in"
+},
 "phases": [
 {
-"name": "P1 Core",
+"name": "P1 Foundation",
 "start": "2026-12-05",
 "end": "2027-03-31",
-"focus": "Common syllabus for all 3 exams: arithmetic, DI, puzzles/arrangements, daily RC, grammar, newspaper",
-"milestone": "1 CAT mock + 1 IBPS PO prelims mock per month (baseline)"
+"focus": "QA arithmetic + number system + basic algebra; DILR basics (arrangements, puzzles, DI charts); daily RC + VA",
+"milestone": "1 full CAT mock on the last Sunday of each month (baseline)"
 },
 {
-"name": "P2 Speed + Bank",
+"name": "P2 Build",
 "start": "2027-04-01",
-"end": "2027-06-30",
-"focus": "Bank prelims speed, bank-only reasoning/English, banking & current awareness; CAT-only quant on weekends",
-"milestone": "Weekly IBPS/RRB PO mocks; CAT mock every 2 weeks"
+"end": "2027-07-31",
+"focus": "Advanced algebra, geometry, modern maths; advanced DILR set types; advanced RC; weekly sectional tests",
+"milestone": "Full mock every other Sunday + weekly sectionals"
 },
 {
-"name": "Balance checkpoint",
-"start": "2027-07-01",
-"end": "2027-07-15",
-"focus": "Review Dashboard mock trend; set the CAT vs bank time split for Jul–Dec",
-"milestone": "CAT mocks 90+%ile → tilt to CAT; IBPS mocks clearing cut-off but CAT <80 → tilt to bank; else keep 50/50"
+"name": "P3 Mock phase",
+"start": "2027-08-01",
+"end": "2027-11-27",
+"focus": "PYQs, sectionals, full mocks + deep analysis, weak-topic repair",
+"milestone": "Register for CAT (Aug–Sep, check iimcat.ac.in); 1 mock/week in Aug–Sep, 2/week from Oct"
 },
 {
-"name": "P3a IBPS PO window",
-"start": "2027-07-16",
-"end": "2027-10-15",
-"focus": "IBPS PO prelims + mains level practice alongside CAT LR/VARC",
-"milestone": "IBPS PO prelims (~Aug) and mains (~Oct) — verify on ibps.in"
+"name": "CAT day",
+"start": "2027-11-28",
+"end": "2027-11-28",
+"focus": "CAT 2027 — expected Sun 28 Nov (confirm on iimcat.ac.in)",
+"milestone": "Exam day"
 },
 {
-"name": "P3b CAT final",
-"start": "2027-10-16",
-"end": "2027-11-30",
-"focus": "CAT-heavy: 2 full mocks/week, analysis, weak areas; light awareness for RRB",
-"milestone": "CAT (late Nov 2027) — verify on iimcat.ac.in"
-},
-{
-"name": "P3c RRB PO + interviews",
-"start": "2027-12-01",
+"name": "P4 GDPI prep",
+"start": "2027-11-29",
 "end": "2027-12-31",
-"focus": "RRB PO prelims/mains mocks, awareness, Odia/local-language check, IIM WAT-PI prep",
-"milestone": "RRB PO prelims/mains (~Nov–Dec) — verify on ibps.in"
+"focus": "WAT essays, interview story, current business topics",
+"milestone": "IIM calls usually come Jan–Feb"
 }
 ],
 "topics": [
 {
-"id": 1,
-"section": "Quant – Arithmetic",
+"id": "percentages",
+"section": "QA – Arithmetic",
 "topic": "Percentages",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 8,
 "video": {
 "label": "Rodha · Percentages",
@@ -61,11 +58,10 @@
 }
 },
 {
-"id": 2,
-"section": "Quant – Arithmetic",
+"id": "ratio-proportion",
+"section": "QA – Arithmetic",
 "topic": "Ratio & Proportion",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Rodha · Ratio & Proportion",
@@ -77,11 +73,10 @@
 }
 },
 {
-"id": 3,
-"section": "Quant – Arithmetic",
+"id": "profit-loss-discount",
+"section": "QA – Arithmetic",
 "topic": "Profit, Loss & Discount",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 8,
 "video": {
 "label": "Rodha · Profit & Loss",
@@ -93,11 +88,10 @@
 }
 },
 {
-"id": 4,
-"section": "Quant – Arithmetic",
+"id": "simple-compound-interest",
+"section": "QA – Arithmetic",
 "topic": "Simple & Compound Interest",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Rodha · SI & CI",
@@ -109,11 +103,10 @@
 }
 },
 {
-"id": 5,
-"section": "Quant – Arithmetic",
+"id": "averages",
+"section": "QA – Arithmetic",
 "topic": "Averages",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 4,
 "video": {
 "label": "Rodha · Averages",
@@ -125,11 +118,10 @@
 }
 },
 {
-"id": 6,
-"section": "Quant – Arithmetic",
+"id": "mixtures-alligations",
+"section": "QA – Arithmetic",
 "topic": "Mixtures & Alligations",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Rodha · Mixtures & Alligations",
@@ -141,11 +133,10 @@
 }
 },
 {
-"id": 7,
-"section": "Quant – Arithmetic",
+"id": "time-speed-distance-boats-trains",
+"section": "QA – Arithmetic",
 "topic": "Time, Speed & Distance (boats, trains)",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 10,
 "video": {
 "label": "Rodha · Time Speed Distance",
@@ -157,11 +148,10 @@
 }
 },
 {
-"id": 8,
-"section": "Quant – Arithmetic",
+"id": "time-work-pipes",
+"section": "QA – Arithmetic",
 "topic": "Time & Work (pipes)",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 8,
 "video": {
 "label": "Rodha · Time & Work",
@@ -173,28 +163,11 @@
 }
 },
 {
-"id": 9,
-"section": "Quant – Arithmetic",
-"topic": "Partnership",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 3,
-"video": {
-"label": "Partnership · bank exam",
-"url": "https://www.youtube.com/results?search_query=partnership+aptitude+bank+exam+Adda247"
-},
-"practice": {
-"label": "IndiaBix · Partnership",
-"url": "https://www.indiabix.com/aptitude/partnership/"
-}
-},
-{
-"id": 10,
-"section": "Quant – Arithmetic",
+"id": "number-system-basics",
+"section": "QA – Number System & Algebra I",
 "topic": "Number System basics",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 10,
+"phase": "P1 Foundation",
+"hours": 12,
 "video": {
 "label": "Rodha · Number System",
 "url": "https://www.youtube.com/results?search_query=Rodha+number+system+CAT+basics"
@@ -205,181 +178,10 @@
 }
 },
 {
-"id": 11,
-"section": "Data Interpretation",
-"topic": "Table DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 4,
-"video": {
-"label": "Elites Grid · Table DI",
-"url": "https://www.youtube.com/results?search_query=Elites+Grid+table+data+interpretation+CAT"
-},
-"practice": {
-"label": "IndiaBix · Table charts",
-"url": "https://www.indiabix.com/data-interpretation/table-charts/"
-}
-},
-{
-"id": 12,
-"section": "Data Interpretation",
-"topic": "Bar / Line graph DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 4,
-"video": {
-"label": "Bar & line graph DI",
-"url": "https://www.youtube.com/results?search_query=bar+line+graph+data+interpretation+bank+PO"
-},
-"practice": {
-"label": "IndiaBix · Bar charts",
-"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
-}
-},
-{
-"id": 13,
-"section": "Data Interpretation",
-"topic": "Pie chart DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 4,
-"video": {
-"label": "Pie chart DI",
-"url": "https://www.youtube.com/results?search_query=pie+chart+data+interpretation+bank+PO"
-},
-"practice": {
-"label": "IndiaBix · Pie charts",
-"url": "https://www.indiabix.com/data-interpretation/pie-charts/"
-}
-},
-{
-"id": 14,
-"section": "Data Interpretation",
-"topic": "Caselet DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 6,
-"video": {
-"label": "Caselet DI",
-"url": "https://www.youtube.com/results?search_query=caselet+DI+IBPS+PO+mains"
-},
-"practice": {
-"label": "IndiaBix · Line charts",
-"url": "https://www.indiabix.com/data-interpretation/line-charts/"
-}
-},
-{
-"id": 15,
-"section": "Data Interpretation",
-"topic": "Missing-data DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 4,
-"video": {
-"label": "Missing DI",
-"url": "https://www.youtube.com/results?search_query=missing+data+interpretation+IBPS+PO"
-},
-"practice": {
-"label": "IndiaBix · Table charts",
-"url": "https://www.indiabix.com/data-interpretation/table-charts/"
-}
-},
-{
-"id": 16,
-"section": "Data Interpretation",
-"topic": "Arithmetic-based DI",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 6,
-"video": {
-"label": "Arithmetic DI",
-"url": "https://www.youtube.com/results?search_query=arithmetic+DI+IBPS+PO+mains"
-},
-"practice": {
-"label": "IndiaBix · Bar charts",
-"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
-}
-},
-{
-"id": 17,
-"section": "Quant – Bank speed",
-"topic": "Simplification & Approximation",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 8,
-"video": {
-"label": "Bankers Ground · Banking Maths",
-"url": "https://www.youtube.com/playlist?list=PLTpmVRmIiH4GuNvvEmbGjLTZZ2MZTgBlq"
-},
-"practice": {
-"label": "IndiaBix · Simplification",
-"url": "https://www.indiabix.com/aptitude/simplification/"
-}
-},
-{
-"id": 18,
-"section": "Quant – Bank speed",
-"topic": "Number Series (missing / wrong)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 8,
-"video": {
-"label": "Adda247 · Number series",
-"url": "https://www.youtube.com/results?search_query=Adda247+number+series+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Number series",
-"url": "https://www.indiabix.com/logical-reasoning/number-series/"
-}
-},
-{
-"id": 19,
-"section": "Quant – Bank speed",
-"topic": "Quadratic Equations comparison",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Adda247 · Quadratic equations",
-"url": "https://www.youtube.com/results?search_query=Adda247+quadratic+equation+bank+exam"
-},
-"practice": null
-},
-{
-"id": 20,
-"section": "Quant – Bank speed",
-"topic": "Quantity Comparison",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Adda247 · Quantity comparison",
-"url": "https://www.youtube.com/results?search_query=Adda247+quantity+comparison+bank+exam"
-},
-"practice": null
-},
-{
-"id": 21,
-"section": "Quant – Bank speed",
-"topic": "Data Sufficiency (quant)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Data sufficiency quant",
-"url": "https://www.youtube.com/results?search_query=data+sufficiency+quant+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Data sufficiency",
-"url": "https://www.indiabix.com/verbal-reasoning/data-sufficiency/"
-}
-},
-{
-"id": 22,
-"section": "Quant – CAT only",
+"id": "linear-quadratic-equations",
+"section": "QA – Number System & Algebra I",
 "topic": "Linear & Quadratic Equations",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P1 Foundation",
 "hours": 8,
 "video": {
 "label": "Rodha · Equations",
@@ -388,11 +190,10 @@
 "practice": null
 },
 {
-"id": 23,
-"section": "Quant – CAT only",
+"id": "inequalities-modulus",
+"section": "QA – Algebra II",
 "topic": "Inequalities & Modulus",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Rodha · Inequalities & Modulus",
@@ -401,11 +202,10 @@
 "practice": null
 },
 {
-"id": 24,
-"section": "Quant – CAT only",
+"id": "functions-graphs",
+"section": "QA – Algebra II",
 "topic": "Functions & Graphs",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Rodha · Functions",
@@ -414,11 +214,10 @@
 "practice": null
 },
 {
-"id": 25,
-"section": "Quant – CAT only",
+"id": "logarithms",
+"section": "QA – Algebra II",
 "topic": "Logarithms",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Rodha · Logarithms",
@@ -430,11 +229,10 @@
 }
 },
 {
-"id": 26,
-"section": "Quant – CAT only",
+"id": "progressions-ap-gp",
+"section": "QA – Algebra II",
 "topic": "Progressions (AP/GP)",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Rodha · Progressions",
@@ -443,11 +241,10 @@
 "practice": null
 },
 {
-"id": 27,
-"section": "Quant – CAT only",
+"id": "geometry-triangles-circles-polygons",
+"section": "QA – Geometry",
 "topic": "Geometry – triangles, circles, polygons",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 14,
 "video": {
 "label": "Rodha · Geometry",
@@ -456,11 +253,10 @@
 "practice": null
 },
 {
-"id": 28,
-"section": "Quant – CAT only",
+"id": "mensuration",
+"section": "QA – Geometry",
 "topic": "Mensuration",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Rodha · Mensuration",
@@ -472,11 +268,10 @@
 }
 },
 {
-"id": 29,
-"section": "Quant – CAT only",
+"id": "coordinate-geometry",
+"section": "QA – Geometry",
 "topic": "Coordinate Geometry",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Rodha · Coordinate Geometry",
@@ -485,11 +280,10 @@
 "practice": null
 },
 {
-"id": 30,
-"section": "Quant – CAT only",
+"id": "permutations-combinations",
+"section": "QA – Modern Maths",
 "topic": "Permutations & Combinations",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 8,
 "video": {
 "label": "Rodha · P&C",
@@ -501,11 +295,10 @@
 }
 },
 {
-"id": 31,
-"section": "Quant – CAT only",
+"id": "probability",
+"section": "QA – Modern Maths",
 "topic": "Probability",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Rodha · Probability",
@@ -517,11 +310,10 @@
 }
 },
 {
-"id": 32,
-"section": "Quant – CAT only",
+"id": "set-theory-venn-quant",
+"section": "QA – Modern Maths",
 "topic": "Set Theory / Venn (quant)",
-"exam": "CAT",
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Set theory CAT",
@@ -533,11 +325,70 @@
 }
 },
 {
-"id": 33,
-"section": "Reasoning – Common",
+"id": "table-di",
+"section": "DILR – Foundation",
+"topic": "Table DI",
+"phase": "P1 Foundation",
+"hours": 4,
+"video": {
+"label": "Elites Grid · Table DI",
+"url": "https://www.youtube.com/results?search_query=Elites+Grid+table+data+interpretation+CAT"
+},
+"practice": {
+"label": "IndiaBix · Table charts",
+"url": "https://www.indiabix.com/data-interpretation/table-charts/"
+}
+},
+{
+"id": "bar-line-graph-di",
+"section": "DILR – Foundation",
+"topic": "Bar / Line graph DI",
+"phase": "P1 Foundation",
+"hours": 4,
+"video": {
+"label": "Bar & line graph DI",
+"url": "https://www.youtube.com/results?search_query=bar+line+graph+data+interpretation+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Bar charts",
+"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+}
+},
+{
+"id": "pie-chart-di",
+"section": "DILR – Foundation",
+"topic": "Pie chart DI",
+"phase": "P1 Foundation",
+"hours": 4,
+"video": {
+"label": "Pie chart DI",
+"url": "https://www.youtube.com/results?search_query=pie+chart+data+interpretation+bank+PO"
+},
+"practice": {
+"label": "IndiaBix · Pie charts",
+"url": "https://www.indiabix.com/data-interpretation/pie-charts/"
+}
+},
+{
+"id": "caselet-di",
+"section": "DILR – Foundation",
+"topic": "Caselet DI",
+"phase": "P1 Foundation",
+"hours": 6,
+"video": {
+"label": "Caselet DI",
+"url": "https://www.youtube.com/results?search_query=caselet+DI+IBPS+PO+mains"
+},
+"practice": {
+"label": "IndiaBix · Line charts",
+"url": "https://www.indiabix.com/data-interpretation/line-charts/"
+}
+},
+{
+"id": "linear-seating-arrangement",
+"section": "DILR – Foundation",
 "topic": "Linear seating arrangement",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Bankers Ground · Banking Reasoning",
@@ -549,11 +400,10 @@
 }
 },
 {
-"id": 34,
-"section": "Reasoning – Common",
+"id": "circular-seating-arrangement",
+"section": "DILR – Foundation",
 "topic": "Circular seating arrangement",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Circular seating",
@@ -565,27 +415,25 @@
 }
 },
 {
-"id": 35,
-"section": "Reasoning – Common",
-"topic": "Floor / box puzzles",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 8,
+"id": "distribution-comparison-puzzles",
+"section": "DILR – Foundation",
+"topic": "Distribution / comparison puzzles",
+"phase": "P1 Foundation",
+"hours": 6,
 "video": {
-"label": "Floor & box puzzles",
-"url": "https://www.youtube.com/results?search_query=floor+box+puzzle+IBPS+PO"
+"label": "Distribution puzzles",
+"url": "https://www.youtube.com/results?search_query=distribution+comparison+puzzle+bank+PO"
 },
 "practice": {
-"label": "IndiaBix · Logical problems",
-"url": "https://www.indiabix.com/logical-reasoning/logical-problems/"
+"label": "IndiaBix · Logical games",
+"url": "https://www.indiabix.com/logical-reasoning/logical-games/"
 }
 },
 {
-"id": 36,
-"section": "Reasoning – Common",
+"id": "scheduling-puzzles-days-months",
+"section": "DILR – Foundation",
 "topic": "Scheduling puzzles (days, months)",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Scheduling puzzles",
@@ -597,28 +445,11 @@
 }
 },
 {
-"id": 37,
-"section": "Reasoning – Common",
-"topic": "Distribution / comparison puzzles",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 4,
-"video": {
-"label": "Distribution puzzles",
-"url": "https://www.youtube.com/results?search_query=distribution+comparison+puzzle+bank+PO"
-},
-"practice": {
-"label": "IndiaBix · Logical games",
-"url": "https://www.indiabix.com/logical-reasoning/logical-games/"
-}
-},
-{
-"id": 38,
-"section": "Reasoning – Common",
+"id": "order-ranking",
+"section": "DILR – Foundation",
 "topic": "Order & ranking",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 2,
+"phase": "P1 Foundation",
+"hours": 3,
 "video": {
 "label": "Order & ranking",
 "url": "https://www.youtube.com/results?search_query=order+ranking+reasoning+bank+exam"
@@ -629,133 +460,10 @@
 }
 },
 {
-"id": 39,
-"section": "Reasoning – Bank only",
-"topic": "Syllogism",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 6,
-"video": {
-"label": "Syllogism · bank exam",
-"url": "https://www.youtube.com/results?search_query=syllogism+new+pattern+IBPS+PO"
-},
-"practice": {
-"label": "IndiaBix · Syllogism",
-"url": "https://www.indiabix.com/verbal-reasoning/syllogism/"
-}
-},
-{
-"id": 40,
-"section": "Reasoning – Bank only",
-"topic": "Coded inequalities",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Coded inequality",
-"url": "https://www.youtube.com/results?search_query=coded+inequality+reasoning+IBPS+PO"
-},
-"practice": null
-},
-{
-"id": 41,
-"section": "Reasoning – Bank only",
-"topic": "Blood relations",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 3,
-"video": {
-"label": "Blood relations",
-"url": "https://www.youtube.com/results?search_query=blood+relation+reasoning+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Blood relations",
-"url": "https://www.indiabix.com/verbal-reasoning/blood-relation-test/"
-}
-},
-{
-"id": 42,
-"section": "Reasoning – Bank only",
-"topic": "Direction sense",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 3,
-"video": {
-"label": "Direction sense",
-"url": "https://www.youtube.com/results?search_query=direction+sense+reasoning+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Direction sense",
-"url": "https://www.indiabix.com/verbal-reasoning/direction-sense-test/"
-}
-},
-{
-"id": 43,
-"section": "Reasoning – Bank only",
-"topic": "Coding–decoding (new pattern)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 6,
-"video": {
-"label": "Coding-decoding new pattern",
-"url": "https://www.youtube.com/results?search_query=coding+decoding+new+pattern+IBPS+PO"
-},
-"practice": {
-"label": "IndiaBix · Artificial language",
-"url": "https://www.indiabix.com/logical-reasoning/artificial-language/"
-}
-},
-{
-"id": 44,
-"section": "Reasoning – Bank only",
-"topic": "Input–output",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Input-output",
-"url": "https://www.youtube.com/results?search_query=input+output+reasoning+IBPS+PO+mains"
-},
-"practice": null
-},
-{
-"id": 45,
-"section": "Reasoning – Bank only",
-"topic": "Data sufficiency (reasoning)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 3,
-"video": {
-"label": "Data sufficiency reasoning",
-"url": "https://www.youtube.com/results?search_query=data+sufficiency+reasoning+IBPS+PO"
-},
-"practice": {
-"label": "IndiaBix · Data sufficiency",
-"url": "https://www.indiabix.com/verbal-reasoning/data-sufficiency/"
-}
-},
-{
-"id": 46,
-"section": "Reasoning – Bank only",
-"topic": "Alphanumeric series",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 3,
-"video": {
-"label": "Alphanumeric series",
-"url": "https://www.youtube.com/results?search_query=alphanumeric+series+reasoning+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Letter & symbol series",
-"url": "https://www.indiabix.com/logical-reasoning/letter-and-symbol-series/"
-}
-},
-{
-"id": 47,
-"section": "LR – CAT only",
+"id": "games-tournaments",
+"section": "DILR – Advanced",
 "topic": "Games & tournaments",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 8,
 "video": {
 "label": "Elites Grid · Games & tournaments",
@@ -764,11 +472,10 @@
 "practice": null
 },
 {
-"id": 48,
-"section": "LR – CAT only",
+"id": "venn-based-lr",
+"section": "DILR – Advanced",
 "topic": "Venn-based LR",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Venn LR · CAT",
@@ -780,11 +487,10 @@
 }
 },
 {
-"id": 49,
-"section": "LR – CAT only",
+"id": "quant-based-lr",
+"section": "DILR – Advanced",
 "topic": "Quant-based LR",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 6,
 "video": {
 "label": "Quant-based LR · CAT",
@@ -793,11 +499,10 @@
 "practice": null
 },
 {
-"id": 50,
-"section": "LR – CAT only",
+"id": "routes-networks",
+"section": "DILR – Advanced",
 "topic": "Routes & networks",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Routes & networks · CAT",
@@ -806,11 +511,10 @@
 "practice": null
 },
 {
-"id": 51,
-"section": "LR – CAT only",
+"id": "selection-with-conditions",
+"section": "DILR – Advanced",
 "topic": "Selection with conditions",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Selection · CAT LR",
@@ -819,11 +523,40 @@
 "practice": null
 },
 {
-"id": 52,
-"section": "English – Common",
+"id": "missing-data-di",
+"section": "DILR – Advanced",
+"topic": "Missing-data DI",
+"phase": "P2 Build",
+"hours": 4,
+"video": {
+"label": "Missing DI",
+"url": "https://www.youtube.com/results?search_query=missing+data+interpretation+IBPS+PO"
+},
+"practice": {
+"label": "IndiaBix · Table charts",
+"url": "https://www.indiabix.com/data-interpretation/table-charts/"
+}
+},
+{
+"id": "arithmetic-based-di",
+"section": "DILR – Advanced",
+"topic": "Arithmetic-based DI",
+"phase": "P2 Build",
+"hours": 5,
+"video": {
+"label": "Arithmetic DI",
+"url": "https://www.youtube.com/results?search_query=arithmetic+DI+IBPS+PO+mains"
+},
+"practice": {
+"label": "IndiaBix · Bar charts",
+"url": "https://www.indiabix.com/data-interpretation/bar-charts/"
+}
+},
+{
+"id": "reading-comprehension-daily",
+"section": "VARC – Foundation",
 "topic": "Reading Comprehension (daily)",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 40,
 "video": {
 "label": "iQuanta · Aeon RC practice",
@@ -835,12 +568,11 @@
 }
 },
 {
-"id": 53,
-"section": "English – Common",
+"id": "vocabulary-from-reading",
+"section": "VARC – Foundation",
 "topic": "Vocabulary from reading",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 10,
+"phase": "P1 Foundation",
+"hours": 8,
 "video": {
 "label": "Vocabulary for CAT",
 "url": "https://www.youtube.com/results?search_query=vocabulary+for+CAT+word+roots"
@@ -851,11 +583,10 @@
 }
 },
 {
-"id": 54,
-"section": "English – Common",
+"id": "para-jumbles",
+"section": "VARC – Foundation",
 "topic": "Para jumbles",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 8,
 "video": {
 "label": "Para jumbles · CAT",
@@ -867,11 +598,10 @@
 }
 },
 {
-"id": 55,
-"section": "English – Common",
+"id": "odd-sentence-out",
+"section": "VARC – Foundation",
 "topic": "Odd sentence out",
-"exam": "Both",
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "hours": 4,
 "video": {
 "label": "Odd sentence out · CAT",
@@ -883,88 +613,10 @@
 }
 },
 {
-"id": 56,
-"section": "English – Common",
-"topic": "Grammar basics",
-"exam": "Both",
-"phase": "P1 Core",
-"hours": 8,
-"video": {
-"label": "Grammar for bank exams",
-"url": "https://www.youtube.com/results?search_query=English+grammar+basics+bank+exam"
-},
-"practice": {
-"label": "IndiaBix · Sentence correction",
-"url": "https://www.indiabix.com/verbal-ability/sentence-correction/"
-}
-},
-{
-"id": 57,
-"section": "English – Bank only",
-"topic": "Error spotting",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 6,
-"video": {
-"label": "Error spotting",
-"url": "https://www.youtube.com/results?search_query=error+spotting+IBPS+PO+English"
-},
-"practice": {
-"label": "IndiaBix · Spotting errors",
-"url": "https://www.indiabix.com/verbal-ability/spotting-errors/"
-}
-},
-{
-"id": 58,
-"section": "English – Bank only",
-"topic": "Fillers / cloze test",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 6,
-"video": {
-"label": "Cloze test & fillers",
-"url": "https://www.youtube.com/results?search_query=cloze+test+fillers+IBPS+PO"
-},
-"practice": {
-"label": "IndiaBix · Cloze test",
-"url": "https://www.indiabix.com/verbal-ability/closet-test/"
-}
-},
-{
-"id": 59,
-"section": "English – Bank only",
-"topic": "Word usage / word swap",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 4,
-"video": {
-"label": "Word usage / swap",
-"url": "https://www.youtube.com/results?search_query=word+swap+word+usage+IBPS+PO+English"
-},
-"practice": {
-"label": "IndiaBix · Selecting words",
-"url": "https://www.indiabix.com/verbal-ability/selecting-words/"
-}
-},
-{
-"id": 60,
-"section": "English – Bank only",
-"topic": "Descriptive: essay & letter (IBPS PO mains)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 8,
-"video": {
-"label": "IBPS PO descriptive writing",
-"url": "https://www.youtube.com/results?search_query=IBPS+PO+mains+descriptive+essay+letter+writing"
-},
-"practice": null
-},
-{
-"id": 61,
-"section": "VARC – CAT only",
+"id": "para-summary",
+"section": "VARC – Foundation",
 "topic": "Para summary",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P1 Foundation",
 "hours": 6,
 "video": {
 "label": "Para summary · CAT",
@@ -973,11 +625,10 @@
 "practice": null
 },
 {
-"id": 62,
-"section": "VARC – CAT only",
+"id": "para-completion",
+"section": "VARC – Advanced",
 "topic": "Para completion",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 4,
 "video": {
 "label": "Para completion · CAT",
@@ -986,11 +637,10 @@
 "practice": null
 },
 {
-"id": 63,
-"section": "VARC – CAT only",
+"id": "advanced-rc-inference-tone-author-view",
+"section": "VARC – Advanced",
 "topic": "Advanced RC (inference, tone, author view)",
-"exam": "CAT",
-"phase": "P3 Final",
+"phase": "P2 Build",
 "hours": 15,
 "video": {
 "label": "iQuanta · Aeon RC practice",
@@ -1002,82 +652,58 @@
 }
 },
 {
-"id": 64,
-"section": "Awareness – Bank only",
-"topic": "Banking awareness (RBI, monetary policy)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 15,
+"id": "qa-pyqs-cat-past-papers",
+"section": "Mocks & PYQs",
+"topic": "QA PYQs (CAT past papers)",
+"phase": "P3 Mock phase",
+"hours": 12,
 "video": {
-"label": "Banking awareness",
-"url": "https://www.youtube.com/results?search_query=banking+awareness+IBPS+PO+mains+complete"
+"label": "iQuanta · CAT PYQ solutions",
+"url": "https://www.youtube.com/results?search_query=iQuanta+CAT+PYQ+solutions+quant"
 },
-"practice": {
-"label": "RBI (official site)",
-"url": "https://www.rbi.org.in/"
-}
+"practice": null
 },
 {
-"id": 65,
-"section": "Awareness – Bank only",
-"topic": "Financial awareness (budget, economy)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
+"id": "dilr-pyqs-cat-past-papers",
+"section": "Mocks & PYQs",
+"topic": "DILR PYQs (CAT past papers)",
+"phase": "P3 Mock phase",
+"hours": 12,
+"video": {
+"label": "CAT DILR PYQs",
+"url": "https://www.youtube.com/results?search_query=CAT+DILR+previous+year+questions+solutions"
+},
+"practice": null
+},
+{
+"id": "varc-pyqs-cat-past-papers",
+"section": "Mocks & PYQs",
+"topic": "VARC PYQs (CAT past papers)",
+"phase": "P3 Mock phase",
 "hours": 10,
 "video": {
-"label": "Financial awareness",
-"url": "https://www.youtube.com/results?search_query=financial+awareness+budget+economy+IBPS+PO"
+"label": "CAT VARC PYQs",
+"url": "https://www.youtube.com/results?search_query=CAT+VARC+previous+year+questions+solutions"
 },
 "practice": null
 },
 {
-"id": 66,
-"section": "Awareness – Bank only",
-"topic": "Current affairs (last 6 months)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 20,
-"video": {
-"label": "AffairsCloud · monthly current affairs",
-"url": "https://www.youtube.com/results?search_query=AffairsCloud+monthly+current+affairs"
-},
-"practice": {
-"label": "AffairsCloud (daily current affairs)",
-"url": "https://affairscloud.com/"
-}
-},
-{
-"id": 67,
-"section": "Awareness – Bank only",
-"topic": "Static GK",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
-"hours": 6,
-"video": {
-"label": "Static GK for bank exams",
-"url": "https://www.youtube.com/results?search_query=static+GK+bank+exams+complete"
-},
-"practice": null
-},
-{
-"id": 68,
-"section": "Awareness – Bank only",
-"topic": "Computer awareness (IBPS & RRB mains)",
-"exam": "Bank",
-"phase": "P2 Speed + Bank",
+"id": "mock-analysis-routine",
+"section": "Mocks & PYQs",
+"topic": "Mock analysis routine",
+"phase": "P3 Mock phase",
 "hours": 4,
 "video": {
-"label": "Computer awareness",
-"url": "https://www.youtube.com/results?search_query=computer+awareness+IBPS+RRB+PO+mains"
+"label": "How to analyse a CAT mock",
+"url": "https://www.youtube.com/results?search_query=how+to+analyse+CAT+mock+test"
 },
 "practice": null
 },
 {
-"id": 69,
-"section": "Interview / WAT",
+"id": "career-switch-story-why-management-banking",
+"section": "GDPI",
 "topic": "Career-switch story (why management / banking)",
-"exam": "Both",
-"phase": "P3 Final",
+"phase": "P4 GDPI prep",
 "hours": 3,
 "video": {
 "label": "iQuanta · GDPI prep",
@@ -1086,11 +712,10 @@
 "practice": null
 },
 {
-"id": 70,
-"section": "Interview / WAT",
+"id": "current-business-banking-topics",
+"section": "GDPI",
 "topic": "Current business & banking topics",
-"exam": "Both",
-"phase": "P3 Final",
+"phase": "P4 GDPI prep",
 "hours": 6,
 "video": {
 "label": "Business news for GDPI",
@@ -1099,11 +724,10 @@
 "practice": null
 },
 {
-"id": 71,
-"section": "Interview / WAT",
+"id": "wat-essay-practice",
+"section": "GDPI",
 "topic": "WAT / essay practice",
-"exam": "Both",
-"phase": "P3 Final",
+"phase": "P4 GDPI prep",
 "hours": 6,
 "video": {
 "label": "WAT practice · IIM",
@@ -1114,151 +738,95 @@
 ],
 "schedule": [
 {
-"phase": "P1 Core",
+"phase": "P1 Foundation",
 "day": "Weekday",
-"block": "Quant",
+"block": "QA",
+"hours": 1,
+"what": "Topic of the day: concept video (≤20 min) + 20–30 questions"
+},
+{
+"phase": "P1 Foundation",
+"day": "Weekday",
+"block": "DILR",
+"hours": 1,
+"what": "2 sets of the day's set type, timed"
+},
+{
+"phase": "P1 Foundation",
+"day": "Weekday",
+"block": "VARC",
+"hours": 1,
+"what": "2 RCs + 10 new words + 1 VA topic"
+},
+{
+"phase": "P1 Foundation",
+"day": "Weekend",
+"block": "QA",
+"hours": 2,
+"what": "Topic + mixed practice"
+},
+{
+"phase": "P1 Foundation",
+"day": "Weekend",
+"block": "DILR",
+"hours": 2,
+"what": "4 sets"
+},
+{
+"phase": "P1 Foundation",
+"day": "Weekend",
+"block": "VARC",
 "hours": 1.5,
-"what": "Arithmetic / DI topic of the day: concept + 25–40 questions"
+"what": "3 RCs + VA"
 },
 {
-"phase": "P1 Core",
-"day": "Weekday",
-"block": "Puzzles / LR",
-"hours": 1,
-"what": "2–3 seating/puzzle sets, timed"
-},
-{
-"phase": "P1 Core",
-"day": "Weekday",
-"block": "English / RC",
-"hours": 1,
-"what": "2 timed RCs + 10 words + para jumbles/grammar"
-},
-{
-"phase": "P1 Core",
-"day": "Weekday",
-"block": "Newspaper",
+"phase": "P1 Foundation",
+"day": "Weekend",
+"block": "Review",
 "hours": 0.5,
-"what": "Editorial reading; note business/banking news"
+"what": "Error log. Last Sunday of month: full mock (2 h) + analysis (1 h) instead"
 },
 {
-"phase": "P1 Core",
-"day": "Weekend",
-"block": "Quant + DI",
-"hours": 2,
-"what": "Topic of the day + 3–4 DI sets"
-},
-{
-"phase": "P1 Core",
-"day": "Weekend",
-"block": "Puzzles / LR",
-"hours": 1.5,
-"what": "Harder puzzle sets"
-},
-{
-"phase": "P1 Core",
-"day": "Weekend",
-"block": "English / RC",
-"hours": 1.5,
-"what": "3–4 RCs + vocab review"
-},
-{
-"phase": "P1 Core",
-"day": "Weekend",
-"block": "Mock / analysis",
-"hours": 1,
-"what": "Sectional test; 2nd Sunday IBPS PO mock; last Sunday CAT mock (bigger block)"
-},
-{
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "day": "Weekday",
-"block": "Quant",
-"hours": 1.25,
-"what": "Simplification, series, quadratics speed drills + DI"
-},
-{
-"phase": "P2 Speed + Bank",
-"day": "Weekday",
-"block": "Reasoning",
-"hours": 1,
-"what": "Syllogism, inequality, coding, puzzles"
-},
-{
-"phase": "P2 Speed + Bank",
-"day": "Weekday",
-"block": "English / RC",
-"hours": 1,
-"what": "RC + error spotting / fillers"
-},
-{
-"phase": "P2 Speed + Bank",
-"day": "Weekday",
-"block": "Awareness",
-"hours": 0.75,
-"what": "Banking & current affairs notes"
-},
-{
-"phase": "P2 Speed + Bank",
-"day": "Weekend",
-"block": "Full mock + analysis",
+"block": "QA / DILR / VARC",
 "hours": 3,
-"what": "Sat: IBPS/RRB PO prelims mock · Sun: CAT mock (alternate weeks bank mains mock)"
+"what": "1 h each, advanced topics"
 },
 {
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "day": "Weekend",
-"block": "CAT-only quant",
-"hours": 2,
-"what": "Geometry, algebra, P&C"
+"block": "Sat",
+"hours": 6,
+"what": "Sectional test (rotating VARC/DILR/QA) + analysis + topics"
 },
 {
-"phase": "P2 Speed + Bank",
+"phase": "P2 Build",
 "day": "Weekend",
-"block": "Awareness revision",
-"hours": 1,
-"what": "Weekly current-affairs revision"
+"block": "Sun",
+"hours": 6,
+"what": "Alternate Sundays: full mock + analysis + topics"
 },
 {
-"phase": "P3a IBPS PO window",
+"phase": "P3 Mock phase",
 "day": "Weekday",
-"block": "Mixed",
-"hours": 4,
-"what": "1.5 h bank mains DI/puzzles · 1 h CAT LR · 1 h RC/VARC · 0.5 h awareness"
+"block": "PYQs + weak area + RC",
+"hours": 3,
+"what": "Mon/Thu QA PYQs, Tue/Fri DILR PYQs, Wed VARC PYQs"
 },
 {
-"phase": "P3a IBPS PO window",
+"phase": "P3 Mock phase",
 "day": "Weekend",
 "block": "Mocks",
 "hours": 6,
-"what": "Sat IBPS PO mock + analysis · Sun CAT mock + analysis"
+"what": "Aug–Sep: Sun mock, Sat sectionals · Oct–Nov: mocks on both days"
 },
 {
-"phase": "P3b CAT final",
-"day": "Weekday",
-"block": "CAT",
-"hours": 4,
-"what": "Sectionals (VARC/DILR/QA) + weak topics + 15 min awareness"
-},
-{
-"phase": "P3b CAT final",
-"day": "Weekend",
-"block": "Mocks",
-"hours": 6,
-"what": "Full CAT mock + 3–4 h analysis"
-},
-{
-"phase": "P3c RRB PO + interviews",
-"day": "Weekday",
-"block": "Mixed",
-"hours": 4,
-"what": "RRB PO mains practice + awareness + IIM WAT/PI prep"
-},
-{
-"phase": "P3c RRB PO + interviews",
-"day": "Weekend",
-"block": "Mocks",
-"hours": 6,
-"what": "RRB PO mocks + analysis"
+"phase": "P4 GDPI prep",
+"day": "Any",
+"block": "GDPI",
+"hours": 1.5,
+"what": "Story, WAT essays, business news (weekends 3 h)"
 }
 ],
 "days": {
@@ -1271,1564 +839,1564 @@
 "target": 3
 },
 "2026-12-07": {
-"plan": "Quant: Percentages (2/8) | Reasoning: Linear seating arrangement (2/18) | English: 2 RCs + 10 new words + Para jumbles (2/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (1/11) (1 h) | DILR: Table DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-08": {
-"plan": "Quant: Percentages (3/8) | Reasoning: Linear seating arrangement (3/18) | English: 2 RCs + 10 new words + Para jumbles (3/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (2/11) (1 h) | DILR: Table DI (2/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-09": {
-"plan": "Quant: Percentages (4/8) | Reasoning: Linear seating arrangement (4/18) | English: 2 RCs + 10 new words + Para jumbles (4/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (3/11) (1 h) | DILR: Table DI (3/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-10": {
-"plan": "Quant: Percentages (5/8) | Reasoning: Linear seating arrangement (5/18) | English: 2 RCs + 10 new words + Para jumbles (5/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (4/11) (1 h) | DILR: Table DI (4/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-11": {
-"plan": "Quant: Percentages (6/8) | Reasoning: Linear seating arrangement (6/18) | English: 2 RCs + 10 new words + Para jumbles (6/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (5/11) (1 h) | DILR: Table DI (5/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-12": {
-"plan": "Quant: Percentages (7/8) | Reasoning: Linear seating arrangement (7/18) | English: 2 RCs + 10 new words + Para jumbles (7/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Percentages (6/11) (2 h) | DILR: Table DI (6/9) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2026-12-13": {
-"plan": "Quant: Percentages (8/8) | Reasoning: Linear seating arrangement (8/18) | English: 2 RCs + 10 new words + Para jumbles (8/39) | ★ IBPS PO prelims mock (1 h) + analysis",
+"plan": "QA: Percentages (7/11) (2 h) | DILR: Table DI (7/9) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2026-12-14": {
-"plan": "Quant: Ratio & Proportion (1/6) | Reasoning: Linear seating arrangement (9/18) | English: 2 RCs + 10 new words + Para jumbles (9/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (8/11) (1 h) | DILR: Table DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-15": {
-"plan": "Quant: Ratio & Proportion (2/6) | Reasoning: Linear seating arrangement (10/18) | English: 2 RCs + 10 new words + Para jumbles (10/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (9/11) (1 h) | DILR: Table DI (9/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-16": {
-"plan": "Quant: Ratio & Proportion (3/6) | Reasoning: Linear seating arrangement (11/18) | English: 2 RCs + 10 new words + Para jumbles (11/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (10/11) (1 h) | DILR: Bar / Line graph DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-17": {
-"plan": "Quant: Ratio & Proportion (4/6) | Reasoning: Linear seating arrangement (12/18) | English: 2 RCs + 10 new words + Para jumbles (12/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Percentages (11/11) (1 h) | DILR: Bar / Line graph DI (2/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-18": {
-"plan": "Quant: Ratio & Proportion (5/6) | Reasoning: Linear seating arrangement (13/18) | English: 2 RCs + 10 new words + Para jumbles (13/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Ratio & Proportion (1/7) (1 h) | DILR: Bar / Line graph DI (3/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-19": {
-"plan": "Quant: Ratio & Proportion (6/6) | Reasoning: Linear seating arrangement (14/18) | English: 2 RCs + 10 new words + Para jumbles (14/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Ratio & Proportion (2/7) (2 h) | DILR: Bar / Line graph DI (4/9) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2026-12-20": {
-"plan": "Quant: Profit, Loss & Discount (1/8) | Reasoning: Linear seating arrangement (15/18) | English: 2 RCs + 10 new words + Para jumbles (15/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Ratio & Proportion (3/7) (2 h) | DILR: Bar / Line graph DI (5/9) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2026-12-21": {
-"plan": "Quant: Profit, Loss & Discount (2/8) | Reasoning: Linear seating arrangement (16/18) | English: 2 RCs + 10 new words + Para jumbles (16/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Ratio & Proportion (4/7) (1 h) | DILR: Bar / Line graph DI (6/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-22": {
-"plan": "Quant: Profit, Loss & Discount (3/8) | Reasoning: Linear seating arrangement (17/18) | English: 2 RCs + 10 new words + Para jumbles (17/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Ratio & Proportion (5/7) (1 h) | DILR: Bar / Line graph DI (7/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-23": {
-"plan": "Quant: Profit, Loss & Discount (4/8) | Reasoning: Linear seating arrangement (18/18) | English: 2 RCs + 10 new words + Para jumbles (18/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Ratio & Proportion (6/7) (1 h) | DILR: Bar / Line graph DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-24": {
-"plan": "Quant: Profit, Loss & Discount (5/8) | Reasoning: Circular seating arrangement (1/19) | English: 2 RCs + 10 new words + Para jumbles (19/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Ratio & Proportion (7/7) (1 h) | DILR: Bar / Line graph DI (9/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-25": {
-"plan": "Quant: Profit, Loss & Discount (6/8) | Reasoning: Circular seating arrangement (2/19) | English: 2 RCs + 10 new words + Para jumbles (20/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (1/10) (1 h) | DILR: Pie chart DI (1/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-26": {
-"plan": "Quant: Profit, Loss & Discount (7/8) | Reasoning: Circular seating arrangement (3/19) | English: 2 RCs + 10 new words + Para jumbles (21/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Profit, Loss & Discount (2/10) (2 h) | DILR: Pie chart DI (2/9) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2026-12-27": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | Quant: Profit, Loss & Discount (8/8) | Reasoning: Circular seating arrangement (4/19) | English: 2 RCs + 10 new words + Para jumbles (22/39)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Profit, Loss & Discount (3/10) (1 h) | DILR: Pie chart DI (3/9) (1 h) | VARC: 2 RCs (1 h)",
 "target": 6
 },
 "2026-12-28": {
-"plan": "Quant: Simple & Compound Interest (1/6) | Reasoning: Circular seating arrangement (5/19) | English: 2 RCs + 10 new words + Para jumbles (23/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (4/10) (1 h) | DILR: Pie chart DI (4/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2026-12-29": {
-"plan": "Quant: Simple & Compound Interest (2/6) | Reasoning: Circular seating arrangement (6/19) | English: 2 RCs + 10 new words + Para jumbles (24/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (5/10) (1 h) | DILR: Pie chart DI (5/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2026-12-30": {
-"plan": "Quant: Simple & Compound Interest (3/6) | Reasoning: Circular seating arrangement (7/19) | English: 2 RCs + 10 new words + Para jumbles (25/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (6/10) (1 h) | DILR: Pie chart DI (6/9) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2026-12-31": {
-"plan": "Quant: Simple & Compound Interest (4/6) | Reasoning: Circular seating arrangement (8/19) | English: 2 RCs + 10 new words + Para jumbles (26/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (7/10) (1 h) | DILR: Pie chart DI (7/9) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-01": {
-"plan": "Quant: Simple & Compound Interest (5/6) | Reasoning: Circular seating arrangement (9/19) | English: 2 RCs + 10 new words + Para jumbles (27/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Profit, Loss & Discount (8/10) (1 h) | DILR: Pie chart DI (8/9) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-02": {
-"plan": "Quant: Simple & Compound Interest (6/6) | Reasoning: Circular seating arrangement (10/19) | English: 2 RCs + 10 new words + Para jumbles (28/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Profit, Loss & Discount (9/10) (2 h) | DILR: Pie chart DI (9/9) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-03": {
-"plan": "Quant: Averages (1/5) | Reasoning: Circular seating arrangement (11/19) | English: 2 RCs + 10 new words + Para jumbles (29/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Profit, Loss & Discount (10/10) (2 h) | DILR: Caselet DI (1/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-04": {
-"plan": "Quant: Averages (2/5) | Reasoning: Circular seating arrangement (12/19) | English: 2 RCs + 10 new words + Para jumbles (30/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (1/8) (1 h) | DILR: Caselet DI (2/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-05": {
-"plan": "Quant: Averages (3/5) | Reasoning: Circular seating arrangement (13/19) | English: 2 RCs + 10 new words + Para jumbles (31/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (2/8) (1 h) | DILR: Caselet DI (3/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-06": {
-"plan": "Quant: Averages (4/5) | Reasoning: Circular seating arrangement (14/19) | English: 2 RCs + 10 new words + Para jumbles (32/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (3/8) (1 h) | DILR: Caselet DI (4/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-07": {
-"plan": "Quant: Averages (5/5) | Reasoning: Circular seating arrangement (15/19) | English: 2 RCs + 10 new words + Para jumbles (33/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (4/8) (1 h) | DILR: Caselet DI (5/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-08": {
-"plan": "Quant: Mixtures & Alligations (1/5) | Reasoning: Circular seating arrangement (16/19) | English: 2 RCs + 10 new words + Para jumbles (34/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (5/8) (1 h) | DILR: Caselet DI (6/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-09": {
-"plan": "Quant: Mixtures & Alligations (2/5) | Reasoning: Circular seating arrangement (17/19) | English: 2 RCs + 10 new words + Para jumbles (35/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Simple & Compound Interest (6/8) (2 h) | DILR: Caselet DI (7/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-10": {
-"plan": "Quant: Mixtures & Alligations (3/5) | Reasoning: Circular seating arrangement (18/19) | English: 2 RCs + 10 new words + Para jumbles (36/39) | ★ IBPS PO prelims mock (1 h) + analysis",
+"plan": "QA: Simple & Compound Interest (7/8) (2 h) | DILR: Caselet DI (8/13) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-11": {
-"plan": "Quant: Mixtures & Alligations (4/5) | Reasoning: Circular seating arrangement (19/19) | English: 2 RCs + 10 new words + Para jumbles (37/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Simple & Compound Interest (8/8) (1 h) | DILR: Caselet DI (9/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-12": {
-"plan": "Quant: Mixtures & Alligations (5/5) | Reasoning: Floor / box puzzles (1/25) | English: 2 RCs + 10 new words + Para jumbles (38/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Averages (1/5) (1 h) | DILR: Caselet DI (10/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-13": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (1/10) | Reasoning: Floor / box puzzles (2/25) | English: 2 RCs + 10 new words + Para jumbles (39/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Averages (2/5) (1 h) | DILR: Caselet DI (11/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-14": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (2/10) | Reasoning: Floor / box puzzles (3/25) | English: 2 RCs + 10 new words + Odd sentence out (1/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Averages (3/5) (1 h) | DILR: Caselet DI (12/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-15": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (3/10) | Reasoning: Floor / box puzzles (4/25) | English: 2 RCs + 10 new words + Odd sentence out (2/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Averages (4/5) (1 h) | DILR: Caselet DI (13/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-16": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (4/10) | Reasoning: Floor / box puzzles (5/25) | English: 2 RCs + 10 new words + Odd sentence out (3/20) | Sectional test or error-log review (1 h)",
+"plan": "QA: Averages (5/5) (2 h) | DILR: Linear seating arrangement (1/12) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-17": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (5/10) | Reasoning: Floor / box puzzles (6/25) | English: 2 RCs + 10 new words + Odd sentence out (4/20) | Sectional test or error-log review (1 h)",
+"plan": "QA: Mixtures & Alligations (1/7) (2 h) | DILR: Linear seating arrangement (2/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-18": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (6/10) | Reasoning: Floor / box puzzles (7/25) | English: 2 RCs + 10 new words + Odd sentence out (5/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Mixtures & Alligations (2/7) (1 h) | DILR: Linear seating arrangement (3/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-19": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (7/10) | Reasoning: Floor / box puzzles (8/25) | English: 2 RCs + 10 new words + Odd sentence out (6/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Mixtures & Alligations (3/7) (1 h) | DILR: Linear seating arrangement (4/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-20": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (8/10) | Reasoning: Floor / box puzzles (9/25) | English: 2 RCs + 10 new words + Odd sentence out (7/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Mixtures & Alligations (4/7) (1 h) | DILR: Linear seating arrangement (5/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-21": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (9/10) | Reasoning: Floor / box puzzles (10/25) | English: 2 RCs + 10 new words + Odd sentence out (8/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Mixtures & Alligations (5/7) (1 h) | DILR: Linear seating arrangement (6/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-22": {
-"plan": "Quant: Time, Speed & Distance (boats, trains) (10/10) | Reasoning: Floor / box puzzles (11/25) | English: 2 RCs + 10 new words + Odd sentence out (9/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Mixtures & Alligations (6/7) (1 h) | DILR: Linear seating arrangement (7/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-23": {
-"plan": "Quant: Time & Work (pipes) (1/9) | Reasoning: Floor / box puzzles (12/25) | English: 2 RCs + 10 new words + Odd sentence out (10/20) | Sectional test or error-log review (1 h)",
+"plan": "QA: Mixtures & Alligations (7/7) (2 h) | DILR: Linear seating arrangement (8/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-24": {
-"plan": "Quant: Time & Work (pipes) (2/9) | Reasoning: Floor / box puzzles (13/25) | English: 2 RCs + 10 new words + Odd sentence out (11/20) | Sectional test or error-log review (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (1/14) (2 h) | DILR: Linear seating arrangement (9/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-25": {
-"plan": "Quant: Time & Work (pipes) (3/9) | Reasoning: Floor / box puzzles (14/25) | English: 2 RCs + 10 new words + Odd sentence out (12/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (2/14) (1 h) | DILR: Linear seating arrangement (10/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-26": {
-"plan": "Quant: Time & Work (pipes) (4/9) | Reasoning: Floor / box puzzles (15/25) | English: 2 RCs + 10 new words + Odd sentence out (13/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (3/14) (1 h) | DILR: Linear seating arrangement (11/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-27": {
-"plan": "Quant: Time & Work (pipes) (5/9) | Reasoning: Floor / box puzzles (16/25) | English: 2 RCs + 10 new words + Odd sentence out (14/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (4/14) (1 h) | DILR: Linear seating arrangement (12/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-01-28": {
-"plan": "Quant: Time & Work (pipes) (6/9) | Reasoning: Floor / box puzzles (17/25) | English: 2 RCs + 10 new words + Odd sentence out (15/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (5/14) (1 h) | DILR: Circular seating arrangement (1/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-01-29": {
-"plan": "Quant: Time & Work (pipes) (7/9) | Reasoning: Floor / box puzzles (18/25) | English: 2 RCs + 10 new words + Odd sentence out (16/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (6/14) (1 h) | DILR: Circular seating arrangement (2/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-01-30": {
-"plan": "Quant: Time & Work (pipes) (8/9) | Reasoning: Floor / box puzzles (19/25) | English: 2 RCs + 10 new words + Odd sentence out (17/20) | Sectional test or error-log review (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (7/14) (2 h) | DILR: Circular seating arrangement (3/13) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-01-31": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | Quant: Time & Work (pipes) (9/9) | Reasoning: Floor / box puzzles (20/25) | English: 2 RCs + 10 new words + Odd sentence out (18/20)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Time, Speed & Distance (boats, trains) (8/14) (1 h) | DILR: Circular seating arrangement (4/13) (1 h) | VARC: 2 RCs (1 h)",
 "target": 6
 },
 "2027-02-01": {
-"plan": "Quant: Partnership (1/3) | Reasoning: Floor / box puzzles (21/25) | English: 2 RCs + 10 new words + Odd sentence out (19/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (9/14) (1 h) | DILR: Circular seating arrangement (5/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-02": {
-"plan": "Quant: Partnership (2/3) | Reasoning: Floor / box puzzles (22/25) | English: 2 RCs + 10 new words + Odd sentence out (20/20) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (10/14) (1 h) | DILR: Circular seating arrangement (6/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-03": {
-"plan": "Quant: Partnership (3/3) | Reasoning: Floor / box puzzles (23/25) | English: 2 RCs + 10 new words + Grammar basics (1/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (11/14) (1 h) | DILR: Circular seating arrangement (7/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-04": {
-"plan": "Quant: Number System basics (1/10) | Reasoning: Floor / box puzzles (24/25) | English: 2 RCs + 10 new words + Grammar basics (2/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (12/14) (1 h) | DILR: Circular seating arrangement (8/13) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-05": {
-"plan": "Quant: Number System basics (2/10) | Reasoning: Floor / box puzzles (25/25) | English: 2 RCs + 10 new words + Grammar basics (3/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time, Speed & Distance (boats, trains) (13/14) (1 h) | DILR: Circular seating arrangement (9/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-06": {
-"plan": "Quant: Number System basics (3/10) | Reasoning: Scheduling puzzles (days, months) (1/18) | English: 2 RCs + 10 new words + Grammar basics (4/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (14/14) (2 h) | DILR: Circular seating arrangement (10/13) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-07": {
-"plan": "Quant: Number System basics (4/10) | Reasoning: Scheduling puzzles (days, months) (2/18) | English: 2 RCs + 10 new words + Grammar basics (5/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Time & Work (pipes) (1/10) (2 h) | DILR: Circular seating arrangement (11/13) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-08": {
-"plan": "Quant: Number System basics (5/10) | Reasoning: Scheduling puzzles (days, months) (3/18) | English: 2 RCs + 10 new words + Grammar basics (6/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (2/10) (1 h) | DILR: Circular seating arrangement (12/13) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-09": {
-"plan": "Quant: Number System basics (6/10) | Reasoning: Scheduling puzzles (days, months) (4/18) | English: 2 RCs + 10 new words + Grammar basics (7/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (3/10) (1 h) | DILR: Circular seating arrangement (13/13) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-10": {
-"plan": "Quant: Number System basics (7/10) | Reasoning: Scheduling puzzles (days, months) (5/18) | English: 2 RCs + 10 new words + Grammar basics (8/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (4/10) (1 h) | DILR: Distribution / comparison puzzles (1/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-11": {
-"plan": "Quant: Number System basics (8/10) | Reasoning: Scheduling puzzles (days, months) (6/18) | English: 2 RCs + 10 new words + Grammar basics (9/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (5/10) (1 h) | DILR: Distribution / comparison puzzles (2/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-12": {
-"plan": "Quant: Number System basics (9/10) | Reasoning: Scheduling puzzles (days, months) (7/18) | English: 2 RCs + 10 new words + Grammar basics (10/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (6/10) (1 h) | DILR: Distribution / comparison puzzles (3/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-13": {
-"plan": "Quant: Number System basics (10/10) | Reasoning: Scheduling puzzles (days, months) (8/18) | English: 2 RCs + 10 new words + Grammar basics (11/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Time & Work (pipes) (7/10) (2 h) | DILR: Distribution / comparison puzzles (4/12) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-14": {
-"plan": "Quant: Table DI (1/4) | Reasoning: Scheduling puzzles (days, months) (9/18) | English: 2 RCs + 10 new words + Grammar basics (12/39) | ★ IBPS PO prelims mock (1 h) + analysis",
+"plan": "QA: Time & Work (pipes) (8/10) (2 h) | DILR: Distribution / comparison puzzles (5/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-15": {
-"plan": "Quant: Table DI (2/4) | Reasoning: Scheduling puzzles (days, months) (10/18) | English: 2 RCs + 10 new words + Grammar basics (13/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (9/10) (1 h) | DILR: Distribution / comparison puzzles (6/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-16": {
-"plan": "Quant: Table DI (3/4) | Reasoning: Scheduling puzzles (days, months) (11/18) | English: 2 RCs + 10 new words + Grammar basics (14/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Time & Work (pipes) (10/10) (1 h) | DILR: Distribution / comparison puzzles (7/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-17": {
-"plan": "Quant: Table DI (4/4) | Reasoning: Scheduling puzzles (days, months) (12/18) | English: 2 RCs + 10 new words + Grammar basics (15/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (1/16) (1 h) | DILR: Distribution / comparison puzzles (8/12) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-18": {
-"plan": "Quant: Bar / Line graph DI (1/4) | Reasoning: Scheduling puzzles (days, months) (13/18) | English: 2 RCs + 10 new words + Grammar basics (16/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (2/16) (1 h) | DILR: Distribution / comparison puzzles (9/12) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-19": {
-"plan": "Quant: Bar / Line graph DI (2/4) | Reasoning: Scheduling puzzles (days, months) (14/18) | English: 2 RCs + 10 new words + Grammar basics (17/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (3/16) (1 h) | DILR: Distribution / comparison puzzles (10/12) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-20": {
-"plan": "Quant: Bar / Line graph DI (3/4) | Reasoning: Scheduling puzzles (days, months) (15/18) | English: 2 RCs + 10 new words + Grammar basics (18/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Number System basics (4/16) (2 h) | DILR: Distribution / comparison puzzles (11/12) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-21": {
-"plan": "Quant: Bar / Line graph DI (4/4) | Reasoning: Scheduling puzzles (days, months) (16/18) | English: 2 RCs + 10 new words + Grammar basics (19/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Number System basics (5/16) (2 h) | DILR: Distribution / comparison puzzles (12/12) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-22": {
-"plan": "Quant: Pie chart DI (1/4) | Reasoning: Scheduling puzzles (days, months) (17/18) | English: 2 RCs + 10 new words + Grammar basics (20/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (6/16) (1 h) | DILR: Scheduling puzzles (days, months) (1/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-23": {
-"plan": "Quant: Pie chart DI (2/4) | Reasoning: Scheduling puzzles (days, months) (18/18) | English: 2 RCs + 10 new words + Grammar basics (21/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (7/16) (1 h) | DILR: Scheduling puzzles (days, months) (2/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-24": {
-"plan": "Quant: Pie chart DI (3/4) | Reasoning: Distribution / comparison puzzles (1/12) | English: 2 RCs + 10 new words + Grammar basics (22/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (8/16) (1 h) | DILR: Scheduling puzzles (days, months) (3/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-02-25": {
-"plan": "Quant: Pie chart DI (4/4) | Reasoning: Distribution / comparison puzzles (2/12) | English: 2 RCs + 10 new words + Grammar basics (23/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (9/16) (1 h) | DILR: Scheduling puzzles (days, months) (4/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-02-26": {
-"plan": "Quant: Caselet DI (1/6) | Reasoning: Distribution / comparison puzzles (3/12) | English: 2 RCs + 10 new words + Grammar basics (24/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (10/16) (1 h) | DILR: Scheduling puzzles (days, months) (5/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-02-27": {
-"plan": "Quant: Caselet DI (2/6) | Reasoning: Distribution / comparison puzzles (4/12) | English: 2 RCs + 10 new words + Grammar basics (25/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Number System basics (11/16) (2 h) | DILR: Scheduling puzzles (days, months) (6/14) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-02-28": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | Quant: Caselet DI (3/6) | Reasoning: Distribution / comparison puzzles (5/12) | English: 2 RCs + 10 new words + Grammar basics (26/39)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Number System basics (12/16) (1 h) | DILR: Scheduling puzzles (days, months) (7/14) (1 h) | VARC: 2 RCs (1 h)",
 "target": 6
 },
 "2027-03-01": {
-"plan": "Quant: Caselet DI (4/6) | Reasoning: Distribution / comparison puzzles (6/12) | English: 2 RCs + 10 new words + Grammar basics (27/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (13/16) (1 h) | DILR: Scheduling puzzles (days, months) (8/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-02": {
-"plan": "Quant: Caselet DI (5/6) | Reasoning: Distribution / comparison puzzles (7/12) | English: 2 RCs + 10 new words + Grammar basics (28/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (14/16) (1 h) | DILR: Scheduling puzzles (days, months) (9/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-03": {
-"plan": "Quant: Caselet DI (6/6) | Reasoning: Distribution / comparison puzzles (8/12) | English: 2 RCs + 10 new words + Grammar basics (29/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (15/16) (1 h) | DILR: Scheduling puzzles (days, months) (10/14) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-04": {
-"plan": "Quant: Missing-data DI (1/4) | Reasoning: Distribution / comparison puzzles (9/12) | English: 2 RCs + 10 new words + Grammar basics (30/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Number System basics (16/16) (1 h) | DILR: Scheduling puzzles (days, months) (11/14) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-05": {
-"plan": "Quant: Missing-data DI (2/4) | Reasoning: Distribution / comparison puzzles (10/12) | English: 2 RCs + 10 new words + Grammar basics (31/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (1/9) (1 h) | DILR: Scheduling puzzles (days, months) (12/14) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-06": {
-"plan": "Quant: Missing-data DI (3/4) | Reasoning: Distribution / comparison puzzles (11/12) | English: 2 RCs + 10 new words + Grammar basics (32/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Linear & Quadratic Equations (2/9) (2 h) | DILR: Scheduling puzzles (days, months) (13/14) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-07": {
-"plan": "Quant: Missing-data DI (4/4) | Reasoning: Distribution / comparison puzzles (12/12) | English: 2 RCs + 10 new words + Grammar basics (33/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Linear & Quadratic Equations (3/9) (2 h) | DILR: Scheduling puzzles (days, months) (14/14) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-08": {
-"plan": "Quant: Arithmetic-based DI (1/6) | Reasoning: Order & ranking (1/6) | English: 2 RCs + 10 new words + Grammar basics (34/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (4/9) (1 h) | DILR: Order & ranking (1/6) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-09": {
-"plan": "Quant: Arithmetic-based DI (2/6) | Reasoning: Order & ranking (2/6) | English: 2 RCs + 10 new words + Grammar basics (35/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (5/9) (1 h) | DILR: Order & ranking (2/6) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-10": {
-"plan": "Quant: Arithmetic-based DI (3/6) | Reasoning: Order & ranking (3/6) | English: 2 RCs + 10 new words + Grammar basics (36/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (6/9) (1 h) | DILR: Order & ranking (3/6) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-11": {
-"plan": "Quant: Arithmetic-based DI (4/6) | Reasoning: Order & ranking (4/6) | English: 2 RCs + 10 new words + Grammar basics (37/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (7/9) (1 h) | DILR: Order & ranking (4/6) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-12": {
-"plan": "Quant: Arithmetic-based DI (5/6) | Reasoning: Order & ranking (5/6) | English: 2 RCs + 10 new words + Grammar basics (38/39) | 30 min newspaper",
-"target": 4
+"plan": "QA: Linear & Quadratic Equations (8/9) (1 h) | DILR: Order & ranking (5/6) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-13": {
-"plan": "Quant: Arithmetic-based DI (6/6) | Reasoning: Order & ranking (6/6) | English: 2 RCs + 10 new words + Grammar basics (39/39) | Sectional test or error-log review (1 h)",
+"plan": "QA: Linear & Quadratic Equations (9/9) (2 h) | DILR: Order & ranking (6/6) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-14": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | ★ IBPS PO prelims mock (1 h) + analysis",
+"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-15": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-16": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-17": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-18": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-19": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-20": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | Sectional test or error-log review (1 h)",
+"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-21": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | Sectional test or error-log review (1 h)",
+"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-22": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-23": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-24": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-25": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-03-26": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-27": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | Sectional test or error-log review (1 h)",
+"plan": "QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error-log review (30 min)",
 "target": 6
 },
 "2027-03-28": {
-"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs (1 h)",
 "target": 6
 },
 "2027-03-29": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-03-30": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para summary (1 h)",
+"target": 3
 },
 "2027-03-31": {
-"plan": "Quant: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: 2 RCs + 10 new words + Revise weak topics (Confidence 1-3) | 30 min newspaper",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + 10 new words + Para jumbles (1 h)",
+"target": 3
 },
 "2027-04-01": {
-"plan": "Quant speed: Simplification & Approximation (1/16) | Reasoning: Syllogism (1/10) | English: RC + Error spotting (1/14) | Awareness: Banking awareness (RBI, monetary policy) (1/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (1/10) (1 h) | DILR: Games & tournaments (1/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-02": {
-"plan": "Quant speed: Simplification & Approximation (2/16) | Reasoning: Syllogism (2/10) | English: RC + Error spotting (2/14) | Awareness: Banking awareness (RBI, monetary policy) (2/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (2/10) (1 h) | DILR: Games & tournaments (2/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-04-03": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Linear & Quadratic Equations (1/2) | Awareness: Banking awareness (RBI, monetary policy) (3/21)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (3/10) (2 h) | DILR: Games & tournaments (3/24) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-04-04": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Linear & Quadratic Equations (2/2) | Awareness: Banking awareness (RBI, monetary policy) (4/21)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (4/10) (2 h) | DILR: Games & tournaments (4/24) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-04-05": {
-"plan": "Quant speed: Simplification & Approximation (3/16) | Reasoning: Syllogism (3/10) | English: RC + Error spotting (3/14) | Awareness: Banking awareness (RBI, monetary policy) (5/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (5/10) (1 h) | DILR: Games & tournaments (5/24) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-04-06": {
-"plan": "Quant speed: Simplification & Approximation (4/16) | Reasoning: Syllogism (4/10) | English: RC + Error spotting (4/14) | Awareness: Banking awareness (RBI, monetary policy) (6/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (6/10) (1 h) | DILR: Games & tournaments (6/24) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-04-07": {
-"plan": "Quant speed: Simplification & Approximation (5/16) | Reasoning: Syllogism (5/10) | English: RC + Error spotting (5/14) | Awareness: Banking awareness (RBI, monetary policy) (7/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (7/10) (1 h) | DILR: Games & tournaments (7/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-08": {
-"plan": "Quant speed: Simplification & Approximation (6/16) | Reasoning: Syllogism (6/10) | English: RC + Error spotting (6/14) | Awareness: Banking awareness (RBI, monetary policy) (8/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (8/10) (1 h) | DILR: Games & tournaments (8/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-04-09": {
-"plan": "Quant speed: Simplification & Approximation (7/16) | Reasoning: Syllogism (7/10) | English: RC + Error spotting (7/14) | Awareness: Banking awareness (RBI, monetary policy) (9/21)",
-"target": 4
+"plan": "QA: Inequalities & Modulus (9/10) (1 h) | DILR: Games & tournaments (9/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-10": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Inequalities & Modulus (1/2) | Awareness: Banking awareness (RBI, monetary policy) (10/21)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Inequalities & Modulus (10/10) (2 h) | DILR: Games & tournaments (10/24) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-04-11": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Inequalities & Modulus (2/2) | Awareness: Banking awareness (RBI, monetary policy) (11/21)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Functions & Graphs (1/9) (1.5 h) | DILR: Games & tournaments (11/24) (1.5 h)",
 "target": 6
 },
 "2027-04-12": {
-"plan": "Quant speed: Simplification & Approximation (8/16) | Reasoning: Syllogism (8/10) | English: RC + Error spotting (8/14) | Awareness: Banking awareness (RBI, monetary policy) (12/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (2/9) (1 h) | DILR: Games & tournaments (12/24) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-04-13": {
-"plan": "Quant speed: Simplification & Approximation (9/16) | Reasoning: Syllogism (9/10) | English: RC + Error spotting (9/14) | Awareness: Banking awareness (RBI, monetary policy) (13/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (3/9) (1 h) | DILR: Games & tournaments (13/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-14": {
-"plan": "Quant speed: Simplification & Approximation (10/16) | Reasoning: Syllogism (10/10) | English: RC + Error spotting (10/14) | Awareness: Banking awareness (RBI, monetary policy) (14/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (4/9) (1 h) | DILR: Games & tournaments (14/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-04-15": {
-"plan": "Quant speed: Simplification & Approximation (11/16) | Reasoning: Coded inequalities (1/7) | English: RC + Error spotting (11/14) | Awareness: Banking awareness (RBI, monetary policy) (15/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (5/9) (1 h) | DILR: Games & tournaments (15/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-16": {
-"plan": "Quant speed: Simplification & Approximation (12/16) | Reasoning: Coded inequalities (2/7) | English: RC + Error spotting (12/14) | Awareness: Banking awareness (RBI, monetary policy) (16/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (6/9) (1 h) | DILR: Games & tournaments (16/24) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-04-17": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Functions & Graphs (1/2) | Awareness: Banking awareness (RBI, monetary policy) (17/21)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Functions & Graphs (7/9) (2 h) | DILR: Games & tournaments (17/24) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
 "target": 6
 },
 "2027-04-18": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Functions & Graphs (2/2) | Awareness: Banking awareness (RBI, monetary policy) (18/21)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Functions & Graphs (8/9) (2 h) | DILR: Games & tournaments (18/24) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-04-19": {
-"plan": "Quant speed: Simplification & Approximation (13/16) | Reasoning: Coded inequalities (3/7) | English: RC + Error spotting (13/14) | Awareness: Banking awareness (RBI, monetary policy) (19/21)",
-"target": 4
+"plan": "QA: Functions & Graphs (9/9) (1 h) | DILR: Games & tournaments (19/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-20": {
-"plan": "Quant speed: Simplification & Approximation (14/16) | Reasoning: Coded inequalities (4/7) | English: RC + Error spotting (14/14) | Awareness: Banking awareness (RBI, monetary policy) (20/21)",
-"target": 4
+"plan": "QA: Logarithms (1/7) (1 h) | DILR: Games & tournaments (20/24) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-04-21": {
-"plan": "Quant speed: Simplification & Approximation (15/16) | Reasoning: Coded inequalities (5/7) | English: RC + Fillers / cloze test (1/14) | Awareness: Banking awareness (RBI, monetary policy) (21/21)",
-"target": 4
+"plan": "QA: Logarithms (2/7) (1 h) | DILR: Games & tournaments (21/24) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-22": {
-"plan": "Quant speed: Simplification & Approximation (16/16) | Reasoning: Coded inequalities (6/7) | English: RC + Fillers / cloze test (2/14) | Awareness: Financial awareness (budget, economy) (1/14)",
-"target": 4
+"plan": "QA: Logarithms (3/7) (1 h) | DILR: Games & tournaments (22/24) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-04-23": {
-"plan": "Quant speed: Number Series (missing / wrong) (1/16) | Reasoning: Coded inequalities (7/7) | English: RC + Fillers / cloze test (3/14) | Awareness: Financial awareness (budget, economy) (2/14)",
-"target": 4
+"plan": "QA: Logarithms (4/7) (1 h) | DILR: Games & tournaments (23/24) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-04-24": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Logarithms (1/1) | Awareness: Financial awareness (budget, economy) (3/14)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Logarithms (5/7) (2 h) | DILR: Games & tournaments (24/24) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-04-25": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Progressions (AP/GP) (1/2) | Awareness: Financial awareness (budget, economy) (4/14)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Logarithms (6/7) (1.5 h) | DILR: Venn-based LR (1/12) (1.5 h)",
 "target": 6
 },
 "2027-04-26": {
-"plan": "Quant speed: Number Series (missing / wrong) (2/16) | Reasoning: Blood relations (1/5) | English: RC + Fillers / cloze test (4/14) | Awareness: Financial awareness (budget, economy) (5/14)",
-"target": 4
+"plan": "QA: Logarithms (7/7) (1 h) | DILR: Venn-based LR (2/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-04-27": {
-"plan": "Quant speed: Number Series (missing / wrong) (3/16) | Reasoning: Blood relations (2/5) | English: RC + Fillers / cloze test (5/14) | Awareness: Financial awareness (budget, economy) (6/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (1/10) (1 h) | DILR: Venn-based LR (3/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-04-28": {
-"plan": "Quant speed: Number Series (missing / wrong) (4/16) | Reasoning: Blood relations (3/5) | English: RC + Fillers / cloze test (6/14) | Awareness: Financial awareness (budget, economy) (7/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (2/10) (1 h) | DILR: Venn-based LR (4/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-04-29": {
-"plan": "Quant speed: Number Series (missing / wrong) (5/16) | Reasoning: Blood relations (4/5) | English: RC + Fillers / cloze test (7/14) | Awareness: Financial awareness (budget, economy) (8/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (3/10) (1 h) | DILR: Venn-based LR (5/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-04-30": {
-"plan": "Quant speed: Number Series (missing / wrong) (6/16) | Reasoning: Blood relations (5/5) | English: RC + Fillers / cloze test (8/14) | Awareness: Financial awareness (budget, economy) (9/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (4/10) (1 h) | DILR: Venn-based LR (6/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-05-01": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Progressions (AP/GP) (2/2) | Awareness: Financial awareness (budget, economy) (10/14)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Progressions (AP/GP) (5/10) (2 h) | DILR: Venn-based LR (7/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-05-02": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Geometry – triangles, circles, polygons (1/5) | Awareness: Financial awareness (budget, economy) (11/14)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Progressions (AP/GP) (6/10) (2 h) | DILR: Venn-based LR (8/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-05-03": {
-"plan": "Quant speed: Number Series (missing / wrong) (7/16) | Reasoning: Direction sense (1/6) | English: RC + Fillers / cloze test (9/14) | Awareness: Financial awareness (budget, economy) (12/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (7/10) (1 h) | DILR: Venn-based LR (9/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-04": {
-"plan": "Quant speed: Number Series (missing / wrong) (8/16) | Reasoning: Direction sense (2/6) | English: RC + Fillers / cloze test (10/14) | Awareness: Financial awareness (budget, economy) (13/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (8/10) (1 h) | DILR: Venn-based LR (10/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-05-05": {
-"plan": "Quant speed: Number Series (missing / wrong) (9/16) | Reasoning: Direction sense (3/6) | English: RC + Fillers / cloze test (11/14) | Awareness: Financial awareness (budget, economy) (14/14)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (9/10) (1 h) | DILR: Venn-based LR (11/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-05-06": {
-"plan": "Quant speed: Number Series (missing / wrong) (10/16) | Reasoning: Direction sense (4/6) | English: RC + Fillers / cloze test (12/14) | Awareness: Current affairs (last 6 months) (1/28)",
-"target": 4
+"plan": "QA: Progressions (AP/GP) (10/10) (1 h) | DILR: Venn-based LR (12/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-05-07": {
-"plan": "Quant speed: Number Series (missing / wrong) (11/16) | Reasoning: Direction sense (5/6) | English: RC + Fillers / cloze test (13/14) | Awareness: Current affairs (last 6 months) (2/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (1/23) (1 h) | DILR: Quant-based LR (1/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-08": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Geometry – triangles, circles, polygons (2/5) | Awareness: Current affairs (last 6 months) (3/28)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (2/23) (2 h) | DILR: Quant-based LR (2/17) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-05-09": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Geometry – triangles, circles, polygons (3/5) | Awareness: Current affairs (last 6 months) (4/28)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Geometry – triangles, circles, polygons (3/23) (1.5 h) | DILR: Quant-based LR (3/17) (1.5 h)",
 "target": 6
 },
 "2027-05-10": {
-"plan": "Quant speed: Number Series (missing / wrong) (12/16) | Reasoning: Direction sense (6/6) | English: RC + Fillers / cloze test (14/14) | Awareness: Current affairs (last 6 months) (5/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (4/23) (1 h) | DILR: Quant-based LR (4/17) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-05-11": {
-"plan": "Quant speed: Number Series (missing / wrong) (13/16) | Reasoning: Coding–decoding (new pattern) (1/10) | English: RC + Word usage / word swap (1/9) | Awareness: Current affairs (last 6 months) (6/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (5/23) (1 h) | DILR: Quant-based LR (5/17) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-05-12": {
-"plan": "Quant speed: Number Series (missing / wrong) (14/16) | Reasoning: Coding–decoding (new pattern) (2/10) | English: RC + Word usage / word swap (2/9) | Awareness: Current affairs (last 6 months) (7/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (6/23) (1 h) | DILR: Quant-based LR (6/17) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-05-13": {
-"plan": "Quant speed: Number Series (missing / wrong) (15/16) | Reasoning: Coding–decoding (new pattern) (3/10) | English: RC + Word usage / word swap (3/9) | Awareness: Current affairs (last 6 months) (8/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (7/23) (1 h) | DILR: Quant-based LR (7/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-14": {
-"plan": "Quant speed: Number Series (missing / wrong) (16/16) | Reasoning: Coding–decoding (new pattern) (4/10) | English: RC + Word usage / word swap (4/9) | Awareness: Current affairs (last 6 months) (9/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (8/23) (1 h) | DILR: Quant-based LR (8/17) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-05-15": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Geometry – triangles, circles, polygons (4/5) | Awareness: Current affairs (last 6 months) (10/28)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (9/23) (2 h) | DILR: Quant-based LR (9/17) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-05-16": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Geometry – triangles, circles, polygons (5/5) | Awareness: Current affairs (last 6 months) (11/28)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (10/23) (2 h) | DILR: Quant-based LR (10/17) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-05-17": {
-"plan": "Quant speed: Quadratic Equations comparison (1/7) | Reasoning: Coding–decoding (new pattern) (5/10) | English: RC + Word usage / word swap (5/9) | Awareness: Current affairs (last 6 months) (12/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (11/23) (1 h) | DILR: Quant-based LR (11/17) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-05-18": {
-"plan": "Quant speed: Quadratic Equations comparison (2/7) | Reasoning: Coding–decoding (new pattern) (6/10) | English: RC + Word usage / word swap (6/9) | Awareness: Current affairs (last 6 months) (13/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (12/23) (1 h) | DILR: Quant-based LR (12/17) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-05-19": {
-"plan": "Quant speed: Quadratic Equations comparison (3/7) | Reasoning: Coding–decoding (new pattern) (7/10) | English: RC + Word usage / word swap (7/9) | Awareness: Current affairs (last 6 months) (14/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (13/23) (1 h) | DILR: Quant-based LR (13/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-20": {
-"plan": "Quant speed: Quadratic Equations comparison (4/7) | Reasoning: Coding–decoding (new pattern) (8/10) | English: RC + Word usage / word swap (8/9) | Awareness: Current affairs (last 6 months) (15/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (14/23) (1 h) | DILR: Quant-based LR (14/17) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-05-21": {
-"plan": "Quant speed: Quadratic Equations comparison (5/7) | Reasoning: Coding–decoding (new pattern) (9/10) | English: RC + Word usage / word swap (9/9) | Awareness: Current affairs (last 6 months) (16/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (15/23) (1 h) | DILR: Quant-based LR (15/17) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-22": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Mensuration (1/1) | Awareness: Current affairs (last 6 months) (17/28)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (16/23) (2 h) | DILR: Quant-based LR (16/17) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-05-23": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Coordinate Geometry (1/2) | Awareness: Current affairs (last 6 months) (18/28)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Geometry – triangles, circles, polygons (17/23) (1.5 h) | DILR: Quant-based LR (17/17) (1.5 h)",
 "target": 6
 },
 "2027-05-24": {
-"plan": "Quant speed: Quadratic Equations comparison (6/7) | Reasoning: Coding–decoding (new pattern) (10/10) | English: RC + Descriptive: essay & letter (IBPS PO mains) (1/18) | Awareness: Current affairs (last 6 months) (19/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (18/23) (1 h) | DILR: Routes & networks (1/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-05-25": {
-"plan": "Quant speed: Quadratic Equations comparison (7/7) | Reasoning: Input–output (1/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (2/18) | Awareness: Current affairs (last 6 months) (20/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (19/23) (1 h) | DILR: Routes & networks (2/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-26": {
-"plan": "Quant speed: Quantity Comparison (1/8) | Reasoning: Input–output (2/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (3/18) | Awareness: Current affairs (last 6 months) (21/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (20/23) (1 h) | DILR: Routes & networks (3/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-05-27": {
-"plan": "Quant speed: Quantity Comparison (2/8) | Reasoning: Input–output (3/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (4/18) | Awareness: Current affairs (last 6 months) (22/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (21/23) (1 h) | DILR: Routes & networks (4/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-05-28": {
-"plan": "Quant speed: Quantity Comparison (3/8) | Reasoning: Input–output (4/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (5/18) | Awareness: Current affairs (last 6 months) (23/28)",
-"target": 4
+"plan": "QA: Geometry – triangles, circles, polygons (22/23) (1 h) | DILR: Routes & networks (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-05-29": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Coordinate Geometry (2/2) | Awareness: Current affairs (last 6 months) (24/28)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Geometry – triangles, circles, polygons (23/23) (2 h) | DILR: Routes & networks (6/12) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
 "target": 6
 },
 "2027-05-30": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Permutations & Combinations (1/2) | Awareness: Current affairs (last 6 months) (25/28)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Mensuration (1/9) (2 h) | DILR: Routes & networks (7/12) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-05-31": {
-"plan": "Quant speed: Quantity Comparison (4/8) | Reasoning: Input–output (5/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (6/18) | Awareness: Current affairs (last 6 months) (26/28)",
-"target": 4
+"plan": "QA: Mensuration (2/9) (1 h) | DILR: Routes & networks (8/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-01": {
-"plan": "Quant speed: Quantity Comparison (5/8) | Reasoning: Input–output (6/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (7/18) | Awareness: Current affairs (last 6 months) (27/28)",
-"target": 4
+"plan": "QA: Mensuration (3/9) (1 h) | DILR: Routes & networks (9/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-06-02": {
-"plan": "Quant speed: Quantity Comparison (6/8) | Reasoning: Input–output (7/7) | English: RC + Descriptive: essay & letter (IBPS PO mains) (8/18) | Awareness: Current affairs (last 6 months) (28/28)",
-"target": 4
+"plan": "QA: Mensuration (4/9) (1 h) | DILR: Routes & networks (10/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-03": {
-"plan": "Quant speed: Quantity Comparison (7/8) | Reasoning: Data sufficiency (reasoning) (1/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (9/18) | Awareness: Static GK (1/9)",
-"target": 4
+"plan": "QA: Mensuration (5/9) (1 h) | DILR: Routes & networks (11/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-06-04": {
-"plan": "Quant speed: Quantity Comparison (8/8) | Reasoning: Data sufficiency (reasoning) (2/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (10/18) | Awareness: Static GK (2/9)",
-"target": 4
+"plan": "QA: Mensuration (6/9) (1 h) | DILR: Routes & networks (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-06-05": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Permutations & Combinations (2/2) | Awareness: Static GK (3/9)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Mensuration (7/9) (2 h) | DILR: Selection with conditions (1/12) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-06-06": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Probability (1/2) | Awareness: Static GK (4/9)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Mensuration (8/9) (1.5 h) | DILR: Selection with conditions (2/12) (1.5 h)",
 "target": 6
 },
 "2027-06-07": {
-"plan": "Quant speed: Data Sufficiency (quant) (1/8) | Reasoning: Data sufficiency (reasoning) (3/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (11/18) | Awareness: Static GK (5/9)",
-"target": 4
+"plan": "QA: Mensuration (9/9) (1 h) | DILR: Selection with conditions (3/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-06-08": {
-"plan": "Quant speed: Data Sufficiency (quant) (2/8) | Reasoning: Data sufficiency (reasoning) (4/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (12/18) | Awareness: Static GK (6/9)",
-"target": 4
+"plan": "QA: Coordinate Geometry (1/6) (1 h) | DILR: Selection with conditions (4/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-09": {
-"plan": "Quant speed: Data Sufficiency (quant) (3/8) | Reasoning: Data sufficiency (reasoning) (5/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (13/18) | Awareness: Static GK (7/9)",
-"target": 4
+"plan": "QA: Coordinate Geometry (2/6) (1 h) | DILR: Selection with conditions (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-06-10": {
-"plan": "Quant speed: Data Sufficiency (quant) (4/8) | Reasoning: Alphanumeric series (1/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (14/18) | Awareness: Static GK (8/9)",
-"target": 4
+"plan": "QA: Coordinate Geometry (3/6) (1 h) | DILR: Selection with conditions (6/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-06-11": {
-"plan": "Quant speed: Data Sufficiency (quant) (5/8) | Reasoning: Alphanumeric series (2/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (15/18) | Awareness: Static GK (9/9)",
-"target": 4
+"plan": "QA: Coordinate Geometry (4/6) (1 h) | DILR: Selection with conditions (7/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-06-12": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Probability (2/2) | Awareness: Computer awareness (IBPS & RRB mains) (1/5)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Coordinate Geometry (5/6) (2 h) | DILR: Selection with conditions (8/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-06-13": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Set Theory / Venn (quant) (1/1) | Awareness: Computer awareness (IBPS & RRB mains) (2/5)",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Coordinate Geometry (6/6) (2 h) | DILR: Selection with conditions (9/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-06-14": {
-"plan": "Quant speed: Data Sufficiency (quant) (6/8) | Reasoning: Alphanumeric series (3/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (16/18) | Awareness: Computer awareness (IBPS & RRB mains) (3/5)",
-"target": 4
+"plan": "QA: Permutations & Combinations (1/13) (1 h) | DILR: Selection with conditions (10/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-15": {
-"plan": "Quant speed: Data Sufficiency (quant) (7/8) | Reasoning: Alphanumeric series (4/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (17/18) | Awareness: Computer awareness (IBPS & RRB mains) (4/5)",
-"target": 4
+"plan": "QA: Permutations & Combinations (2/13) (1 h) | DILR: Selection with conditions (11/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-06-16": {
-"plan": "Quant speed: Data Sufficiency (quant) (8/8) | Reasoning: Alphanumeric series (5/5) | English: RC + Descriptive: essay & letter (IBPS PO mains) (18/18) | Awareness: Computer awareness (IBPS & RRB mains) (5/5)",
-"target": 4
+"plan": "QA: Permutations & Combinations (3/13) (1 h) | DILR: Selection with conditions (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-06-17": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (4/13) (1 h) | DILR: Missing-data DI (1/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-06-18": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (5/13) (1 h) | DILR: Missing-data DI (2/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-19": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Permutations & Combinations (6/13) (2 h) | DILR: Missing-data DI (3/12) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-06-20": {
-"plan": "★ CAT full mock + analysis (3 h) | CAT quant: Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Permutations & Combinations (7/13) (1.5 h) | DILR: Missing-data DI (4/12) (1.5 h)",
 "target": 6
 },
 "2027-06-21": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (8/13) (1 h) | DILR: Missing-data DI (5/12) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-06-22": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (9/13) (1 h) | DILR: Missing-data DI (6/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-06-23": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (10/13) (1 h) | DILR: Missing-data DI (7/12) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-06-24": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (11/13) (1 h) | DILR: Missing-data DI (8/12) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-06-25": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Permutations & Combinations (12/13) (1 h) | DILR: Missing-data DI (9/12) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-06-26": {
-"plan": "★ IBPS/RRB PO prelims mock + analysis (3 h) | CAT quant: Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Permutations & Combinations (13/13) (2 h) | DILR: Missing-data DI (10/12) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-06-27": {
-"plan": "★ IBPS PO mains mock + analysis (3 h) | CAT quant: Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Probability (1/10) (2 h) | DILR: Missing-data DI (11/12) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-06-28": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Probability (2/10) (1 h) | DILR: Missing-data DI (12/12) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-06-29": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Probability (3/10) (1 h) | DILR: Arithmetic-based DI (1/15) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-06-30": {
-"plan": "Quant speed: Revise weak topics (Confidence 1-3) | Reasoning: Revise weak topics (Confidence 1-3) | English: RC + Revise weak topics (Confidence 1-3) | Awareness: Revise weak topics (Confidence 1-3)",
-"target": 4
+"plan": "QA: Probability (4/10) (1 h) | DILR: Arithmetic-based DI (2/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-01": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Probability (5/10) (1 h) | DILR: Arithmetic-based DI (3/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-07-02": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Probability (6/10) (1 h) | DILR: Arithmetic-based DI (4/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-03": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Probability (7/10) (2 h) | DILR: Arithmetic-based DI (5/15) (1.5 h) | VARC: 2 RCs + Para jumbles (1.5 h)",
 "target": 6
 },
 "2027-07-04": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Probability (8/10) (1.5 h) | DILR: Arithmetic-based DI (6/15) (1.5 h)",
 "target": 6
 },
 "2027-07-05": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Probability (9/10) (1 h) | DILR: Arithmetic-based DI (7/15) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-07-06": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Probability (10/10) (1 h) | DILR: Arithmetic-based DI (8/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-07": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Set Theory / Venn (quant) (1/7) (1 h) | DILR: Arithmetic-based DI (9/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-07-08": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Set Theory / Venn (quant) (2/7) (1 h) | DILR: Arithmetic-based DI (10/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-09": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Set Theory / Venn (quant) (3/7) (1 h) | DILR: Arithmetic-based DI (11/15) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-07-10": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Set Theory / Venn (quant) (4/7) (2 h) | DILR: Arithmetic-based DI (12/15) (1.5 h) | VARC: 2 RCs + Para summary (1.5 h)",
 "target": 6
 },
 "2027-07-11": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Set Theory / Venn (quant) (5/7) (2 h) | DILR: Arithmetic-based DI (13/15) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-07-12": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Set Theory / Venn (quant) (6/7) (1 h) | DILR: Arithmetic-based DI (14/15) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-13": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Set Theory / Venn (quant) (7/7) (1 h) | DILR: Arithmetic-based DI (15/15) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-07-14": {
-"plan": "Revise weak topics from mock error log | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-15": {
-"plan": "★ Full mock + analysis (alternate CAT / IBPS PO) | 2 RCs | Set your CAT vs bank split by 15 Jul — see Dashboard",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-07-16": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (1/17) (1 h) | VARC: 2 RCs + Para summary (1/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-07-17": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ DILR sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Odd sentence out (1.5 h)",
 "target": 6
 },
 "2027-07-18": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + analysis (1 h) | QA: Revise weak topics (confidence 1–3) (1.5 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h)",
 "target": 6
 },
 "2027-07-19": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (2/17) (1 h) | VARC: 2 RCs + Para summary (2/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"target": 3
 },
 "2027-07-20": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (3/17) (1 h) | VARC: 2 RCs + Para summary (3/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-21": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (4/17) (1 h) | VARC: 2 RCs + Para summary (4/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-07-22": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (5/17) (1 h) | VARC: 2 RCs + Para summary (5/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-07-23": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (6/17) (1 h) | VARC: 2 RCs + Para summary (6/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-07-24": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1.5 h)",
 "target": 6
 },
 "2027-07-25": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ QA sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-07-26": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (7/17) (1 h) | VARC: 2 RCs + Para summary (7/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-27": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (8/17) (1 h) | VARC: 2 RCs + Para summary (8/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"target": 3
 },
 "2027-07-28": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (9/17) (1 h) | VARC: 2 RCs + Para summary (9/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"target": 3
 },
 "2027-07-29": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (10/17) (1 h) | VARC: 2 RCs + Para summary (10/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"target": 3
 },
 "2027-07-30": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (11/17) (1 h) | VARC: 2 RCs + Para summary (11/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "QA: Revise weak topics (confidence 1–3) (1 h) | DILR: Revise weak topics (confidence 1–3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1 h)",
+"target": 3
 },
 "2027-07-31": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ VARC sectional test (40 min) + analysis (20 min) | QA: Revise weak topics (confidence 1–3) (2 h) | DILR: Revise weak topics (confidence 1–3) (1.5 h) | VARC: 2 RCs + Para completion (1.5 h)",
 "target": 6
 },
 "2027-08-01": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-08-02": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (12/17) (1 h) | VARC: 2 RCs + Para summary (12/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (1/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-08-03": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (13/17) (1 h) | VARC: 2 RCs + Para summary (13/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (1/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-04": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (14/17) (1 h) | VARC: 2 RCs + Para summary (14/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (1/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-05": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (15/17) (1 h) | VARC: 2 RCs + Para summary (15/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (2/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-06": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (16/17) (1 h) | VARC: 2 RCs + Para summary (16/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (2/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-07": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-08-08": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-08-09": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Games & tournaments (17/17) (1 h) | VARC: 2 RCs + Para summary (17/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (3/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-08-10": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (1/9) (1 h) | VARC: 2 RCs + Para summary (18/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (3/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-11": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (2/9) (1 h) | VARC: 2 RCs + Para summary (19/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (2/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-12": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (3/9) (1 h) | VARC: 2 RCs + Para summary (20/20) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (4/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-13": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (4/9) (1 h) | VARC: 2 RCs + Para completion (1/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (4/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-14": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-08-15": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-08-16": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (5/9) (1 h) | VARC: 2 RCs + Para completion (2/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (5/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-08-17": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (6/9) (1 h) | VARC: 2 RCs + Para completion (3/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (5/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-18": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (7/9) (1 h) | VARC: 2 RCs + Para completion (4/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (3/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-19": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (8/9) (1 h) | VARC: 2 RCs + Para completion (5/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (6/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-20": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Venn-based LR (9/9) (1 h) | VARC: 2 RCs + Para completion (6/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (6/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-21": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-08-22": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-08-23": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (1/13) (1 h) | VARC: 2 RCs + Para completion (7/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (7/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-08-24": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (2/13) (1 h) | VARC: 2 RCs + Para completion (8/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (7/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-25": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (3/13) (1 h) | VARC: 2 RCs + Para completion (9/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (4/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-26": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (4/13) (1 h) | VARC: 2 RCs + Para completion (10/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (8/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-27": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (5/13) (1 h) | VARC: 2 RCs + Para completion (11/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (8/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-08-28": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-08-29": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-08-30": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (6/13) (1 h) | VARC: 2 RCs + Para completion (12/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (9/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-08-31": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (7/13) (1 h) | VARC: 2 RCs + Para completion (13/13) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (9/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-01": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (8/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (1/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (5/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-02": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (9/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (2/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (10/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-03": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (10/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (3/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (10/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-04": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-09-05": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-09-06": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (11/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (4/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (11/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-09-07": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (12/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (5/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (11/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-08": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Quant-based LR (13/13) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (6/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (6/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-09": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (1/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (7/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (12/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-10": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (2/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (8/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (12/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-11": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-09-12": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-09-13": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (3/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (9/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (13/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-09-14": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (4/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (10/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (13/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-15": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (5/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (11/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (7/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-16": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (6/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (12/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (14/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-17": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (7/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (13/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (14/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-18": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-09-19": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-09-20": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Routes & networks (8/8) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (14/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (15/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-09-21": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (1/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (15/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (15/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-22": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (2/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (16/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (8/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-23": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (3/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (17/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (16/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-24": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (4/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (18/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (16/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-25": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ Sectional tests: VARC + DILR + QA (2 h) + analysis (1.5 h) | Weak topics (2.5 h)",
 "target": 6
 },
 "2027-09-26": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-09-27": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (5/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (19/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (17/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h) | ✓ CAT registration window (Aug–Sep): register on iimcat.ac.in",
+"target": 3
 },
 "2027-09-28": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (6/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (20/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (17/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-29": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (7/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (21/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (9/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-09-30": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (8/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (22/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (18/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-01": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Selection with conditions (9/9) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (23/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (18/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-02": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-03": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-04": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (24/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (19/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-05": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (25/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (19/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-06": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (26/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (10/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-07": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (27/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (20/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-08": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (28/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (20/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-09": {
-"plan": "★ IBPS PO mock (prelims till exam, then mains) + analysis | Awareness revision",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-10": {
-"plan": "★ CAT full mock + analysis | Weakest CAT quant topic",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-11": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (29/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (21/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-12": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (30/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (21/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-13": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (31/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (11/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-14": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (32/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (22/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-15": {
-"plan": "Bank mains: DI + high-level puzzle (1.5 h) | CAT LR: Revise weak topics (Confidence 1-3) (1 h) | VARC: 2 RCs + Advanced RC (inference, tone, author view) (33/50) (1 h) | Awareness (30 min)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (22/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-16": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-17": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-18": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (34/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (23/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-19": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (35/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (23/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-20": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (36/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (12/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-21": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (37/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (24/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-22": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (38/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (24/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-23": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-24": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-25": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (39/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (25/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-26": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (40/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (25/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-27": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (41/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (13/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-28": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (42/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (26/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-29": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (43/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (26/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-10-30": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-10-31": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-01": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (44/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (27/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-02": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (45/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (27/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-03": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (46/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (14/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-04": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (47/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (28/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-05": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (48/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (28/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-06": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-07": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-08": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (49/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (29/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-09": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Advanced RC (inference, tone, author view) (50/50) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (29/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-10": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (15/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-11": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (30/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-12": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (30/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-13": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-14": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-15": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (31/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-16": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (31/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-17": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (16/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-18": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (32/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-19": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (32/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-20": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-21": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-22": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (33/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-23": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (33/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-24": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: VARC PYQs (CAT past papers) (17/17) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-25": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: QA PYQs (CAT past papers) (34/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-26": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "PYQ set: DILR PYQs (CAT past papers) (34/34) (1 h) | Weak area from last mock (1 h) | VARC: 2 RCs + 1 VA set (1 h)",
+"target": 3
 },
 "2027-11-27": {
-"plan": "★ CAT full mock + 3–4 h analysis",
+"plan": "★ CAT FULL MOCK (2 h) + Mock analysis routine (3 h) | Redo wrong questions (1 h)",
 "target": 6
 },
 "2027-11-28": {
-"plan": "★ CAT full mock + 3–4 h analysis",
-"target": 6
+"plan": "★ CAT 2027 — exam day (expected; confirm on iimcat.ac.in). Sleep well, carry admit card + ID. All the best!",
+"target": 0
 },
 "2027-11-29": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "GDPI: Career-switch story (why management / banking) (1/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-11-30": {
-"plan": "CAT: 1 sectional (rotate VARC/DILR/QA) + analysis | VARC: 2 RCs + Revise weak topics (Confidence 1-3) | Weak QA topic | 15 min awareness (RRB)",
-"target": 4
+"plan": "GDPI: Career-switch story (why management / banking) (2/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-01": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Career-switch story (why management / banking) (1/4) (1 h)",
-"target": 4
+"plan": "GDPI: Career-switch story (why management / banking) (3/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-02": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Career-switch story (why management / banking) (2/4) (1 h)",
-"target": 4
+"plan": "GDPI: Career-switch story (why management / banking) (4/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-03": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Career-switch story (why management / banking) (3/4) (1 h)",
-"target": 4
+"plan": "GDPI: Career-switch story (why management / banking) (5/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-04": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: Career-switch story (why management / banking) (6/6) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-05": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: Current business & banking topics (1/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-06": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Career-switch story (why management / banking) (4/4) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (2/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-07": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (1/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (3/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-08": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (2/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (4/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-09": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (3/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (5/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-10": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (4/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (6/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-11": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: Current business & banking topics (7/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-12": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: Current business & banking topics (8/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-13": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (5/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (9/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-14": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (6/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (10/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-15": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (7/8) (1 h)",
-"target": 4
+"plan": "GDPI: Current business & banking topics (11/11) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-16": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Current business & banking topics (8/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (1/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-17": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (1/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (2/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-18": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: WAT / essay practice (3/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-19": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: WAT / essay practice (4/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-20": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (2/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (5/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-21": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (3/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (6/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-22": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (4/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (7/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-23": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (5/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (8/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-24": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (6/8) (1 h)",
-"target": 4
+"plan": "GDPI: WAT / essay practice (9/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-25": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: WAT / essay practice (10/10) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-26": {
-"plan": "★ RRB PO mock (prelims or mains) + analysis | WAT essay practice",
-"target": 6
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 3
 },
 "2027-12-27": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (7/8) (1 h)",
-"target": 4
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-28": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: WAT / essay practice (8/8) (1 h)",
-"target": 4
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-29": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Revise weak topics (Confidence 1-3) (1 h)",
-"target": 4
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-30": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Revise weak topics (Confidence 1-3) (1 h)",
-"target": 4
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 },
 "2027-12-31": {
-"plan": "RRB PO: quant + reasoning mains sets (2 h) | Awareness + computer (1 h) | IIM WAT/PI: Revise weak topics (Confidence 1-3) (1 h)",
-"target": 4
+"plan": "GDPI: Revise weak topics (confidence 1–3) | Read 1 business article (Mint / ET) and note 3 points",
+"target": 1.5
 }
 }
 }
