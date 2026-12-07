@@ -15,7 +15,7 @@ export default function Syllabus({ store }) {
   const groups = useMemo(() => {
     const g = {}
     PLAN.topics.forEach((t) => {
-      if (filter !== 'All' && t.exam !== filter) return
+      if (filter !== 'All' && !t.section.startsWith(filter)) return
       if (q && !t.topic.toLowerCase().includes(q.toLowerCase())) return
       ;(g[t.section] = g[t.section] || []).push(t)
     })
@@ -35,10 +35,10 @@ export default function Syllabus({ store }) {
         <div className="prog big"><motion.div className="prog-fill" animate={{ width: `${(doneAll / all.length) * 100}%` }} transition={jellySpring} /></div>
       </JellyCard>
       <div className="filters">
-        {['All', 'Both', 'Bank', 'CAT'].map((f) => (
+        {['All', 'QA', 'DILR', 'VARC', 'Mocks', 'GDPI'].map((f) => (
           <Jelly key={f} className={'pill ' + (filter === f ? 'active' : '')} onClick={() => setFilter(f)}>
             {filter === f && <motion.span layoutId="filterBlob" className="pill-blob" transition={jellySpring} />}
-            <span className="pill-txt">{f === 'Both' ? 'Common' : f}</span>
+            <span className="pill-txt">{f}</span>
           </Jelly>
         ))}
       </div>
@@ -52,7 +52,7 @@ export default function Syllabus({ store }) {
             <div className="sec-head" onClick={() => setCollapsed((c) => ({ ...c, [sec]: !c[sec] }))}>
               <div>
                 <div className="sec-name">{sec}</div>
-                <div className="muted small">{done}/{topics.length} done · <span style={{ color: EXAM_C[topics[0].exam] }}>{topics[0].exam === 'Both' ? 'Common' : topics[0].exam}</span></div>
+                <div className="muted small">{done}/{topics.length} done · <span style={{ color: '#d9c06a' }}>{topics[0].phase}</span></div>
               </div>
               <motion.span animate={{ rotate: isC ? -90 : 0 }} transition={jellySpring} className="chev">▾</motion.span>
             </div>

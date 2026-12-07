@@ -259,3 +259,10 @@ mark { background: var(--accent); color: var(--ink); padding: 0 8px; border-radi
 .link-chips.compact { margin-top: 5px; }
 .link-chips.compact .link-chip { padding: 3px 8px 3px 4px; font-size: 11px; }
 .link-chips.compact .lc-ico { width: 16px; height: 16px; font-size: 8px; }
+
+.targets { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.target-row { display: grid; grid-template-columns: 92px 1fr 20px; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 6px; background: var(--card-2); border: 1px solid var(--line); font-size: 13px; }
+.target-row b { font-weight: 900; font-variant-numeric: tabular-nums; }
+.target-row span { color: var(--muted); font-weight: 600; }
+.target-row.hit { border-color: rgba(134,191,161,.5); }
+.target-row.hit b, .target-row em { color: var(--good); font-style: normal; font-weight: 900; }

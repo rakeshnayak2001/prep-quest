@@ -2,7 +2,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
 import { Jelly, JellyCard, Ring, BounceNum, Burst, Stepper, Sheet, LinkChips, jellySpring } from '../ui'
 import { Icon, Tile } from '../icons'
-import { SUBJECTS, PLAN, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
+import { SUBJECTS, PLAN, EXAM, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY } from '../store'
 
 const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', deep: '#d9c06a', label: 'Extra' }
 
@@ -39,6 +39,7 @@ export default function Today({ store, date, setDate }) {
           </motion.div>
           <div className="chips">
             {phase && <span className="chip">{phase.name}</span>}
+            {daysTo(EXAM.date) > 0 && <span className="chip warm">{daysTo(EXAM.date)} days to CAT</span>}
             <span className="chip flame"><Icon name="flame" size={13} /> {streak(store)} day streak</span>
             {st === 'missed' && <span className="chip bad">Missed</span>}
           </div>
@@ -137,7 +138,7 @@ export default function Today({ store, date, setDate }) {
       </section>
 
       <Sheet open={tgtOpen} onClose={() => setTgtOpen(false)} title="Target hours for this day">
-        <p className="muted">Default is 4 h on weekdays and 6 h on weekends.</p>
+        <p className="muted">Default is 3 h on weekdays and 6 h on weekends.</p>
         <Stepper value={target} step={0.5} color="#d9c06a" onChange={(v) => store.setTarget(date, v)} />
         <div className="quick-row">
           {[2, 3, 4, 6].map((v) => <Jelly key={v} className={'pill ' + (v === target ? 'active' : '')} onClick={() => store.setTarget(date, v)}>{v} h</Jelly>)}

@@ -1,7 +1,15 @@
 import { motion } from 'framer-motion'
 import { useRef, useState } from 'react'
 import { Jelly, JellyCard, BounceNum, jellySpring } from '../ui'
-import { PLAN, SUBJECTS, todayISO, totalH, streak, dayStatus, phaseFor, prettyKey, fmt } from '../store'
+import { PLAN, SUBJECTS, EXAM, daysTo, todayISO, totalH, streak, dayStatus, phaseFor, prettyKey, fmt } from '../store'
+
+const TARGETS = [
+  ['88–92', 'IIM Bodh Gaya / Jammu / Sirmaur · XIMB'],
+  ['93–95', 'IIM Raipur / Ranchi / Trichy / Nagpur / Sambalpur'],
+  ['96–97', 'IIM Shillong / Udaipur'],
+  ['97.5–98.5', 'IIM Mumbai / Kozhikode / Lucknow · FMS'],
+  ['99+', 'IIM Ahmedabad / Calcutta / Indore'],
+]
 
 export default function Stats({ store }) {
   const today = todayISO()
@@ -20,6 +28,7 @@ export default function Stats({ store }) {
   PLAN.topics.forEach((t) => { const s = (secs[t.section] = secs[t.section] || { n: 0, d: 0 }); s.n++; if (['Done', 'Revised'].includes(store.topic(t.id).status)) s.d++ })
   const mocks = Object.values(store.state.mocks).filter((m) => !m.del && Number(m.pct) > 0)
   const avg = (e) => { const x = mocks.filter((m) => m.exam === e).map((m) => +m.pct); return x.length ? (x.reduce((a, b) => a + b, 0) / x.length).toFixed(1) : '–' }
+  const best = (e) => { const x = mocks.filter((m) => m.exam === e).map((m) => +m.pct); return x.length ? Math.max(...x).toFixed(1) : '–' }
   const cur = phaseFor(today)
 
   const tiles = [
@@ -28,7 +37,7 @@ export default function Stats({ store }) {
     { l: 'Day streak', v: streak(store), d: 0, s: '', c: '#cfa074' },
     { l: 'Days missed', v: missed, d: 0, s: '', c: '#d08f86' },
     { l: 'Targets met', v: met, d: 0, s: '', c: '#86bfa1' },
-    { l: 'RC days', v: rc, d: 0, s: '', c: '#83b9bf' },
+    { l: 'RC days', v: rc, d: 0, s: '', c: '#d08f86' },
   ]
 
   return (
@@ -85,17 +94,24 @@ export default function Stats({ store }) {
       </JellyCard>
 
       <JellyCard className="block">
-        <h3>Balance checkpoint · 1–15 Jul 2027</h3>
+        <h3>CAT percentile targets</h3>
         <div className="mock-avgs">
-          <div><b>{avg('CAT')}</b><span>CAT avg %ile</span></div>
-          <div><b>{avg('IBPS PO Pre')}</b><span>IBPS Pre avg</span></div>
-          <div><b>{avg('RRB PO Pre')}</b><span>RRB Pre avg</span></div>
+          <div><b>{avg('CAT full mock')}</b><span>Avg mock %ile</span></div>
+          <div><b>{best('CAT full mock')}</b><span>Best mock %ile</span></div>
+          <div><b>{Math.max(0, daysTo(EXAM.date))}</b><span>Days to CAT</span></div>
         </div>
-        <ul className="rules">
-          <li>CAT mocks ~90+ percentile → tilt Jul–Nov towards CAT; still write IBPS PO & RRB PO.</li>
-          <li>IBPS mocks clearing cut-off but CAT below ~80 → tilt towards bank exams; still sit CAT.</li>
-          <li>In between → keep 50/50; all three exams stay on.</li>
-        </ul>
+        <div className="targets">
+          {TARGETS.map(([p, who]) => {
+            const b = Number(best('CAT full mock')) || 0
+            const hit = b >= Number(p.split(/[–+]/)[0])
+            return (
+              <div key={p} className={'target-row ' + (hit ? 'hit' : '')}>
+                <b>{p}</b><span>{who}</span>{hit && <em>✓</em>}
+              </div>
+            )
+          })}
+        </div>
+        <p className="muted small">OBC-NCL call estimates from our earlier table, using your profile. Use your average mock percentile from Oct–Nov as the real signal.</p>
       </JellyCard>
 
       <SyncCard store={store} />

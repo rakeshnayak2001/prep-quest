@@ -4,8 +4,8 @@ import { Jelly, JellyCard, Sheet, jellySpring } from '../ui'
 import { EXAMS, todayISO, fmt } from '../store'
 import { Icon } from '../icons'
 
-const EXAM_C = { CAT: '#d08f86', 'IBPS PO Pre': '#7f8fd0', 'IBPS PO Mains': '#a99fcb', 'RRB PO Pre': '#86bfa1', 'RRB PO Mains': '#a9c27f', Sectional: '#d9c06a' }
-const blank = () => ({ date: todayISO(), exam: 'CAT', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '' })
+const EXAM_C = { 'CAT full mock': '#d9c06a', 'VARC sectional': '#d08f86', 'DILR sectional': '#a99fcb', 'QA sectional': '#7f8fd0' }
+const blank = () => ({ date: todayISO(), exam: 'CAT full mock', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '' })
 
 function Spark({ pts, color }) {
   if (pts.length < 2) return null
@@ -42,7 +42,7 @@ export default function Mocks({ store }) {
       {byExam.length === 0 && (
         <JellyCard className="empty">
           <motion.span className="empty-tile" animate={{ rotate: [-6, 4, -6], y: [0, -4, 0] }} transition={{ duration: 3, repeat: Infinity }}><Icon name="plus" size={26} stroke={2.6} /></motion.span>
-          <p>No mocks yet. Your first CAT mock is planned for the last Sunday of December, and an IBPS PO prelims mock on the second Sunday.</p>
+          <p>No mocks yet. Your first full CAT mock is planned for Sunday 27 Dec. Log every mock and sectional here to track your percentile trend.</p>
         </JellyCard>
       )}
 
@@ -87,9 +87,9 @@ export default function Mocks({ store }) {
               <div><label>Percentile</label><input className="input" inputMode="decimal" value={form.pct} onChange={set('pct')} /></div>
             </div>
             <div className="three">
-              <div><label>{form.exam === 'CAT' ? 'VARC' : 'English'}</label><input className="input" value={form.s1} onChange={set('s1')} /></div>
-              <div><label>{form.exam === 'CAT' ? 'DILR' : 'Reasoning'}</label><input className="input" value={form.s2} onChange={set('s2')} /></div>
-              <div><label>{form.exam === 'CAT' ? 'QA' : 'Quant'}</label><input className="input" value={form.s3} onChange={set('s3')} /></div>
+              <div><label>VARC</label><input className="input" value={form.s1} onChange={set('s1')} /></div>
+              <div><label>DILR</label><input className="input" value={form.s2} onChange={set('s2')} /></div>
+              <div><label>QA</label><input className="input" value={form.s3} onChange={set('s3')} /></div>
             </div>
             <label>Weak areas</label><input className="input" value={form.weak} onChange={set('weak')} />
             <label>Action for next week</label><textarea className="notes" rows={2} value={form.action} onChange={set('action')} />

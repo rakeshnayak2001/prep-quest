@@ -1,6 +1,6 @@
 # Prep Quest
 
-A jelly-animated daily study tracker for **CAT, IBPS PO and RRB PO** (Dec 2026 – Dec 2027).
+A jelly-animated daily study tracker for **CAT 2027** (3 h weekdays, 6 h weekends, Dec 2026 – Nov 2027).
 
 - **Today** – the day's planned topics, a target-hours ring, quick hour logging per subject, a reading-comprehension check-off, and the next 7 days
 - **Calendar** – heatmap of met / short / missed days; tap any day to log it
