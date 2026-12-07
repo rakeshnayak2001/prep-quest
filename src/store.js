@@ -36,13 +36,7 @@ export function phaseFor(date) {
 }
 
 // ---------- state ----------
-const seed = () => ({
-  v: 1,
-  days: { '2026-12-05': { h: { quant: 0, reasoning: 0, english: 0, mock: 0 }, rc: false, notes: 'No study (logged on 6 Dec)', covered: '', done: {}, u: 1 } },
-  topics: {},
-  mocks: {},
-  targets: {},
-})
+const seed = () => ({ v: 1, days: {}, topics: {}, mocks: {}, targets: {} })
 
 const slug = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const VALID_IDS = new Set(planData.topics.map((t) => t.id))
