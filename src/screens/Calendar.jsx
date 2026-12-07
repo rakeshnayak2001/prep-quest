@@ -1,11 +1,11 @@
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence } from '../motion'
 import { useState } from 'react'
-import { Jelly, JellyCard, jellySpring } from '../ui'
+import { Jelly, JellyCard, jellySpring, ThemeToggle } from '../ui'
 import { PLAN, FIRST_DAY, LAST_DAY, iso, parseISO, dayStatus, totalH, todayISO } from '../store'
 
-const COLORS = { met: '#86bfa1', short: '#cfa074', missed: '#d08f86', today: '#d9c06a', future: 'rgba(255,255,255,0.06)' }
+const COLORS = { met: '#86bfa1', short: '#cfa074', missed: '#d08f86', today: '#d9c06a', future: 'var(--track)' }
 
-export default function Calendar({ store, openDay }) {
+export default function Calendar({ store, openDay, theme, toggleTheme }) {
   const t = parseISO(todayISO())
   const [ym, setYm] = useState([t.getFullYear(), t.getMonth()])
   const [dir, setDir] = useState(1)
@@ -21,7 +21,7 @@ export default function Calendar({ store, openDay }) {
 
   return (
     <div className="screen">
-      <h1 className="page-title">Calendar</h1>
+      <div className="page-head"><h1 className="page-title">Calendar</h1><ThemeToggle theme={theme} toggle={toggleTheme} /></div>
       <div className="month-nav">
         <Jelly className="icon-btn" onClick={() => move(-1)}>‹</Jelly>
         <AnimatePresence mode="wait" custom={dir}>

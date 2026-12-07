@@ -1,160 +1,72 @@
-import { motion, AnimatePresence, useSpring, useTransform, animate } from 'framer-motion'
 import { useEffect, useState } from 'react'
 
-// Jelly spring presets — squash & stretch on press, wobbly settle.
-export const jellySpring = { type: 'spring', stiffness: 520, damping: 11, mass: 0.7 }
-export const softSpring = { type: 'spring', stiffness: 260, damping: 22 }
-export const jellyTap = { scaleX: 1.12, scaleY: 0.86 }
-export const jellyHover = { scaleX: 0.97, scaleY: 1.04 }
+// Kept for call sites that still pass these; they are no-ops now (instant UI).
+export const jellySpring = {}
+export const softSpring = {}
+export const jellyTap = {}
+export const jellyHover = {}
 
-export function Jelly({ as = 'button', className = '', children, onClick, style, disabled, title, ...rest }) {
-  const C = motion[as]
+// Instant press feedback is pure CSS (.press:active), no JS animation.
+export function Jelly({ as = 'button', className = '', children, ...rest }) {
+  const C = as
+  return <C className={'press ' + className} {...rest}>{children}</C>
+}
+
+export function JellyCard({ className = '', children, style, onClick }) {
   return (
-    <C
-      className={'jelly ' + className}
-      whileTap={disabled ? undefined : jellyTap}
-      whileHover={disabled ? undefined : jellyHover}
-      transition={jellySpring}
-      onClick={onClick}
-      style={style}
-      disabled={disabled}
-      title={title}
-      {...rest}
-    >
+    <div className={'card ' + (onClick ? 'press-soft ' : '') + className} style={style} onClick={onClick}>
       {children}
-    </C>
-  )
-}
-
-// Card that wobbles in when mounted (staggered by index)
-export function JellyCard({ i = 0, className = '', children, style, onClick, layout }) {
-  return (
-    <motion.div
-      layout={layout}
-      className={'card ' + className}
-      style={style}
-      onClick={onClick}
-      initial={{ opacity: 0, y: 26, scaleX: 0.92, scaleY: 1.08 }}
-      animate={{ opacity: 1, y: 0, scaleX: 1, scaleY: 1 }}
-      exit={{ opacity: 0, scale: 0.9 }}
-      transition={{ ...jellySpring, stiffness: 380, damping: 14, delay: i * 0.05 }}
-      whileTap={onClick ? { scaleX: 1.03, scaleY: 0.96 } : undefined}
-    >
-      {children}
-    </motion.div>
-  )
-}
-
-// Number that springs to its new value with a squish
-export function BounceNum({ value, decimals = 1, suffix = '' }) {
-  const [shown, setShown] = useState(value)
-  useEffect(() => {
-    const c = animate(shown, value, { duration: 0.6, ease: [0.34, 1.56, 0.64, 1], onUpdate: setShown })
-    return c.stop
-    // eslint-disable-next-line
-  }, [value])
-  return (
-    <motion.span key={value} initial={{ scaleY: 0.7, scaleX: 1.2 }} animate={{ scaleY: 1, scaleX: 1 }} transition={jellySpring} style={{ display: 'inline-block' }}>
-      {Number(shown).toFixed(decimals)}{suffix}
-    </motion.span>
-  )
-}
-
-// Gooey progress ring
-export function Ring({ value, max, size = 190, stroke = 14, color = '#d9c06a', children }) {
-  const r = (size - stroke) / 2
-  const C = 2 * Math.PI * r
-  const pct = Math.min(1, max ? value / max : 0)
-  const spring = useSpring(0, { stiffness: 90, damping: 14 })
-  useEffect(() => { spring.set(pct) }, [pct])
-  const dash = useTransform(spring, (p) => `${p * C} ${C}`)
-  return (
-    <motion.div className="ring" style={{ width: size, height: size }}
-      animate={{ scale: [1, 1.04, 0.98, 1] }} transition={{ duration: 0.7 }} key={Math.round(pct * 100)}>
-      <svg width={size} height={size}>
-        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(255,255,255,0.06)" strokeWidth={stroke} fill="none" />
-        <motion.circle cx={size / 2} cy={size / 2} r={r} stroke={color} strokeWidth={stroke} fill="none"
-          strokeLinecap="butt" opacity={pct > 0 ? 1 : 0} style={{ strokeDasharray: dash, rotate: -90, transformOrigin: '50% 50%' }} />
-      </svg>
-      <div className="ring-inner">{children}</div>
-    </motion.div>
-  )
-}
-
-// Floating morphing blobs behind everything
-export function Blobs() {
-  const blobs = [
-    { c: '#7a5cff', x: '-10%', y: '-8%', s: 420, d: 18 },
-    { c: '#14b884', x: '65%', y: '10%', s: 360, d: 22 },
-    { c: '#ff7a45', x: '30%', y: '70%', s: 380, d: 26 },
-  ]
-  return (
-    <div className="blobs" aria-hidden>
-      {blobs.map((b, i) => (
-        <motion.div key={i} className="blob"
-          style={{ background: b.c, width: b.s, height: b.s, left: b.x, top: b.y }}
-          animate={{
-            borderRadius: ['42% 58% 70% 30% / 45% 45% 55% 55%', '70% 30% 46% 54% / 30% 39% 61% 70%', '42% 58% 70% 30% / 45% 45% 55% 55%'],
-            x: [0, 40, -20, 0], y: [0, -30, 25, 0], scale: [1, 1.12, 0.94, 1],
-          }}
-          transition={{ duration: b.d, repeat: Infinity, ease: 'easeInOut' }} />
-      ))}
     </div>
   )
 }
 
-// Jelly confetti burst
-export function Burst({ show }) {
-  const parts = Array.from({ length: 22 })
-  const colors = ['#7f8fd0', '#a99fcb', '#d08f86', '#83b9bf', '#d9c06a']
+export function BounceNum({ value, decimals = 1, suffix = '' }) {
+  return <span>{Number(value).toFixed(decimals)}{suffix}</span>
+}
+
+export function Ring({ value, max, size = 150, stroke = 12, color = 'var(--accent)', children }) {
+  const r = (size - stroke) / 2
+  const C = 2 * Math.PI * r
+  const pct = Math.min(1, max ? value / max : 0)
   return (
-    <AnimatePresence>
-      {show && (
-        <div className="burst">
-          {parts.map((_, i) => {
-            const a = (i / parts.length) * Math.PI * 2
-            const d = 90 + (i % 5) * 24
-            return (
-              <motion.span key={i} className="dot" style={{ background: colors[i % 5] }}
-                initial={{ x: 0, y: 0, scale: 0 }}
-                animate={{ x: Math.cos(a) * d, y: Math.sin(a) * d, scale: [0, 1.4, 0.6, 0], rotate: 180 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 1.1, ease: 'easeOut' }} />
-            )
-          })}
-        </div>
-      )}
-    </AnimatePresence>
+    <div className="ring" style={{ width: size, height: size }}>
+      <svg width={size} height={size} style={{ transform: 'rotate(-90deg)' }}>
+        <circle cx={size / 2} cy={size / 2} r={r} stroke="var(--track)" strokeWidth={stroke} fill="none" />
+        {pct > 0 && <circle cx={size / 2} cy={size / 2} r={r} stroke={color} strokeWidth={stroke} fill="none"
+          strokeDasharray={`${pct * C} ${C}`} />}
+      </svg>
+      <div className="ring-inner">{children}</div>
+    </div>
   )
 }
 
-// Bottom sheet modal
+export function Burst() { return null }
+
 export function Sheet({ open, onClose, title, children }) {
+  useEffect(() => {
+    if (!open) return
+    const k = (e) => e.key === 'Escape' && onClose()
+    window.addEventListener('keydown', k)
+    return () => window.removeEventListener('keydown', k)
+  }, [open, onClose])
+  if (!open) return null
   return (
-    <AnimatePresence>
-      {open && (
-        <motion.div className="sheet-wrap" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose}>
-          <motion.div className="sheet" onClick={(e) => e.stopPropagation()}
-            initial={{ y: '100%', scaleX: 0.9 }} animate={{ y: 0, scaleX: 1 }} exit={{ y: '100%' }}
-            transition={{ type: 'spring', stiffness: 300, damping: 24 }}
-            drag="y" dragConstraints={{ top: 0, bottom: 0 }} dragElastic={{ top: 0, bottom: 0.6 }}
-            onDragEnd={(_, i) => { if (i.offset.y > 120) onClose() }}>
-            <div className="sheet-grip" />
-            {title && <h3 className="sheet-title">{title}</h3>}
-            {children}
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+    <div className="sheet-wrap" onClick={onClose}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-grip" onClick={onClose} />
+        {title && <h3 className="sheet-title">{title}</h3>}
+        {children}
+      </div>
+    </div>
   )
 }
 
 export function Stepper({ value, onChange, step = 0.25, color }) {
   return (
     <div className="stepper">
-      <Jelly className="step-btn" onClick={() => onChange(Math.max(0, +(value - step).toFixed(2)))} aria-label="decrease">−</Jelly>
-      <span className="step-val" style={{ color }}><BounceNum value={value} decimals={2} /></span>
-      <Jelly className="step-btn plus" style={{ background: color }} onClick={() => onChange(+(value + step).toFixed(2))} aria-label="increase">+</Jelly>
+      <button className="step-btn press" onClick={() => onChange(Math.max(0, +(value - step).toFixed(2)))} aria-label="decrease">−</button>
+      <span className="step-val">{Number(value).toFixed(2)}</span>
+      <button className="step-btn plus press" style={{ background: color }} onClick={() => onChange(+(value + step).toFixed(2))} aria-label="increase">+</button>
     </div>
   )
 }
@@ -165,12 +77,34 @@ export function LinkChips({ topic, compact }) {
   return (
     <div className={'link-chips' + (compact ? ' compact' : '')} onClick={(e) => e.stopPropagation()}>
       {links.map((l) => (
-        <motion.a key={l.kind} href={l.url} target="_blank" rel="noopener noreferrer" className={'link-chip ' + l.kind}
-          whileTap={jellyTap} whileHover={jellyHover} transition={jellySpring}>
+        <a key={l.kind} href={l.url} target="_blank" rel="noopener noreferrer" className={'link-chip press ' + l.kind}>
           <span className="lc-ico">{l.kind === 'watch' ? '▶' : '✎'}</span>
           <span className="lc-txt">{compact ? (l.kind === 'watch' ? 'Watch' : 'Practice') : l.label}</span>
-        </motion.a>
+        </a>
       ))}
     </div>
+  )
+}
+
+// Theme: light by default, dark on toggle; remembered per device
+export function useTheme() {
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    try { localStorage.setItem('pq_theme', theme) } catch {}
+    const m = document.querySelector('meta[name="theme-color"]')
+    if (m) m.setAttribute('content', theme === 'dark' ? '#161513' : '#f6f4ef')
+  }, [theme])
+  return [theme, () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))]
+}
+
+export function ThemeToggle({ theme, toggle, label }) {
+  return (
+    <button className={'theme-btn press' + (label ? ' with-label' : '')} onClick={toggle} aria-label="Toggle dark mode" title="Toggle dark mode">
+      {theme === 'dark'
+        ? <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+        : <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z" /></svg>}
+      {label && <span>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</span>}
+    </button>
   )
 }
