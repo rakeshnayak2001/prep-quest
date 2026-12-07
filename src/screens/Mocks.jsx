@@ -1,6 +1,6 @@
-import { motion } from 'framer-motion'
+import { motion } from '../motion'
 import { useState } from 'react'
-import { Jelly, JellyCard, Sheet, jellySpring } from '../ui'
+import { Jelly, JellyCard, Sheet, jellySpring, ThemeToggle } from '../ui'
 import { EXAMS, todayISO, fmt } from '../store'
 import { Icon } from '../icons'
 
@@ -22,7 +22,7 @@ function Spark({ pts, color }) {
   )
 }
 
-export default function Mocks({ store }) {
+export default function Mocks({ store, theme, toggleTheme }) {
   const [form, setForm] = useState(null)
   const list = Object.values(store.state.mocks).filter((m) => !m.del).sort((a, b) => (a.date < b.date ? 1 : -1))
   const byExam = EXAMS.map((e) => {
@@ -36,7 +36,7 @@ export default function Mocks({ store }) {
     <div className="screen">
       <div className="title-row">
         <h1 className="page-title">Mocks</h1>
-        <Jelly className="add-btn" onClick={() => setForm(blank())}>＋ Add mock</Jelly>
+        <div className="head-actions"><Jelly className="add-btn" onClick={() => setForm(blank())}>＋ Add mock</Jelly><ThemeToggle theme={theme} toggle={toggleTheme} /></div>
       </div>
 
       {byExam.length === 0 && (

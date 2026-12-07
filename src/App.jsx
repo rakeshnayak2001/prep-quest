@@ -1,7 +1,7 @@
-import { motion, AnimatePresence, MotionConfig } from 'framer-motion'
+import { motion, AnimatePresence, MotionConfig } from './motion'
 import { useState } from 'react'
 import { useStore, todayISO, FIRST_DAY, LAST_DAY } from './store'
-import { jellySpring } from './ui'
+import { jellySpring, useTheme, ThemeToggle } from './ui'
 import { Icon } from './icons'
 import Today from './screens/Today'
 import Calendar from './screens/Calendar'
@@ -19,17 +19,18 @@ const TABS = [
 
 export default function App() {
   const store = useStore()
+  const [theme, toggleTheme] = useTheme()
   const [tab, setTab] = useState('today')
   const t = todayISO()
   const [date, setDate] = useState(t < FIRST_DAY ? FIRST_DAY : t > LAST_DAY ? LAST_DAY : t)
-  const openDay = (d) => { setDate(d); setTab('today') }
+  const openDay = (d) => { setDate(d); setTab('today'); window.scrollTo(0, 0) }
 
   const screen = {
-    today: <Today store={store} date={date} setDate={setDate} />,
-    calendar: <Calendar store={store} openDay={openDay} />,
-    syllabus: <Syllabus store={store} />,
-    mocks: <Mocks store={store} />,
-    stats: <Stats store={store} />,
+    today: <Today store={store} date={date} setDate={setDate} theme={theme} toggleTheme={toggleTheme} />,
+    calendar: <Calendar store={store} openDay={openDay} theme={theme} toggleTheme={toggleTheme} />,
+    syllabus: <Syllabus store={store} theme={theme} toggleTheme={toggleTheme} />,
+    mocks: <Mocks store={store} theme={theme} toggleTheme={toggleTheme} />,
+    stats: <Stats store={store} theme={theme} toggleTheme={toggleTheme} />,
   }[tab]
 
   return (
@@ -38,25 +39,17 @@ export default function App() {
         <nav className="tabbar">
           <div className="brand"><motion.span className="brand-mark" whileHover={{ rotate: -8, scaleX: 1.1, scaleY: 0.9 }} transition={jellySpring}><Icon name="check" size={16} stroke={3} /></motion.span>PREP QUEST</div>
           {TABS.map((tb) => (
-            <motion.button key={tb.id} className={'tab ' + (tab === tb.id ? 'active' : '')} onClick={() => setTab(tb.id)}
-              whileTap={{ scaleX: 1.2, scaleY: 0.82 }} transition={jellySpring}>
-              {tab === tb.id && <motion.span layoutId="tabBlob" className="tab-blob" transition={{ type: 'spring', stiffness: 420, damping: 22 }} />}
+            <button key={tb.id} className={'tab ' + (tab === tb.id ? 'active' : '')} onPointerDown={() => setTab(tb.id)} onClick={() => setTab(tb.id)}>
+              {tab === tb.id && <span className="tab-blob" />}
               <span className="tab-ico"><Icon name={tb.id} size={20} /></span>
               <span className="tab-txt">{tb.label}</span>
-            </motion.button>
+            </button>
           ))}
+          <div className="side-theme"><ThemeToggle theme={theme} toggle={toggleTheme} label /></div>
           <div className="tab-foot">CAT 2027 · 28 Nov (expected)</div>
         </nav>
         <main className="main">
-          <AnimatePresence mode="wait">
-            <motion.div key={tab}
-              initial={{ opacity: 0, y: 18, scaleY: 0.96, scaleX: 1.02 }}
-              animate={{ opacity: 1, y: 0, scaleY: 1, scaleX: 1 }}
-              exit={{ opacity: 0, y: -12, scale: 0.98 }}
-              transition={{ type: 'spring', stiffness: 380, damping: 26 }}>
-              {screen}
-            </motion.div>
-          </AnimatePresence>
+          <div key={tab}>{screen}</div>
         </main>
       </div>
     </MotionConfig>

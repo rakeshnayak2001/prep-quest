@@ -1,6 +1,6 @@
-import { motion } from 'framer-motion'
+import { motion } from '../motion'
 import { useRef, useState } from 'react'
-import { Jelly, JellyCard, BounceNum, jellySpring } from '../ui'
+import { Jelly, JellyCard, BounceNum, jellySpring, ThemeToggle } from '../ui'
 import { PLAN, SUBJECTS, EXAM, daysTo, todayISO, totalH, streak, dayStatus, phaseFor, prettyKey, fmt } from '../store'
 
 const TARGETS = [
@@ -11,7 +11,7 @@ const TARGETS = [
   ['99+', 'IIM Ahmedabad / Calcutta / Indore'],
 ]
 
-export default function Stats({ store }) {
+export default function Stats({ store, theme, toggleTheme }) {
   const today = todayISO()
   const days = Object.keys(PLAN.days).filter((d) => d <= today)
   let target = 0, actual = 0, met = 0, missed = 0, rc = 0
@@ -42,7 +42,7 @@ export default function Stats({ store }) {
 
   return (
     <div className="screen">
-      <h1 className="page-title">Stats</h1>
+      <div className="page-head"><h1 className="page-title">Stats</h1><ThemeToggle theme={theme} toggle={toggleTheme} /></div>
       <div className="tile-grid">
         {tiles.map((t, i) => (
           <JellyCard key={t.l} i={i} className="tile" style={{ '--c': t.c }}>
@@ -52,6 +52,7 @@ export default function Stats({ store }) {
         ))}
       </div>
 
+      <div className="stats-grid">
       <JellyCard className="block">
         <h3>Hours by subject</h3>
         {SUBJECTS.map((s, i) => (
@@ -115,6 +116,7 @@ export default function Stats({ store }) {
       </JellyCard>
 
       <SyncCard store={store} />
+      </div>
     </div>
   )
 }
