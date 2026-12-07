@@ -8,7 +8,7 @@ export const SUBJECTS = [
   { key: 'english', label: 'VARC', short: 'VA', color: '#d08f86', deep: '#d08f86' },
   { key: 'mock', label: 'Mock / analysis', short: 'MK', color: '#a9c27f', deep: '#a9c27f' },
 ]
-export const EXAMS = ['CAT full mock', 'VARC sectional', 'DILR sectional', 'QA sectional']
+export const EXAMS = ['CAT full mock', 'VARC sectional', 'DILR sectional', 'QA sectional', 'CMAT mock']
 export const STATUSES = ['Not started', 'In progress', 'Done', 'Revised']
 
 const LS_STATE = 'pq_state_v1'
@@ -233,6 +233,7 @@ export function topicsFor(text = '') {
 export const topicFor = (text) => topicsFor(text)[0] || null
 
 export const EXAM = planData.exam
+export const EXAM2 = planData.exam2 || null
 
 // ---------- spaced revision ----------
 export const REV_GAPS = [3, 10, 30]

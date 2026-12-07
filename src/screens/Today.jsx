@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Jelly, JellyCard, Ring, Stepper, Sheet, LinkChips, ThemeToggle } from '../ui'
 import { Icon, Tile } from '../icons'
-import { SUBJECTS, PLAN, EXAM, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY, revisionDue } from '../store'
+import { SUBJECTS, PLAN, EXAM, EXAM2, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY, revisionDue } from '../store'
 
 const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', label: 'Extra' }
 
@@ -36,6 +36,7 @@ export default function Today({ store, date, setDate, theme, toggleTheme }) {
       </header>
       <div className="chips">
         {phase && <span className="chip">{phase.name}</span>}
+        {EXAM2 && daysTo(EXAM2.date) >= 0 && <span className="chip warm">{daysTo(EXAM2.date) === 0 ? 'CMAT today' : daysTo(EXAM2.date) + ' days to CMAT'}</span>}
         {daysTo(EXAM.date) > 0 && <span className="chip warm">{daysTo(EXAM.date)} days to CAT</span>}
         <span className="chip">Goal: 95+ %ile</span>
         <span className="chip flame"><Icon name="flame" size={13} /> {streak(store)} day streak</span>

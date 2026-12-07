@@ -4,7 +4,7 @@ import { Jelly, JellyCard, Sheet, jellySpring, ThemeToggle } from '../ui'
 import { EXAMS, MISTAKES, todayISO, fmt } from '../store'
 import { Icon } from '../icons'
 
-const EXAM_C = { 'CAT full mock': '#d9c06a', 'VARC sectional': '#d08f86', 'DILR sectional': '#a99fcb', 'QA sectional': '#7f8fd0' }
+const EXAM_C = { 'CAT full mock': '#d9c06a', 'VARC sectional': '#d08f86', 'DILR sectional': '#a99fcb', 'QA sectional': '#7f8fd0', 'CMAT mock': '#83b9bf' }
 const blank = () => ({ date: todayISO(), exam: 'CAT full mock', name: '', score: '', max: '', pct: '', s1: '', s2: '', s3: '', weak: '', action: '', lost: {} })
 
 function Spark({ pts, color }) {

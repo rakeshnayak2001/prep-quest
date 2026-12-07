@@ -6,11 +6,18 @@
 },
 "phases": [
 {
-"name": "P1 Foundation",
+"name": "P0 CMAT sprint",
 "start": "2026-12-07",
+"end": "2027-02-11",
+"focus": "Arithmetic first, seating/ranking, bank-style reasoning, 30 min GA or I&E daily",
+"milestone": "Register for CMAT by 20 Dec (cmat.nta.nic.in). Baseline CAT mock Sun 13 Dec · CMAT mocks every Sunday from 17 Jan · CMAT ~11 Feb"
+},
+{
+"name": "P1 Foundation",
+"start": "2027-02-12",
 "end": "2027-03-31",
-"focus": "Arithmetic, number system, algebra basics; DILR set types; 2 RCs a day",
-"milestone": "Baseline mock Sun 13 Dec, then 1 full mock on the last Sunday of each month"
+"focus": "Number system, algebra basics; rest of the DILR set types; 2 RCs a day",
+"milestone": "Back to the CAT plan. 1 full CAT mock on the last Sunday of each month"
 },
 {
 "name": "P2 Build",
@@ -906,6 +913,63 @@
 "url": "https://www.youtube.com/results?search_query=IIM+WAT+essay+practice+topics"
 },
 "practice": null
+},
+{
+"id": "cmat-bank-reasoning",
+"section": "CMAT – Extra",
+"topic": "Bank-style reasoning",
+"phase": "P0 CMAT sprint",
+"hours": 10,
+"video": {
+"label": "YouTube · Bank exam reasoning",
+"url": "https://www.youtube.com/results?search_query=bank+exam+reasoning+series+coding+decoding+blood+relation+syllogism"
+},
+"practice": {
+"label": "IndiaBix · Logical reasoning",
+"url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/"
+},
+"pyq": {
+"label": "CMAT past papers",
+"url": "https://www.google.com/search?q=CMAT+previous+year+question+paper+pdf"
+}
+},
+{
+"id": "cmat-ga",
+"section": "CMAT – Extra",
+"topic": "General Awareness",
+"phase": "P0 CMAT sprint",
+"hours": 15,
+"video": {
+"label": "YouTube · Monthly current affairs",
+"url": "https://www.youtube.com/results?search_query=monthly+current+affairs+CMAT+MBA+exams"
+},
+"practice": {
+"label": "GKToday · Current affairs",
+"url": "https://www.gktoday.in/current-affairs/"
+},
+"pyq": {
+"label": "CMAT past papers",
+"url": "https://www.google.com/search?q=CMAT+previous+year+question+paper+pdf"
+}
+},
+{
+"id": "cmat-ie",
+"section": "CMAT – Extra",
+"topic": "Innovation & Entrepreneurship",
+"phase": "P0 CMAT sprint",
+"hours": 10,
+"video": {
+"label": "YouTube · CMAT I&E",
+"url": "https://www.youtube.com/results?search_query=CMAT+innovation+and+entrepreneurship+section"
+},
+"practice": {
+"label": "CMAT I&E questions",
+"url": "https://www.google.com/search?q=CMAT+innovation+and+entrepreneurship+questions+with+answers"
+},
+"pyq": {
+"label": "CMAT past papers",
+"url": "https://www.google.com/search?q=CMAT+previous+year+question+paper+pdf"
+}
 }
 ],
 "schedule": [
@@ -933,27 +997,27 @@
 ],
 "days": {
 "2026-12-07": {
-"plan": "QA: Percentages (1/7) (1 h) | DILR: Table DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Percentages (1/7) (1 h) | DILR: Table DI (1/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-08": {
-"plan": "QA: Percentages (2/7) (1 h) | DILR: Table DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Percentages (2/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-09": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2026-12-10": {
-"plan": "QA: Percentages (3/7) (1 h) | DILR: Table DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Percentages (3/7) (1 h) | DILR: Table DI (2/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-11": {
-"plan": "QA: Percentages (4/7) (1 h) | DILR: Table DI (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Percentages (4/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-12": {
-"plan": "QA: Percentages (6/7) (2 h) | DILR: Table DI (6/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Percentages (6/7) (2 h) | DILR: Table DI (4/6) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para jumbles (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2026-12-13": {
@@ -961,55 +1025,55 @@
 "target": 5
 },
 "2026-12-14": {
-"plan": "QA: Percentages (7/7) (1 h) | DILR: Table DI (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Percentages (7/7) (1 h) | DILR: Table DI (5/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-15": {
-"plan": "QA: Ratio & Proportion (1/7) (1 h) | DILR: Bar / Line graph DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Ratio & Proportion (1/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-16": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2026-12-17": {
-"plan": "QA: Ratio & Proportion (2/7) (1 h) | DILR: Bar / Line graph DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Ratio & Proportion (2/7) (1 h) | DILR: Table DI (6/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-18": {
-"plan": "QA: Ratio & Proportion (3/7) (1 h) | DILR: Bar / Line graph DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Ratio & Proportion (3/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-19": {
-"plan": "QA: Ratio & Proportion (5/7) (2 h) | DILR: Bar / Line graph DI (5/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Ratio & Proportion (5/7) (2 h) | DILR: Linear seating arrangement (2/7) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Odd sentence out (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2026-12-20": {
-"plan": "QA: Ratio & Proportion (7/7) (2 h) | DILR: Bar / Line graph DI (7/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Ratio & Proportion (7/7) (2 h) | DILR: Linear seating arrangement (4/7) (1.5 h) | VARC: 2 RCs + Para summary (1 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 5
 },
 "2026-12-21": {
-"plan": "QA: Profit, Loss & Discount (1/7) (1 h) | DILR: Pie chart DI (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Profit, Loss & Discount (1/7) (1 h) | DILR: Linear seating arrangement (5/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-22": {
-"plan": "QA: Profit, Loss & Discount (2/7) (1 h) | DILR: Pie chart DI (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Profit, Loss & Discount (2/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-23": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2026-12-24": {
-"plan": "QA: Profit, Loss & Discount (3/7) (1 h) | DILR: Pie chart DI (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Profit, Loss & Discount (3/7) (1 h) | DILR: Linear seating arrangement (6/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-25": {
-"plan": "QA: Profit, Loss & Discount (4/7) (1 h) | DILR: Pie chart DI (4/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Profit, Loss & Discount (4/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-26": {
-"plan": "QA: Profit, Loss & Discount (6/7) (2 h) | DILR: Pie chart DI (6/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Profit, Loss & Discount (6/7) (2 h) | DILR: Linear seating arrangement + Circular seating arrangement (1/7) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para jumbles (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2026-12-27": {
@@ -1017,207 +1081,207 @@
 "target": 5
 },
 "2026-12-28": {
-"plan": "QA: Profit, Loss & Discount (7/7) (1 h) | DILR: Pie chart DI (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Profit, Loss & Discount (7/7) (1 h) | DILR: Circular seating arrangement (2/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2026-12-29": {
-"plan": "QA: Simple & Compound Interest (1/7) (1 h) | DILR: Caselet DI (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Simple & Compound Interest (1/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2026-12-30": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2026-12-31": {
-"plan": "QA: Simple & Compound Interest (2/7) (1 h) | DILR: Caselet DI (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Simple & Compound Interest (2/7) (1 h) | DILR: Circular seating arrangement (3/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-01": {
-"plan": "QA: Simple & Compound Interest (3/7) (1 h) | DILR: Caselet DI (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Simple & Compound Interest (3/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-02": {
-"plan": "QA: Simple & Compound Interest (5/7) (2 h) | DILR: Caselet DI (5/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Simple & Compound Interest (5/7) (2 h) | DILR: Circular seating arrangement (5/7) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Odd sentence out (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-01-03": {
-"plan": "QA: Simple & Compound Interest (7/7) (2 h) | DILR: Caselet DI (7/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "QA: Simple & Compound Interest (7/7) (2 h) | DILR: Circular seating arrangement (7/7) (1.5 h) | VARC: 2 RCs + Para summary (1 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 5
 },
 "2027-01-04": {
-"plan": "QA: Averages (1/5) (1 h) | DILR: Linear seating arrangement (1/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Averages (1/5) (1 h) | DILR: Order & ranking (1/4) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-05": {
-"plan": "QA: Averages (2/5) (1 h) | DILR: Linear seating arrangement (2/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Averages (2/5) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-06": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2027-01-07": {
-"plan": "QA: Averages (3/5) (1 h) | DILR: Linear seating arrangement (3/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Averages (3/5) (1 h) | DILR: Order & ranking (2/4) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-08": {
-"plan": "QA: Averages (4/5) (1 h) | DILR: Linear seating arrangement (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Averages (4/5) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-09": {
-"plan": "QA: Averages + Mixtures & Alligations (1/7) (2 h) | DILR: Linear seating arrangement (6/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Averages + Mixtures & Alligations (1/7) (2 h) | DILR: Order & ranking (4/4) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para jumbles (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-01-10": {
-"plan": "QA: Mixtures & Alligations (3/7) (2 h) | DILR: Linear seating arrangement + Circular seating arrangement (1/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "QA: Mixtures & Alligations (3/7) (2 h) | DILR: Bar / Line graph DI (2/6) (1.5 h) | VARC: 2 RCs + Odd sentence out (1 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 5
 },
 "2027-01-11": {
-"plan": "QA: Mixtures & Alligations (4/7) (1 h) | DILR: Circular seating arrangement (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixtures & Alligations (4/7) (1 h) | DILR: Bar / Line graph DI (3/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-12": {
-"plan": "QA: Mixtures & Alligations (5/7) (1 h) | DILR: Circular seating arrangement (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixtures & Alligations (5/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-13": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2027-01-14": {
-"plan": "QA: Mixtures & Alligations (6/7) (1 h) | DILR: Circular seating arrangement (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixtures & Alligations (6/7) (1 h) | DILR: Bar / Line graph DI (4/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-15": {
-"plan": "QA: Mixtures & Alligations (7/7) (1 h) | DILR: Circular seating arrangement (5/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixtures & Alligations (7/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-16": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (2/7) (2 h) | DILR: Circular seating arrangement (7/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (2/7) (2 h) | DILR: Bar / Line graph DI (6/6) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para summary (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-01-17": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (4/7) (2 h) | DILR: Distribution / comparison puzzles (2/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "★ CMAT FULL MOCK (3 h) — free NTA / Testbook / Cracku CMAT mock | Mock analysis routine (1.5 h): log it in Mocks as \"CMAT mock\" | CMAT GA: General Awareness — revise wrong GA/I&E questions (0.5 h)",
 "target": 5
 },
 "2027-01-18": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (5/7) (1 h) | DILR: Distribution / comparison puzzles (3/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (3/7) (1 h) | DILR: Pie chart DI (1/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-19": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (6/7) (1 h) | DILR: Distribution / comparison puzzles (4/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (4/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-20": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2027-01-21": {
-"plan": "QA: Time, Speed & Distance (boats, trains) (7/7) (1 h) | DILR: Distribution / comparison puzzles (5/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (5/7) (1 h) | DILR: Pie chart DI (2/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-22": {
-"plan": "QA: Time & Work (pipes) (1/7) (1 h) | DILR: Distribution / comparison puzzles (6/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Time, Speed & Distance (boats, trains) (6/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-23": {
-"plan": "QA: Time & Work (pipes) (3/7) (2 h) | DILR: Distribution / comparison puzzles + Scheduling puzzles (days, months) (1/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Time, Speed & Distance + Time & Work (pipes) (1/7) (2 h) | DILR: Pie chart DI (4/6) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para jumbles (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-01-24": {
-"plan": "QA: Time & Work (pipes) (5/7) (2 h) | DILR: Scheduling puzzles (days, months) (3/7) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "★ CMAT FULL MOCK (3 h) — free NTA / Testbook / Cracku CMAT mock | Mock analysis routine (1.5 h): log it in Mocks as \"CMAT mock\" | CMAT GA: General Awareness — revise wrong GA/I&E questions (0.5 h)",
 "target": 5
 },
 "2027-01-25": {
-"plan": "QA: Time & Work (pipes) (6/7) (1 h) | DILR: Scheduling puzzles (days, months) (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Time & Work (pipes) (2/7) (1 h) | DILR: Pie chart DI (5/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-26": {
-"plan": "QA: Time & Work (pipes) (7/7) (1 h) | DILR: Scheduling puzzles (days, months) (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Time & Work (pipes) (3/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-27": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2027-01-28": {
-"plan": "QA: Number System basics (1/7) (1 h) | DILR: Scheduling puzzles (days, months) (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Time & Work (pipes) (4/7) (1 h) | DILR: Pie chart DI (6/6) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-01-29": {
-"plan": "QA: Number System basics (2/7) (1 h) | DILR: Scheduling puzzles (days, months) (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Time & Work (pipes) (5/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-01-30": {
-"plan": "QA: Number System basics (4/7) (2 h) | DILR: Order & ranking (2/7) (2 h) | VARC: 3 RCs + Para summary (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Time & Work (pipes) (7/7) (2 h) | DILR: Caselet DI (2/7) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Odd sentence out (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-01-31": {
-"plan": "★ CAT FULL MOCK (2 h) | Mock analysis routine (2 h): every wrong + skipped question, tag the reason | Error log: add mistakes, redo them (1 h)",
+"plan": "★ CMAT FULL MOCK (3 h) — free NTA / Testbook / Cracku CMAT mock | Mock analysis routine (1.5 h): log it in Mocks as \"CMAT mock\" | CMAT GA: General Awareness — revise wrong GA/I&E questions (0.5 h)",
 "target": 5
 },
 "2027-02-01": {
-"plan": "QA: Number System basics (5/7) (1 h) | DILR: Order & ranking (3/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Number System basics (1/7) (1 h) | DILR: Caselet DI (3/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-02-02": {
-"plan": "QA: Number System basics (6/7) (1 h) | DILR: Order & ranking (4/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Number System basics (2/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-02-03": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 5 wrong questions (0.25 h) | CMAT GA: General Awareness — this week's current affairs (0.5 h)",
 "target": 1.5
 },
 "2027-02-04": {
-"plan": "QA: Number System basics (7/7) (1 h) | DILR: Order & ranking (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Number System basics (3/7) (1 h) | DILR: Caselet DI (4/7) (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT GA: General Awareness — current affairs + static GK (0.5 h)",
 "target": 3
 },
 "2027-02-05": {
-"plan": "QA: Linear & Quadratic Equations (1/7) (1 h) | DILR: Order & ranking (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Number System basics (4/7) (1 h) | DILR: Bank-style reasoning — series, coding-decoding, blood relations, syllogisms, directions (1 h) | VARC: 1 RC + grammar & vocab (0.5 h) | CMAT I&E: Innovation & Entrepreneurship (0.5 h)",
 "target": 3
 },
 "2027-02-06": {
-"plan": "QA: Linear & Quadratic Equations (3/7) (2 h) | DILR: Order & ranking + Games & tournaments (1/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Number System basics (6/7) (2 h) | DILR: Caselet DI (6/7) (1.5 h) | DILR: Bank-style reasoning — mixed set (0.5 h) | VARC: 2 RCs + Para summary (1 h) | CMAT GA: General Awareness + Innovation & Entrepreneurship weekly revision (1 h)",
 "target": 6
 },
 "2027-02-07": {
-"plan": "QA: Linear & Quadratic Equations (5/7) (2 h) | DILR: Games & tournaments (3/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"plan": "★ CMAT FULL MOCK (3 h) — free NTA / Testbook / Cracku CMAT mock | Mock analysis routine (1.5 h): log it in Mocks as \"CMAT mock\" | CMAT GA: General Awareness — revise wrong GA/I&E questions (0.5 h)",
 "target": 5
 },
 "2027-02-08": {
-"plan": "QA: Linear & Quadratic Equations (6/7) (1 h) | DILR: Games & tournaments (4/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
-"target": 3
-},
-"2027-02-09": {
-"plan": "QA: Linear & Quadratic Equations (7/7) (1 h) | DILR: Games & tournaments (5/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
-"target": 3
-},
-"2027-02-10": {
-"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 10 wrong questions (0.5 h) | VARC: 1 RC (0.25 h)",
+"plan": "Short day (CMAT taper): CMAT GA: General Awareness + Innovation & Entrepreneurship notes (1 h) | QA: Arithmetic formula sheet (0.5 h)",
 "target": 1.5
 },
+"2027-02-09": {
+"plan": "Short day (CMAT taper): CMAT GA: General Awareness + Innovation & Entrepreneurship notes (1 h) | QA: Arithmetic formula sheet (0.5 h)",
+"target": 1.5
+},
+"2027-02-10": {
+"plan": "Short day (rest): Download CMAT admit card, check centre route, ID. Light GA skim only",
+"target": 0.5
+},
 "2027-02-11": {
-"plan": "QA: Inequalities & Modulus (1/7) (1 h) | DILR: Games & tournaments (6/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
-"target": 3
+"plan": "★ CMAT 2027 — exam day (3 h). Confirm date and shift on the admit card; take leave",
+"target": 0
 },
 "2027-02-12": {
-"plan": "QA: Inequalities & Modulus (2/7) (1 h) | DILR: Games & tournaments (7/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Number System basics (7/7) (1 h) | DILR: Caselet DI (7/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-13": {
-"plan": "QA: Inequalities & Modulus (4/7) (2 h) | DILR: Venn-based LR (2/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Linear & Quadratic Equations (2/7) (2 h) | DILR: Distribution / comparison puzzles (2/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-14": {
-"plan": "QA: Inequalities & Modulus (6/7) (2 h) | DILR: Venn-based LR (4/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"plan": "QA: Linear & Quadratic Equations (4/7) (2 h) | DILR: Distribution / comparison puzzles (4/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
 "target": 5
 },
 "2027-02-15": {
-"plan": "QA: Inequalities & Modulus (7/7) (1 h) | DILR: Venn-based LR (5/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Linear & Quadratic Equations (5/7) (1 h) | DILR: Distribution / comparison puzzles (5/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-16": {
-"plan": "QA: Functions & Graphs (1/7) (1 h) | DILR: Venn-based LR (6/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Linear & Quadratic Equations (6/7) (1 h) | DILR: Distribution / comparison puzzles (6/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-17": {
@@ -1225,27 +1289,27 @@
 "target": 1.5
 },
 "2027-02-18": {
-"plan": "QA: Functions & Graphs (2/7) (1 h) | DILR: Venn-based LR (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Linear & Quadratic Equations (7/7) (1 h) | DILR: Distribution / comparison puzzles (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-19": {
-"plan": "QA: Functions & Graphs (3/7) (1 h) | DILR: Quant-based LR (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Inequalities & Modulus (1/7) (1 h) | DILR: Scheduling puzzles (days, months) (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-20": {
-"plan": "QA: Functions & Graphs (5/7) (2 h) | DILR: Quant-based LR (3/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Inequalities & Modulus (3/7) (2 h) | DILR: Scheduling puzzles (days, months) (3/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-21": {
-"plan": "QA: Functions & Graphs (7/7) (2 h) | DILR: Quant-based LR (5/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"plan": "QA: Inequalities & Modulus (5/7) (2 h) | DILR: Scheduling puzzles (days, months) (5/7) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
 "target": 5
 },
 "2027-02-22": {
-"plan": "QA: Logarithms (1/5) (1 h) | DILR: Quant-based LR (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Inequalities & Modulus (6/7) (1 h) | DILR: Scheduling puzzles (days, months) (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-23": {
-"plan": "QA: Logarithms (2/5) (1 h) | DILR: Quant-based LR (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Inequalities & Modulus (7/7) (1 h) | DILR: Scheduling puzzles (days, months) (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-02-24": {
@@ -1253,15 +1317,15 @@
 "target": 1.5
 },
 "2027-02-25": {
-"plan": "QA: Logarithms (3/5) (1 h) | DILR: Routes & networks (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Functions & Graphs (1/7) (1 h) | DILR: Games & tournaments (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-02-26": {
-"plan": "QA: Logarithms (4/5) (1 h) | DILR: Routes & networks (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Functions & Graphs (2/7) (1 h) | DILR: Games & tournaments (2/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-02-27": {
-"plan": "QA: Logarithms + Progressions (AP/GP) (1/7) (2 h) | DILR: Routes & networks (4/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Functions & Graphs (4/7) (2 h) | DILR: Games & tournaments (4/7) (2 h) | VARC: 3 RCs + Odd sentence out (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-02-28": {
@@ -1269,11 +1333,11 @@
 "target": 5
 },
 "2027-03-01": {
-"plan": "QA: Progressions (AP/GP) (2/7) (1 h) | DILR: Routes & networks (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Functions & Graphs (5/7) (1 h) | DILR: Games & tournaments (5/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-02": {
-"plan": "QA: Progressions (AP/GP) (3/7) (1 h) | DILR: Routes & networks (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Functions & Graphs (6/7) (1 h) | DILR: Games & tournaments (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-03": {
@@ -1281,27 +1345,27 @@
 "target": 1.5
 },
 "2027-03-04": {
-"plan": "QA: Progressions (AP/GP) (4/7) (1 h) | DILR: Routes & networks (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Functions & Graphs (7/7) (1 h) | DILR: Games & tournaments (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-05": {
-"plan": "QA: Progressions (AP/GP) (5/7) (1 h) | DILR: Selection with conditions (1/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Logarithms (1/5) (1 h) | DILR: Venn-based LR (1/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-06": {
-"plan": "QA: Progressions (AP/GP) (7/7) (2 h) | DILR: Selection with conditions (3/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Logarithms (3/5) (2 h) | DILR: Venn-based LR (3/6) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-07": {
-"plan": "QA: Geometry – triangles, circles, polygons (2/7) (2 h) | DILR: Selection with conditions (5/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Logarithms (5/5) (2 h) | DILR: Venn-based LR (5/6) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-03-08": {
-"plan": "QA: Geometry – triangles, circles, polygons (3/7) (1 h) | DILR: Selection with conditions (6/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Progressions (AP/GP) (1/7) (1 h) | DILR: Venn-based LR (6/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-09": {
-"plan": "QA: Geometry – triangles, circles, polygons (4/7) (1 h) | DILR: Selection with conditions (7/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Progressions (AP/GP) (2/7) (1 h) | DILR: Quant-based LR (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-10": {
@@ -1309,27 +1373,27 @@
 "target": 1.5
 },
 "2027-03-11": {
-"plan": "QA: Geometry – triangles, circles, polygons (5/7) (1 h) | DILR: Missing-data DI (1/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Progressions (AP/GP) (3/7) (1 h) | DILR: Quant-based LR (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-12": {
-"plan": "QA: Geometry – triangles, circles, polygons (6/7) (1 h) | DILR: Missing-data DI (2/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Progressions (AP/GP) (4/7) (1 h) | DILR: Quant-based LR (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-13": {
-"plan": "QA: Geometry – triangles, circles, polygons + Mensuration (1/7) (2 h) | DILR: Missing-data DI (4/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Progressions (AP/GP) (6/7) (2 h) | DILR: Quant-based LR (5/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-14": {
-"plan": "QA: Mensuration (3/7) (2 h) | DILR: Missing-data DI (6/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Progressions + Geometry – triangles, circles, polygons (1/7) (2 h) | DILR: Quant-based LR (7/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-03-15": {
-"plan": "QA: Mensuration (4/7) (1 h) | DILR: Missing-data DI (7/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (2/7) (1 h) | DILR: Routes & networks (1/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-16": {
-"plan": "QA: Mensuration (5/7) (1 h) | DILR: Arithmetic-based DI (1/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (3/7) (1 h) | DILR: Routes & networks (2/6) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-17": {
@@ -1337,27 +1401,27 @@
 "target": 1.5
 },
 "2027-03-18": {
-"plan": "QA: Mensuration (6/7) (1 h) | DILR: Arithmetic-based DI (2/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (4/7) (1 h) | DILR: Routes & networks (3/6) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-19": {
-"plan": "QA: Mensuration (7/7) (1 h) | DILR: Arithmetic-based DI (3/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (5/7) (1 h) | DILR: Routes & networks (4/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-20": {
-"plan": "QA: Coordinate Geometry (2/5) (2 h) | DILR: Arithmetic-based DI (5/7) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Geometry – triangles, circles, polygons (7/7) (2 h) | DILR: Routes & networks (6/6) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-21": {
-"plan": "QA: Coordinate Geometry (4/5) (2 h) | DILR: Arithmetic-based DI (7/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Mensuration (2/7) (2 h) | DILR: Selection with conditions (2/6) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-03-22": {
-"plan": "QA: Coordinate Geometry (5/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mensuration (3/7) (1 h) | DILR: Selection with conditions (3/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-23": {
-"plan": "QA: Permutations & Combinations (1/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mensuration (4/7) (1 h) | DILR: Selection with conditions (4/6) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-03-24": {
@@ -1365,15 +1429,15 @@
 "target": 1.5
 },
 "2027-03-25": {
-"plan": "QA: Permutations & Combinations (2/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mensuration (5/7) (1 h) | DILR: Selection with conditions (5/6) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-26": {
-"plan": "QA: Permutations & Combinations (3/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mensuration (6/7) (1 h) | DILR: Selection with conditions (6/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-27": {
-"plan": "QA: Permutations & Combinations (5/7) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
+"plan": "QA: Mensuration + Coordinate Geometry (1/5) (2 h) | DILR: Missing-data DI (2/6) (2 h) | VARC: 3 RCs + Para jumbles (1.5 h) | Error log: weekly review (0.5 h)",
 "target": 6
 },
 "2027-03-28": {
@@ -1381,11 +1445,11 @@
 "target": 5
 },
 "2027-03-29": {
-"plan": "QA: Permutations & Combinations (6/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Coordinate Geometry (2/5) (1 h) | DILR: Missing-data DI (3/6) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-03-30": {
-"plan": "QA: Permutations & Combinations (7/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Coordinate Geometry (3/5) (1 h) | DILR: Missing-data DI (4/6) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-03-31": {
@@ -1393,27 +1457,27 @@
 "target": 1.5
 },
 "2027-04-01": {
-"plan": "QA: Probability (1/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Coordinate Geometry (4/5) (1 h) | DILR: Missing-data DI (5/6) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-02": {
-"plan": "QA: Probability (2/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Coordinate Geometry (5/5) (1 h) | DILR: Missing-data DI (6/6) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-03": {
-"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Probability (3/7) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
+"plan": "★ VARC sectional (40 min) + analysis (1 h) | QA: Permutations & Combinations (1/7) (1.5 h) | DILR: Arithmetic-based DI (1/7) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-04": {
-"plan": "QA: Probability (5/7) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"plan": "QA: Permutations & Combinations (3/7) (2 h) | DILR: Arithmetic-based DI (3/7) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-04-05": {
-"plan": "QA: Probability (6/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Permutations & Combinations (4/7) (1 h) | DILR: Arithmetic-based DI (4/7) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-06": {
-"plan": "QA: Probability (7/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Permutations & Combinations (5/7) (1 h) | DILR: Arithmetic-based DI (5/7) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-07": {
@@ -1421,15 +1485,15 @@
 "target": 1.5
 },
 "2027-04-08": {
-"plan": "QA: Set Theory / Venn (quant) (1/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Permutations & Combinations (6/7) (1 h) | DILR: Arithmetic-based DI (6/7) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-09": {
-"plan": "QA: Set Theory / Venn (quant) (2/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Permutations & Combinations (7/7) (1 h) | DILR: Arithmetic-based DI (7/7) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-10": {
-"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Set Theory / Venn (quant) (3/5) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
+"plan": "★ DILR sectional (40 min) + analysis (1 h) | QA: Probability (1/7) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-11": {
@@ -1437,11 +1501,11 @@
 "target": 5
 },
 "2027-04-12": {
-"plan": "QA: Set Theory / Venn (quant) (4/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Probability (2/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-13": {
-"plan": "QA: Set Theory / Venn (quant) (5/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Probability (3/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-14": {
@@ -1449,27 +1513,27 @@
 "target": 1.5
 },
 "2027-04-15": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Probability (4/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-16": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Probability (5/7) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-17": {
-"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
+"plan": "★ QA sectional (40 min) + analysis (1 h) | QA: Probability (6/7) (1.5 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs (1.3 h)",
 "target": 6
 },
 "2027-04-18": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "QA: Probability + Set Theory / Venn (quant) (1/5) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
 "target": 5
 },
 "2027-04-19": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (2/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-20": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (3/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-21": {
@@ -1477,11 +1541,11 @@
 "target": 1.5
 },
 "2027-04-22": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (4/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-23": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Set Theory / Venn (quant) (5/5) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-04-24": {
@@ -1493,11 +1557,11 @@
 "target": 5
 },
 "2027-04-26": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-04-27": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-04-28": {
@@ -1505,11 +1569,11 @@
 "target": 1.5
 },
 "2027-04-29": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-04-30": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-01": {
@@ -1517,15 +1581,15 @@
 "target": 6
 },
 "2027-05-02": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
 "target": 5
 },
 "2027-05-03": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-04": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-05": {
@@ -1533,11 +1597,11 @@
 "target": 1.5
 },
 "2027-05-06": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-07": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-08": {
@@ -1549,11 +1613,11 @@
 "target": 5
 },
 "2027-05-10": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-11": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-12": {
@@ -1561,11 +1625,11 @@
 "target": 1.5
 },
 "2027-05-13": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-14": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-15": {
@@ -1573,15 +1637,15 @@
 "target": 6
 },
 "2027-05-16": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
 "target": 5
 },
 "2027-05-17": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-18": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-19": {
@@ -1589,11 +1653,11 @@
 "target": 1.5
 },
 "2027-05-20": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-21": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-22": {
@@ -1605,11 +1669,11 @@
 "target": 5
 },
 "2027-05-24": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-05-25": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-05-26": {
@@ -1617,11 +1681,11 @@
 "target": 1.5
 },
 "2027-05-27": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-05-28": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-05-29": {
@@ -1629,15 +1693,15 @@
 "target": 6
 },
 "2027-05-30": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-05-31": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-01": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-02": {
@@ -1645,11 +1709,11 @@
 "target": 1.5
 },
 "2027-06-03": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-04": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-05": {
@@ -1661,11 +1725,11 @@
 "target": 5
 },
 "2027-06-07": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-08": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-09": {
@@ -1673,11 +1737,11 @@
 "target": 1.5
 },
 "2027-06-10": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-11": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-12": {
@@ -1685,15 +1749,15 @@
 "target": 6
 },
 "2027-06-13": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
 "target": 5
 },
 "2027-06-14": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-15": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-16": {
@@ -1701,11 +1765,11 @@
 "target": 1.5
 },
 "2027-06-17": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-18": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-19": {
@@ -1717,11 +1781,11 @@
 "target": 5
 },
 "2027-06-21": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-06-22": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-23": {
@@ -1729,11 +1793,11 @@
 "target": 1.5
 },
 "2027-06-24": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-25": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-06-26": {
@@ -1741,15 +1805,15 @@
 "target": 6
 },
 "2027-06-27": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
 "target": 5
 },
 "2027-06-28": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-06-29": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-06-30": {
@@ -1757,11 +1821,11 @@
 "target": 1.5
 },
 "2027-07-01": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-02": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-03": {
@@ -1773,11 +1837,11 @@
 "target": 5
 },
 "2027-07-05": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-06": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-07": {
@@ -1785,11 +1849,11 @@
 "target": 1.5
 },
 "2027-07-08": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-09": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-10": {
@@ -1797,15 +1861,15 @@
 "target": 6
 },
 "2027-07-11": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para summary (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para jumbles (1.5 h)",
 "target": 5
 },
 "2027-07-12": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-13": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-14": {
@@ -1813,11 +1877,11 @@
 "target": 1.5
 },
 "2027-07-15": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-16": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-17": {
@@ -1829,11 +1893,11 @@
 "target": 5
 },
 "2027-07-19": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-20": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-21": {
@@ -1841,11 +1905,11 @@
 "target": 1.5
 },
 "2027-07-22": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-23": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-24": {
@@ -1853,15 +1917,15 @@
 "target": 6
 },
 "2027-07-25": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Para completion (1.5 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (2 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1.5 h) | VARC: 3 RCs + Odd sentence out (1.5 h)",
 "target": 5
 },
 "2027-07-26": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
 "target": 3
 },
 "2027-07-27": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
 "target": 3
 },
 "2027-07-28": {
@@ -1869,11 +1933,11 @@
 "target": 1.5
 },
 "2027-07-29": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para summary (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para jumbles (1 h)",
 "target": 3
 },
 "2027-07-30": {
-"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Para completion (1 h)",
+"plan": "QA: Mixed CAT PYQs (QA PYQs (CAT past papers)) (1 h) | DILR: 2 CAT PYQ sets (DILR PYQs (CAT past papers)) (1 h) | VARC: 2 RCs + Odd sentence out (1 h)",
 "target": 3
 },
 "2027-07-31": {
@@ -2492,5 +2556,10 @@
 "plan": "GDPI: Current business & banking topics (1 h) | VARC: 1 RC to stay sharp (0.5 h)",
 "target": 1.5
 }
+},
+"exam2": {
+"name": "CMAT 2027",
+"date": "2027-02-11",
+"note": "Reported NTA date — confirm on cmat.nta.nic.in / admit card"
 }
 }
